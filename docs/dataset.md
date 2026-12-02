@@ -15,7 +15,7 @@
 | `fam` | string[] | 词族，格式 `word (pos)` |
 | `syn` / `ant` | string[] | 近义 / 反义 |
 | `tip` | string | 一条中文用法或辨析提示 |
-| `cefr` | `A1`…`C2` | 估计难度 |
+| `cefr` | `A1`…`C2`、`YuYang` | 估计难度；`YuYang` 是本分支新增的专属词库，排在 C2 之后 |
 | `topic` | string | 19 个话题之一：education, work, technology, science, environment, health, society, government, economy, media, arts, travel, city, nature, daily, emotion, thinking, sport, history |
 | `note` | string | 可选：用法提醒（冒犯性、过时用法、拼写说明等） |
 

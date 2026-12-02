@@ -4,6 +4,8 @@
 
 # Word Atlas · 词光
 
+> **Fork note**: this fork is branded “小左背单词” and adds an extra `YuYang` difficulty level with its own word list (`data/yuyang.json`, merged into `public/atlas/` by `scripts/add_yuyang.py`). The upstream description and credits below are kept as they were.
+
 **See the word. Hear it. Make it yours.**
 
 7,298 IELTS words · Original illustrations · UK & US audio · Spaced repetition

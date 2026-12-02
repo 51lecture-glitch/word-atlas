@@ -417,6 +417,10 @@ code {
   --lv: var(--terra);
   --lv-soft: var(--terra-soft);
 }
+.lv-YuYang {
+  --lv: var(--ochre);
+  --lv-soft: var(--ochre-soft);
+}
 .chip-level[class*="lv-"] {
   background: var(--lv-soft);
   color: var(--lv);
@@ -1759,15 +1763,15 @@ code {
   margin: 6px 0 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(7, 1fr);
 }
 .route::before {
   /* the dotted road between stations */
   content: "";
   position: absolute;
   top: 38px;
-  left: calc(100% / 12);
-  right: calc(100% / 12);
+  left: calc(100% / 14);
+  right: calc(100% / 14);
   border-top: 2px dashed var(--line-strong);
 }
 .route li {
@@ -3341,6 +3345,9 @@ code {
   background: var(--card);
   text-align: left;
   transition: all 0.2s var(--ease);
+}
+.choice-grid .choice:nth-child(5) {
+  grid-column: 1 / -1;
 }
 .choice b {
   font-size: 15px;

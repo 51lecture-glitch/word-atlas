@@ -1,0 +1,8652 @@
+[
+ {
+  "id": "apologise",
+  "w": "apologise",
+  "uk": "/əˈpɒlədʒaɪz/",
+  "us": "/əˈpɑːlədʒaɪz/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "道歉",
+    "en": "To say sorry for something you have done wrong."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He apologised to his teacher for arriving late again.",
+    "zh": "他因再次迟到向老师道歉。"
+   },
+   {
+    "en": "The company finally apologised for the misleading advertisement it had published.",
+    "zh": "公司最终为发布的误导性广告道歉。"
+   }
+  ],
+  "col": [
+   "apologise to sb for sth｜因某事向某人道歉"
+  ],
+  "fam": [
+   "apology (n.)",
+   "apologetic (adj.)"
+  ],
+  "tip": "英式 apologise，美式 apologize；后接 for 说明原因。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "compound",
+  "w": "compound",
+  "uk": "/ˈkɒmpaʊnd/",
+  "us": "/ˈkɑːmpaʊnd/",
+  "senses": [
+   {
+    "pos": "n./adj./v.",
+    "zh": "化合物；复合的；使加重",
+    "en": "A substance made of two or more parts; or to make a problem worse."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Water is a simple compound of hydrogen and oxygen.",
+    "zh": "水是氢和氧构成的简单化合物。"
+   },
+   {
+    "en": "High fuel prices compound the difficulties facing small delivery firms.",
+    "zh": "高油价加重了小物流企业面临的困难。"
+   }
+  ],
+  "col": [
+   "compound word｜复合词",
+   "compound interest｜复利"
+  ],
+  "fam": [
+   "compounding (n.)"
+  ],
+  "tip": "动词重音在后 /kəmˈpaʊnd/，名词形容词重音在前。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "trapped",
+  "w": "trapped",
+  "uk": "/træpt/",
+  "us": "/træpt/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "被困的；陷入的",
+    "en": "Unable to move or escape from a place or situation."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Two drivers were trapped inside their cars after the heavy snow.",
+    "zh": "大雪后两名司机被困在车内。"
+   },
+   {
+    "en": "Many young workers feel trapped in jobs with no chance of promotion.",
+    "zh": "许多年轻员工觉得被困在没有晋升机会的工作里。"
+   }
+  ],
+  "col": [
+   "be trapped in｜被困于",
+   "feel trapped｜感到被困住"
+  ],
+  "fam": [
+   "trap (n./v.)"
+  ],
+  "tip": "be trapped in 后接地点或抽象处境都成立。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "laborious",
+  "w": "laborious",
+  "uk": "/ləˈbɔːriəs/",
+  "us": "/ləˈbɔːriəs/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "费力的；艰苦的",
+    "en": "Needing a lot of time and effort."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Copying every word by hand was a laborious task.",
+    "zh": "逐字手抄是一项费力的工作。"
+   },
+   {
+    "en": "Data cleaning is laborious but essential for reliable research.",
+    "zh": "数据清洗很费力，却是可靠研究的前提。"
+   }
+  ],
+  "col": [
+   "a laborious process｜繁琐的过程"
+  ],
+  "fam": [
+   "labour (n.)",
+   "laboriously (adv.)"
+  ],
+  "tip": "强调“耗时枯燥”，不是“体力重”。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "exasperate",
+  "w": "exasperate",
+  "uk": "/ɪɡˈzɑːspəreɪt/",
+  "us": "/ɪɡˈzæspəreɪt/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "使恼怒；激怒",
+    "en": "To make someone very annoyed, especially by repeating something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "His constant excuses began to exasperate the whole team.",
+    "zh": "他不断的借口开始让整个团队恼火。"
+   },
+   {
+    "en": "Slow internet exasperates customers who work from home.",
+    "zh": "网速慢让居家办公的客户十分烦躁。"
+   }
+  ],
+  "col": [
+   "be exasperated by｜被……激怒"
+  ],
+  "fam": [
+   "exasperation (n.)",
+   "exasperating (adj.)"
+  ],
+  "tip": "程度比 annoy 强，常含“忍无可忍”。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "prejudice",
+  "w": "prejudice",
+  "uk": "/ˈpredʒudɪs/",
+  "us": "/ˈpredʒudɪs/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "偏见；使有偏见",
+    "en": "An unfair opinion formed without enough knowledge."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She fought against prejudice throughout her teaching career.",
+    "zh": "她在整个教学生涯中都在与偏见抗争。"
+   },
+   {
+    "en": "Social media can prejudice readers against people they have never met.",
+    "zh": "社交媒体会让读者对素未谋面的人产生偏见。"
+   }
+  ],
+  "col": [
+   "racial prejudice｜种族偏见",
+   "prejudice against｜对……的偏见"
+  ],
+  "fam": [
+   "prejudiced (adj.)"
+  ],
+  "tip": "prejudice 是“先入为主的成见”，bias 更中性。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "strategies",
+  "w": "strategies",
+  "uk": "/ˈstrætədʒiz/",
+  "us": "/ˈstrætədʒiz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "策略；战略（复数）",
+    "en": "Plans intended to achieve a particular aim."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Teachers shared new strategies for helping weaker students.",
+    "zh": "老师们分享了帮助薄弱学生的新策略。"
+   },
+   {
+    "en": "Retailers need flexible strategies to survive a slowing market.",
+    "zh": "零售商需要灵活策略才能在放缓的市场中生存。"
+   }
+  ],
+  "col": [
+   "coping strategies｜应对策略",
+   "marketing strategies｜营销策略"
+  ],
+  "fam": [
+   "strategy (n. sg.)",
+   "strategic (adj.)"
+  ],
+  "tip": "复数 strategies；单数 strategy，注意拼写 -eg-。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "tourist",
+  "w": "tourist",
+  "uk": "/ˈtʊərɪst/",
+  "us": "/ˈtʊrɪst/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "游客；旅行者",
+    "en": "A person who travels to a place for pleasure."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Every summer thousands of tourists visit the Brighton seafront.",
+    "zh": "每年夏天成千上万的游客来到布莱顿海滨。"
+   },
+   {
+    "en": "The village struggles to cope with tourist numbers in August.",
+    "zh": "这个村庄在八月难以应对游客数量。"
+   }
+  ],
+  "col": [
+   "tourist attraction｜旅游景点",
+   "tourist season｜旅游旺季"
+  ],
+  "fam": [
+   "tourism (n.)",
+   "touristy (adj.)"
+  ],
+  "tip": "tourist 是“游客”，traveller 更强调“旅行者”身份。",
+  "cefr": "YuYang",
+  "topic": "travel"
+ },
+ {
+  "id": "rode",
+  "w": "rode",
+  "uk": "/rəʊd/",
+  "us": "/roʊd/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "骑（ride 的过去式）",
+    "en": "The past tense of ride: sat on and controlled a bike, horse or vehicle."
+   }
+  ],
+  "ex": [
+   {
+    "en": "We rode our bikes along the coast path all afternoon.",
+    "zh": "我们整个下午沿着海岸小路骑车。"
+   },
+   {
+    "en": "She rode the train to London every Monday for work.",
+    "zh": "她每周一坐火车去伦敦上班。"
+   }
+  ],
+  "col": [
+   "rode a bike｜骑自行车"
+  ],
+  "fam": [
+   "ride (v.)",
+   "ridden (v. pp.)"
+  ],
+  "tip": "与 road（路）同音不同义，写作时别写混。",
+  "cefr": "YuYang",
+  "topic": "travel"
+ },
+ {
+  "id": "picturesque",
+  "w": "picturesque",
+  "uk": "/ˌpɪktʃəˈresk/",
+  "us": "/ˌpɪktʃəˈresk/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "风景如画的",
+    "en": "Attractive and pretty, like a picture."
+   }
+  ],
+  "ex": [
+   {
+    "en": "We stayed in a picturesque village in the Cotswolds.",
+    "zh": "我们住在科茨沃尔德一个风景如画的村庄。"
+   },
+   {
+    "en": "The picturesque harbour attracts photographers from all over Europe.",
+    "zh": "如画的港口吸引了全欧洲的摄影师。"
+   }
+  ],
+  "col": [
+   "a picturesque village｜风景如画的村庄"
+  ],
+  "fam": [
+   "picturesquely (adv.)"
+  ],
+  "tip": "多形容村庄、港口、街景，不形容人或食物。",
+  "cefr": "YuYang",
+  "topic": "travel"
+ },
+ {
+  "id": "straps",
+  "w": "straps",
+  "uk": "/stræps/",
+  "us": "/stræps/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "带子；肩带（复数）",
+    "en": "Narrow strips of material used to fasten or carry something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "One of my backpack straps broke on the way to school.",
+    "zh": "去学校的路上我背包的一根背带断了。"
+   },
+   {
+    "en": "The safety straps must be checked before every flight.",
+    "zh": "每次飞行前都必须检查安全带。"
+   }
+  ],
+  "col": [
+   "shoulder straps｜肩带",
+   "fasten the straps｜系紧带子"
+  ],
+  "fam": [
+   "strap (n. sg.)"
+  ],
+  "tip": "单数 strap，注意与 strip（条状物）区分。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "squealed",
+  "w": "squealed",
+  "uk": "/skwiːld/",
+  "us": "/skwiːld/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "（因兴奋或害怕）尖叫；发出刺耳声",
+    "en": "Made a long high sound, usually because of excitement or fear."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The children squealed with delight when the puppy ran into the room.",
+    "zh": "小狗跑进房间时孩子们高兴地尖叫起来。"
+   },
+   {
+    "en": "The old bicycle brakes squealed as we went down the hill.",
+    "zh": "我们下坡时旧自行车的刹车尖叫起来。"
+   }
+  ],
+  "col": [
+   "squeal with delight｜高兴得尖叫"
+  ],
+  "fam": [
+   "squeal (v./n.)"
+  ],
+  "tip": "比 scream 更“尖细短促”，常带孩子气。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "charmer",
+  "w": "charmer",
+  "uk": "/ˈtʃɑːmə(r)/",
+  "us": "/ˈtʃɑːrmər/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "有魅力的人；（贬）会哄人的人",
+    "en": "A person who is attractive and good at pleasing others."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Her little brother is a real charmer and everyone adores him.",
+    "zh": "她弟弟真是个讨人喜欢的小家伙，人人都疼他。"
+   },
+   {
+    "en": "He turned out to be a smooth charmer who never kept his promises.",
+    "zh": "原来他是个嘴甜却从不守诺的人。"
+   }
+  ],
+  "col": [
+   "a smooth charmer｜油嘴滑舌的人"
+  ],
+  "fam": [
+   "charm (n./v.)",
+   "charming (adj.)"
+  ],
+  "tip": "口语里常带一点调侃甚至贬义，看上下文。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "sneaked",
+  "w": "sneaked",
+  "uk": "/sniːkt/",
+  "us": "/sniːkt/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "偷偷地走；偷偷带（sneak 的过去式）",
+    "en": "Moved quietly and secretly so as not to be noticed."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He sneaked out of the house before the alarm rang.",
+    "zh": "他在闹钟响之前偷偷溜出了家。"
+   },
+   {
+    "en": "Some students sneaked snacks into the exam hall.",
+    "zh": "有些学生偷偷把零食带进了考场。"
+   }
+  ],
+  "col": [
+   "sneak in｜偷偷进入",
+   "sneak a look｜偷看一眼"
+  ],
+  "fam": [
+   "sneak (v.)",
+   "sneaky (adj.)"
+  ],
+  "tip": "美式过去式常用 snuck，英式多用 sneaked。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "greece",
+  "w": "Greece",
+  "uk": "/ɡriːs/",
+  "us": "/ɡriːs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "希腊",
+    "en": "A country in south-east Europe with many islands."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Greece is famous for its ancient temples and island beaches.",
+    "zh": "希腊以古代神庙和海岛沙滩闻名。"
+   },
+   {
+    "en": "Many British families spend their summer holiday in Greece.",
+    "zh": "许多英国家庭到希腊度暑假。"
+   }
+  ],
+  "col": [
+   "ancient Greece｜古希腊"
+  ],
+  "fam": [
+   "Greek (adj./n.)"
+  ],
+  "tip": "国家名首字母大写；希腊人是 Greek。",
+  "cefr": "YuYang",
+  "topic": "travel"
+ },
+ {
+  "id": "strand",
+  "w": "strand",
+  "uk": "/strænd/",
+  "us": "/strænd/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "（线、发的）股；使滞留",
+    "en": "One thin thread of rope or hair; or to leave someone unable to move on."
+   }
+  ],
+  "ex": [
+   {
+    "en": "A single strand of her hair was caught on the button.",
+    "zh": "她一根头发挂在了纽扣上。"
+   },
+   {
+    "en": "The storm stranded hundreds of passengers at the airport overnight.",
+    "zh": "暴风雨让数百名旅客滞留机场过夜。"
+   }
+  ],
+  "col": [
+   "a strand of hair｜一缕头发",
+   "be stranded in｜滞留在"
+  ],
+  "fam": [
+   "stranded (adj.)"
+  ],
+  "tip": "a strand of hair 是固定说法，注意量词用 strand。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "truly",
+  "w": "truly",
+  "uk": "/ˈtruːli/",
+  "us": "/ˈtruːli/",
+  "senses": [
+   {
+    "pos": "adv.",
+    "zh": "真正地；确实",
+    "en": "Completely, really, or honestly."
+   }
+  ],
+  "ex": [
+   {
+    "en": "I am truly grateful for all the help you gave me.",
+    "zh": "我真心感谢你给予的所有帮助。"
+   },
+   {
+    "en": "It was a truly remarkable performance for such a young player.",
+    "zh": "对这么年轻的选手来说，这是一场真正出色的表现。"
+   }
+  ],
+  "col": [
+   "truly grateful｜真心感激",
+   "yours truly｜（信末）您诚挚的"
+  ],
+  "fam": [
+   "true (adj.)",
+   "truth (n.)"
+  ],
+  "tip": "拼写为 truly，去掉 e，不是 truely。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "yucky",
+  "w": "yucky",
+  "uk": "/ˈjʌki/",
+  "us": "/ˈjʌki/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "恶心的；令人不快的",
+    "en": "Very unpleasant to look at, smell or taste."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The soup tasted yucky, so nobody finished it.",
+    "zh": "汤尝起来很恶心，没人吃完。"
+   },
+   {
+    "en": "He made a yucky face when asked to eat more vegetables.",
+    "zh": "被要求多吃蔬菜时他做了个嫌弃的表情。"
+   }
+  ],
+  "col": [
+   "taste yucky｜味道恶心"
+  ],
+  "fam": [
+   "yuck (int.)"
+  ],
+  "tip": "儿童口语词，正式写作改用 unpleasant / disgusting。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "insist",
+  "w": "insist",
+  "uk": "/ɪnˈsɪst/",
+  "us": "/ɪnˈsɪst/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "坚持；坚决要求",
+    "en": "To say firmly that something must happen or is true."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She insisted on paying for the meal herself.",
+    "zh": "她坚持自己付饭钱。"
+   },
+   {
+    "en": "The report insists that more funding is needed for rural schools.",
+    "zh": "报告坚称农村学校需要更多资金。"
+   }
+  ],
+  "col": [
+   "insist on doing sth｜坚持做某事",
+   "insist that...｜坚持认为……"
+  ],
+  "fam": [
+   "insistence (n.)",
+   "insistent (adj.)"
+  ],
+  "tip": "insist on + 动名词；insist that + 从句（可用 should）。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "explosive",
+  "w": "explosive",
+  "uk": "/ɪkˈspləʊsɪv/",
+  "us": "/ɪkˈsploʊsɪv/",
+  "senses": [
+   {
+    "pos": "adj./n.",
+    "zh": "爆炸性的；炸药；激增的",
+    "en": "Able to explode; or a substance that explodes; also describing rapid growth."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Police found explosive materials hidden in the abandoned warehouse.",
+    "zh": "警方在废弃仓库发现藏匿的爆炸物。"
+   },
+   {
+    "en": "The country experienced explosive growth in online shopping.",
+    "zh": "该国网购出现了爆炸式增长。"
+   }
+  ],
+  "col": [
+   "explosive growth｜爆炸式增长",
+   "high explosive｜烈性炸药"
+  ],
+  "fam": [
+   "explode (v.)",
+   "explosion (n.)"
+  ],
+  "tip": "经济语境里 explosive growth 是褒义“激增”。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "battling",
+  "w": "battling",
+  "uk": "/ˈbætlɪŋ/",
+  "us": "/ˈbætlɪŋ/",
+  "senses": [
+   {
+    "pos": "v-ing",
+    "zh": "奋力对抗；斗争",
+    "en": "Fighting hard against something difficult."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Small shops are battling to survive against online giants.",
+    "zh": "小商店正奋力对抗网购巨头以求生存。"
+   },
+   {
+    "en": "She spent the winter battling a serious illness.",
+    "zh": "她整个冬天都在与重病抗争。"
+   }
+  ],
+  "col": [
+   "battle against｜与……抗争",
+   "battle with sth｜与某事搏斗"
+  ],
+  "fam": [
+   "battle (n./v.)"
+  ],
+  "tip": "battle 可及物也可 battle with/against，注意搭配。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "overcome",
+  "w": "overcome",
+  "uk": "/ˌəʊvəˈkʌm/",
+  "us": "/ˌoʊvərˈkʌm/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "克服；战胜",
+    "en": "To deal successfully with a problem or difficulty."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She overcame her fear of speaking in public.",
+    "zh": "她克服了当众讲话的恐惧。"
+   },
+   {
+    "en": "The team overcame serious funding problems to finish the project.",
+    "zh": "团队克服严重资金问题完成了项目。"
+   }
+  ],
+  "col": [
+   "overcome difficulties｜克服困难",
+   "be overcome by｜被……压倒"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "过去式 overcame，过去分词 overcome。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "exhausted",
+  "w": "exhausted",
+  "uk": "/ɪɡˈzɔːstɪd/",
+  "us": "/ɪɡˈzɔːstɪd/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "筋疲力尽的；耗尽的",
+    "en": "Extremely tired, or completely used up."
+   }
+  ],
+  "ex": [
+   {
+    "en": "After the ten-kilometre run he felt completely exhausted.",
+    "zh": "十公里跑完后他感到筋疲力尽。"
+   },
+   {
+    "en": "The report warns that fish stocks in the area are nearly exhausted.",
+    "zh": "报告警告该海域鱼类资源几近枯竭。"
+   }
+  ],
+  "col": [
+   "be exhausted from｜因……而疲惫",
+   "exhausted resources｜枯竭的资源"
+  ],
+  "fam": [
+   "exhaust (v./n.)",
+   "exhausting (adj.)"
+  ],
+  "tip": "exhausted 形容“人累”，exhausting 形容“事累人”。",
+  "cefr": "YuYang",
+  "topic": "health"
+ },
+ {
+  "id": "beaten",
+  "w": "beaten",
+  "uk": "/ˈbiːtn/",
+  "us": "/ˈbiːtn/",
+  "senses": [
+   {
+    "pos": "adj./v.",
+    "zh": "被打败的；被捶打的；（beat 的过去分词）",
+    "en": "Defeated; or shaped by repeated hitting."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The home team was beaten three goals to one.",
+    "zh": "主队以 1 比 3 落败。"
+   },
+   {
+    "en": "They followed a narrow beaten path through the field.",
+    "zh": "他们沿着田野间一条被踩出来的窄路走。"
+   }
+  ],
+  "col": [
+   "be beaten by｜被……击败",
+   "off the beaten track｜人迹罕至"
+  ],
+  "fam": [
+   "beat (v.)"
+  ],
+  "tip": "off the beaten track 是固定表达，指“冷门、小众”。",
+  "cefr": "YuYang",
+  "topic": "sport"
+ },
+ {
+  "id": "rehearse",
+  "w": "rehearse",
+  "uk": "/rɪˈhɜːs/",
+  "us": "/rɪˈhɜːrs/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "排练；预演",
+    "en": "To practise a play, speech or performance before doing it publicly."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The class rehearsed the school play every afternoon.",
+    "zh": "全班每天下午排练校园剧。"
+   },
+   {
+    "en": "Candidates rehearse their answers before important interviews.",
+    "zh": "求职者在重要面试前会预演自己的回答。"
+   }
+  ],
+  "col": [
+   "rehearse a play｜排练戏剧"
+  ],
+  "fam": [
+   "rehearsal (n.)"
+  ],
+  "tip": "注意 h 不发音 /rɪˈhɜːs/。",
+  "cefr": "YuYang",
+  "topic": "arts"
+ },
+ {
+  "id": "orally",
+  "w": "orally",
+  "uk": "/ˈɔːrəli/",
+  "us": "/ˈɔːrəli/",
+  "senses": [
+   {
+    "pos": "adv.",
+    "zh": "口头地；口服地",
+    "en": "By speaking rather than writing; or by mouth."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Students will be examined orally at the end of the term.",
+    "zh": "学期末学生将接受口试。"
+   },
+   {
+    "en": "This medicine should be taken orally twice a day.",
+    "zh": "这种药应每天口服两次。"
+   }
+  ],
+  "col": [
+   "take a medicine orally｜口服药物",
+   "answer orally｜口头回答"
+  ],
+  "fam": [
+   "oral (adj.)"
+  ],
+  "tip": "医学语境等于“口服”，考试语境等于“口试”。",
+  "cefr": "YuYang",
+  "topic": "health"
+ },
+ {
+  "id": "formal",
+  "w": "formal",
+  "uk": "/ˈfɔːml/",
+  "us": "/ˈfɔːrml/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "正式的；正规的",
+    "en": "Following official or serious rules and style."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Please write a formal letter to the council about the parking problem.",
+    "zh": "请就停车问题给市政会写一封正式信函。"
+   },
+   {
+    "en": "He has no formal training in economics but reads widely.",
+    "zh": "他没有正规的经济学训练，但阅读广泛。"
+   }
+  ],
+  "col": [
+   "formal education｜正规教育",
+   "formal wear｜正装"
+  ],
+  "fam": [
+   "formally (adv.)",
+   "formality (n.)"
+  ],
+  "tip": "formal 反义 informal，指“场合正式”而非“人正经”。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "thesaurus",
+  "w": "Thesaurus",
+  "uk": "/θɪˈsɔːrəs/",
+  "us": "/θɪˈsɔːrəs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "同义词词典",
+    "en": "A book or tool that lists words with similar meanings."
+   }
+  ],
+  "ex": [
+   {
+    "en": "I used a thesaurus to find a better word for 'big'.",
+    "zh": "我用同义词词典找“big”的更佳替换词。"
+   },
+   {
+    "en": "A thesaurus helps writers avoid repeating the same word.",
+    "zh": "同义词词典能帮作者避免重复用词。"
+   }
+  ],
+  "col": [
+   "consult a thesaurus｜查同义词词典"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "复数为 thesauri 或 thesauruses；词根意为“宝库”。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "modal",
+  "w": "modal",
+  "uk": "/ˈməʊdl/",
+  "us": "/ˈmoʊdl/",
+  "senses": [
+   {
+    "pos": "adj./n.",
+    "zh": "情态的；情态动词",
+    "en": "A verb such as can, must or should that shows possibility or obligation."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Modal verbs like 'should' soften advice in English.",
+    "zh": "像 should 这样的情态动词能让建议更委婉。"
+   },
+   {
+    "en": "The exercise asks students to choose the correct modal for each sentence.",
+    "zh": "这道练习要求学生为每个句子选择正确的情态动词。"
+   }
+  ],
+  "col": [
+   "modal verb｜情态动词"
+  ],
+  "fam": [
+   "modality (n.)"
+  ],
+  "tip": "常见情态动词：can, may, must, should, would, might。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "laces",
+  "w": "laces",
+  "uk": "/ˈleɪsɪz/",
+  "us": "/ˈleɪsɪz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "鞋带；（复数）",
+    "en": "Thin strings used to tie shoes or clothes."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He tied his laces carefully before the race.",
+    "zh": "比赛前他仔细系好鞋带。"
+   },
+   {
+    "en": "Children often learn to tie their laces around the age of six.",
+    "zh": "孩子通常在六岁左右学会系鞋带。"
+   }
+  ],
+  "col": [
+   "tie your laces｜系鞋带",
+   "shoe laces｜鞋带"
+  ],
+  "fam": [
+   "lace (n./v.)"
+  ],
+  "tip": "英式口语常说 shoe laces，美式多说 shoelaces。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "slime",
+  "w": "slime",
+  "uk": "/slaɪm/",
+  "us": "/slaɪm/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "黏液；软泥；（玩具）史莱姆",
+    "en": "Thick wet slippery substance, real or as a toy."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The children made green slime for a science experiment.",
+    "zh": "孩子们为科学实验做了绿色史莱姆。"
+   },
+   {
+    "en": "Thick slime covered the rocks near the harbour.",
+    "zh": "港口附近的岩石上覆着厚厚的黏液。"
+   }
+  ],
+  "col": [
+   "a trail of slime｜一道黏液痕迹"
+  ],
+  "fam": [
+   "slimy (adj.)"
+  ],
+  "tip": "既可指真实黏液，也可指儿童玩具史莱姆。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "ulfberth",
+  "w": "Ulfberth",
+  "uk": "/ˈʊlfbɜːθ/",
+  "us": "/ˈʊlfbɜːrθ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "乌尔夫伯特（中世纪维京剑上的铭文名）",
+    "en": "A name inscribed on famous Viking swords of the early Middle Ages."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The museum displayed a Viking sword marked with the name Ulfberth.",
+    "zh": "博物馆展出了一把刻有乌尔夫伯特之名的维京剑。"
+   },
+   {
+    "en": "Ulfberth blades were prized for their unusually strong steel.",
+    "zh": "乌尔夫伯特剑因钢材异常坚韧而珍贵。"
+   }
+  ],
+  "col": [
+   "an Ulfberth sword｜乌尔夫伯特剑"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "专有名词，出自历史文本，日常几乎不用。",
+  "cefr": "YuYang",
+  "topic": "history"
+ },
+ {
+  "id": "wealth",
+  "w": "wealth",
+  "uk": "/welθ/",
+  "us": "/welθ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "财富；大量",
+    "en": "A large amount of money or possessions."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The family lost most of its wealth during the war.",
+    "zh": "这个家族在战争中失去了大部分财富。"
+   },
+   {
+    "en": "The region has a wealth of wildlife along its coastline.",
+    "zh": "该地区海岸线拥有丰富的野生动植物。"
+   }
+  ],
+  "col": [
+   "a wealth of｜大量的",
+   "accumulate wealth｜积累财富"
+  ],
+  "fam": [
+   "wealthy (adj.)"
+  ],
+  "tip": "a wealth of = 大量的，不是说“财富的”。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "status",
+  "w": "status",
+  "uk": "/ˈsteɪtəs/",
+  "us": "/ˈsteɪtəs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "地位；状态",
+    "en": "Social position, or the current situation of something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Owning a car no longer brings the social status it once did.",
+    "zh": "拥有汽车不再带来以往的社会地位。"
+   },
+   {
+    "en": "Please check the status of your application online.",
+    "zh": "请在线查询你的申请状态。"
+   }
+  ],
+  "col": [
+   "social status｜社会地位",
+   "current status｜当前状态"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "不可数，不说 a status（作“状态”时可用 the status of）。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "prestige",
+  "w": "prestige",
+  "uk": "/preˈstiːʒ/",
+  "us": "/preˈstiːʒ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "声望；威信",
+    "en": "Respect and admiration that comes from success or importance."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The university enjoys great prestige among employers.",
+    "zh": "这所大学在雇主中享有很高声望。"
+   },
+   {
+    "en": "Many parents still value the prestige of a traditional degree.",
+    "zh": "许多家长仍看重传统学位的声望。"
+   }
+  ],
+  "col": [
+   "a prestige project｜形象工程",
+   "national prestige｜国家声望"
+  ],
+  "fam": [
+   "prestigious (adj.)"
+  ],
+  "tip": "不可数；形容词 prestigious 更常用。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "solid",
+  "w": "solid",
+  "uk": "/ˈsɒlɪd/",
+  "us": "/ˈsɑːlɪd/",
+  "senses": [
+   {
+    "pos": "adj./n.",
+    "zh": "固体的；坚实的；扎实的",
+    "en": "Hard and firm, not liquid or gas; also strong and reliable."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Ice becomes solid water when the temperature falls below zero.",
+    "zh": "温度降到零下时冰成为固态水。"
+   },
+   {
+    "en": "She built a solid reputation as a careful researcher.",
+    "zh": "她以严谨的研究者形象建立了扎实声誉。"
+   }
+  ],
+  "col": [
+   "solid evidence｜确凿证据",
+   "solid foundation｜坚实基础"
+  ],
+  "fam": [
+   "solidify (v.)",
+   "solidity (n.)"
+  ],
+  "tip": "solid 形容“理由、证据”时表示“确凿”。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "gas",
+  "w": "gas",
+  "uk": "/ɡæs/",
+  "us": "/ɡæs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "气体；燃气；汽油（美）",
+    "en": "A substance like air; or fuel used for heating and cooking."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Water turns into gas when it boils at one hundred degrees.",
+    "zh": "水在一百度沸腾时变成气体。"
+   },
+   {
+    "en": "Gas prices rose sharply after the supply cut.",
+    "zh": "供应中断后燃气价格大幅上涨。"
+   }
+  ],
+  "col": [
+   "natural gas｜天然气",
+   "gas bill｜燃气费"
+  ],
+  "fam": [
+   "gaseous (adj.)"
+  ],
+  "tip": "美式口语 gas 也指汽油（=petrol）。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "liquid",
+  "w": "liquid",
+  "uk": "/ˈlɪkwɪd/",
+  "us": "/ˈlɪkwɪd/",
+  "senses": [
+   {
+    "pos": "n./adj.",
+    "zh": "液体；液态的",
+    "en": "A substance that flows freely, like water."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Keep the liquid in a cool place away from sunlight.",
+    "zh": "把液体存放在阴凉避光处。"
+   },
+   {
+    "en": "The patient was only allowed to take liquid food.",
+    "zh": "病人只能进食流质食物。"
+   }
+  ],
+  "col": [
+   "liquid nitrogen｜液氮",
+   "turn into liquid｜变成液体"
+  ],
+  "fam": [
+   "liquidity (n.)"
+  ],
+  "tip": "物质三态：solid / liquid / gas。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "vapour",
+  "w": "vapour",
+  "uk": "/ˈveɪpə(r)/",
+  "us": "/ˈveɪpər/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "蒸汽；水汽",
+    "en": "Tiny drops of water or another substance floating in the air."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Vapour rose from the hot cup of tea.",
+    "zh": "热茶杯上冒起水汽。"
+   },
+   {
+    "en": "The plant releases water vapour through its leaves.",
+    "zh": "植物通过叶片释放水汽。"
+   }
+  ],
+  "col": [
+   "water vapour｜水蒸气"
+  ],
+  "fam": [
+   "vaporise (v.)"
+  ],
+  "tip": "英式 vapour，美式 vapor。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "copper",
+  "w": "copper",
+  "uk": "/ˈkɒpə(r)/",
+  "us": "/ˈkɑːpər/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "铜；铜色",
+    "en": "A reddish-brown metal used in wires and coins."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Copper is widely used for electrical wiring.",
+    "zh": "铜被广泛用于电线。"
+   },
+   {
+    "en": "The old church roof was covered in green copper.",
+    "zh": "老教堂屋顶覆着绿色的铜板。"
+   }
+  ],
+  "col": [
+   "copper wire｜铜线"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "铜的化学符号 Cu，不可数。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "dissolve",
+  "w": "dissolve",
+  "uk": "/dɪˈzɒlv/",
+  "us": "/dɪˈzɑːlv/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "溶解；解散",
+    "en": "To mix into a liquid and become part of it; or to end officially."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Stir the sugar until it dissolves completely in the water.",
+    "zh": "搅拌糖直到完全溶于水。"
+   },
+   {
+    "en": "The committee was dissolved after the scandal.",
+    "zh": "丑闻之后该委员会被解散。"
+   }
+  ],
+  "col": [
+   "dissolve in water｜溶于水",
+   "dissolve a company｜解散公司"
+  ],
+  "fam": [
+   "dissolution (n.)"
+  ],
+  "tip": "dissolve 是“溶进液体”，melt 是“受热融化”。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "soluble",
+  "w": "soluble",
+  "uk": "/ˈsɒljəbl/",
+  "us": "/ˈsɑːljəbl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "可溶解的",
+    "en": "Able to be dissolved in a liquid."
+   }
+  ],
+  "ex": [
+   {
+    "en": "This powder is soluble in warm water.",
+    "zh": "这种粉末可溶于温水。"
+   },
+   {
+    "en": "Some vitamins are soluble in fat rather than water.",
+    "zh": "有些维生素溶于脂肪而非水。"
+   }
+  ],
+  "col": [
+   "water-soluble｜水溶性的"
+  ],
+  "fam": [
+   "solubility (n.)"
+  ],
+  "tip": "反义 insoluble，注意重音在第一音节。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "insoluble",
+  "w": "insoluble",
+  "uk": "/ɪnˈsɒljəbl/",
+  "us": "/ɪnˈsɑːljəbl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "不可溶解的；无法解决的",
+    "en": "Not able to dissolve; or impossible to solve."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Sand is insoluble in water, so it sinks to the bottom.",
+    "zh": "沙子不溶于水，会沉到水底。"
+   },
+   {
+    "en": "The two sides face an insoluble disagreement over land use.",
+    "zh": "双方在土地使用上存在无法解决的分歧。"
+   }
+  ],
+  "col": [
+   "insoluble in water｜不溶于水"
+  ],
+  "fam": [
+   "solubility (n.)"
+  ],
+  "tip": "科学语境指“不溶”，也可引申为“无解的难题”。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "solution",
+  "w": "solution",
+  "uk": "/səˈluːʃn/",
+  "us": "/səˈluːʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "溶液；解决办法",
+    "en": "A liquid mixture; or a way to deal with a problem."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Add salt until a clear solution forms.",
+    "zh": "加盐直到形成澄清溶液。"
+   },
+   {
+    "en": "Remote working is only a partial solution to traffic congestion.",
+    "zh": "远程办公只是交通拥堵的部分解决方案。"
+   }
+  ],
+  "col": [
+   "a solution to｜……的解决方案",
+   "salt solution｜盐溶液"
+  ],
+  "fam": [
+   "solve (v.)",
+   "soluble (adj.)"
+  ],
+  "tip": "表示“解决办法”时用 solution to，不用 of。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "predict",
+  "w": "predict",
+  "uk": "/prɪˈdɪkt/",
+  "us": "/prɪˈdɪkt/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "预测；预言",
+    "en": "To say what you think will happen in the future."
+   }
+  ],
+  "ex": [
+   {
+    "en": "It is hard to predict what the weather will be like next weekend.",
+    "zh": "很难预测下周末的天气。"
+   },
+   {
+    "en": "Analysts predict slower retail growth next year.",
+    "zh": "分析师预测明年零售增长会放缓。"
+   }
+  ],
+  "col": [
+   "predict the outcome｜预测结果",
+   "hard to predict｜难以预测"
+  ],
+  "fam": [
+   "prediction (n.)",
+   "predictable (adj.)"
+  ],
+  "tip": "predict 后不能直接跟 that 省略？可以，但注意别加 about。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "photocopy",
+  "w": "photocopy",
+  "uk": "/ˈfəʊtəʊkɒpi/",
+  "us": "/ˈfoʊtoʊkɑːpi/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "复印件；复印",
+    "en": "A copy made by a machine; or to make such a copy."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Could you photocopy this page for the whole class?",
+    "zh": "你能把这一页给全班复印一下吗？"
+   },
+   {
+    "en": "Please keep a photocopy of your passport before travelling.",
+    "zh": "出行前请留存护照复印件。"
+   }
+  ],
+  "col": [
+   "make a photocopy｜复印一份"
+  ],
+  "fam": [
+   "photocopier (n.)"
+  ],
+  "tip": "photocopy 是“复印”，photo 是“照片”，别混。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "ascending",
+  "w": "ascending",
+  "uk": "/əˈsendɪŋ/",
+  "us": "/əˈsendɪŋ/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "上升的；递增的",
+    "en": "Moving or arranged from low to high."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Please list the numbers in ascending order.",
+    "zh": "请把数字按升序排列。"
+   },
+   {
+    "en": "The path follows an ascending ridge towards the summit.",
+    "zh": "小路沿上升的山脊通往山顶。"
+   }
+  ],
+  "col": [
+   "ascending order｜升序"
+  ],
+  "fam": [
+   "ascend (v.)",
+   "ascent (n.)"
+  ],
+  "tip": "反义 descending；排序题高频术语。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "cursed",
+  "w": "cursed",
+  "uk": "/ˈkɜːsɪd/",
+  "us": "/ˈkɜːrsɪd/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "被诅咒的；倒霉的",
+    "en": "Said to have bad luck or magic against it."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Local people believe the old mill is cursed.",
+    "zh": "当地人相信那座老磨坊被诅咒了。"
+   },
+   {
+    "en": "The team seemed cursed after losing three finals in a row.",
+    "zh": "连输三场决赛后这支球队像是中了咒。"
+   }
+  ],
+  "col": [
+   "a cursed place｜被诅咒的地方"
+  ],
+  "fam": [
+   "curse (n./v.)"
+  ],
+  "tip": "作形容词读 /ˈkɜːsɪd/，不是 /kɜːst/（动词过去式）。",
+  "cefr": "YuYang",
+  "topic": "history"
+ },
+ {
+  "id": "descending",
+  "w": "descending",
+  "uk": "/dɪˈsendɪŋ/",
+  "us": "/dɪˈsendɪŋ/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "下降的；递减的",
+    "en": "Moving or arranged from high to low."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Sort the results in descending order of price.",
+    "zh": "把结果按价格降序排列。"
+   },
+   {
+    "en": "The plane began its descending path towards the runway.",
+    "zh": "飞机开始沿下降航线靠近跑道。"
+   }
+  ],
+  "col": [
+   "descending order｜降序"
+  ],
+  "fam": [
+   "descend (v.)",
+   "descent (n.)"
+  ],
+  "tip": "与 ascending 成对记：asc / desc。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "description",
+  "w": "description",
+  "uk": "/dɪˈskrɪpʃn/",
+  "us": "/dɪˈskrɪpʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "描述；说明",
+    "en": "Words that tell what someone or something is like."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The police asked for a detailed description of the missing bag.",
+    "zh": "警方要求详细描述丢失的包。"
+   },
+   {
+    "en": "Her description of village life was vivid and honest.",
+    "zh": "她对乡村生活的描述生动而真实。"
+   }
+  ],
+  "col": [
+   "a detailed description｜详细描述",
+   "beyond description｜难以形容"
+  ],
+  "fam": [
+   "describe (v.)",
+   "descriptive (adj.)"
+  ],
+  "tip": "job description 是“岗位说明”，职场高频。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "task",
+  "w": "task",
+  "uk": "/tɑːsk/",
+  "us": "/tæsk/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "任务；工作",
+    "en": "A piece of work that must be done."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Cleaning the kitchen is my least favourite task.",
+    "zh": "打扫厨房是我最不喜欢的家务。"
+   },
+   {
+    "en": "The committee set itself the task of cutting costs by ten percent.",
+    "zh": "委员会给自己定了削减一成成本的任务。"
+   }
+  ],
+  "col": [
+   "a difficult task｜艰难的任务",
+   "take sb to task｜责备某人"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "task 强调“被分配的具体工作”，job 侧重“职业”。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "personification",
+  "w": "personification",
+  "uk": "/pəˌsɒnɪfɪˈkeɪʃn/",
+  "us": "/pərˌsɑːnɪfɪˈkeɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "拟人（修辞）；化身",
+    "en": "Giving human qualities to things, or a perfect example of a quality."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The poem uses personification when it calls the wind 'angry'.",
+    "zh": "这首诗把风称为“愤怒的”，用了拟人手法。"
+   },
+   {
+    "en": "She is the personification of patience with young learners.",
+    "zh": "她对低龄学习者就是耐心的化身。"
+   }
+  ],
+  "col": [
+   "the personification of｜……的化身"
+  ],
+  "fam": [
+   "personify (v.)"
+  ],
+  "tip": "修辞三大件：simile / metaphor / personification。",
+  "cefr": "YuYang",
+  "topic": "arts"
+ },
+ {
+  "id": "varied",
+  "w": "varied",
+  "uk": "/ˈveərid/",
+  "us": "/ˈverid/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "多样的；各不相同的",
+    "en": "Of many different kinds."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The course offers a varied programme of talks and trips.",
+    "zh": "该课程提供多样的讲座与出行安排。"
+   },
+   {
+    "en": "Her work experience is varied, from farming to finance.",
+    "zh": "她的工作经历很丰富，从农业到金融都有。"
+   }
+  ],
+  "col": [
+   "a varied diet｜多样化饮食"
+  ],
+  "fam": [
+   "vary (v.)",
+   "variety (n.)"
+  ],
+  "tip": "varied 是形容词“多样的”，various 是“若干不同的”。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "descriptive",
+  "w": "descriptive",
+  "uk": "/dɪˈskrɪptɪv/",
+  "us": "/dɪˈskrɪptɪv/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "描述性的；描写的",
+    "en": "Giving a picture in words of what something is like."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Write a descriptive paragraph about your favourite place.",
+    "zh": "写一段描写你最喜欢的地方的文字。"
+   },
+   {
+    "en": "The report is descriptive rather than analytical.",
+    "zh": "这份报告偏描述而非分析。"
+   }
+  ],
+  "col": [
+   "descriptive writing｜描写文",
+   "descriptive statistics｜描述性统计"
+  ],
+  "fam": [
+   "describe (v.)",
+   "description (n.)"
+  ],
+  "tip": "作文类型：narrative / descriptive / argumentative。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "thrived",
+  "w": "thrived",
+  "uk": "/θraɪvd/",
+  "us": "/θraɪvd/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "兴旺；茁壮成长（thrive 的过去式）",
+    "en": "Grew strong and successful."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The small bakery thrived after it started selling online.",
+    "zh": "这家小面包店开始线上销售后生意兴隆。"
+   },
+   {
+    "en": "These plants thrived in the mild coastal climate.",
+    "zh": "这些植物在温和的沿海气候中长得很好。"
+   }
+  ],
+  "col": [
+   "thrive on｜因……而兴旺"
+  ],
+  "fam": [
+   "thrive (v.)",
+   "thriving (adj.)"
+  ],
+  "tip": "过去式 thrived 或 throve，常用 thrived。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "graceful",
+  "w": "graceful",
+  "uk": "/ˈɡreɪsfl/",
+  "us": "/ˈɡreɪsfl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "优雅的；得体的",
+    "en": "Moving or behaving smoothly and attractively."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The dancer made a graceful turn across the stage.",
+    "zh": "舞者在台上优雅地转了一圈。"
+   },
+   {
+    "en": "She gave a graceful reply even when criticised unfairly.",
+    "zh": "即使受到不公批评，她的回应依然得体。"
+   }
+  ],
+  "col": [
+   "a graceful movement｜优雅的动作"
+  ],
+  "fam": [
+   "grace (n.)",
+   "gracefully (adv.)"
+  ],
+  "tip": "形容动作、姿态、回应；不形容衣服款式（用 elegant）。",
+  "cefr": "YuYang",
+  "topic": "arts"
+ },
+ {
+  "id": "shimmering",
+  "w": "shimmering",
+  "uk": "/ˈʃɪmərɪŋ/",
+  "us": "/ˈʃɪmərɪŋ/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "闪闪发光的；微微颤动的",
+    "en": "Shining with a soft, unsteady light."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The shimmering sea stretched to the horizon.",
+    "zh": "波光粼粼的大海一直延伸到地平线。"
+   },
+   {
+    "en": "Heat haze left the road shimmering in the afternoon sun.",
+    "zh": "热浪让路面在午后阳光下微微闪动。"
+   }
+  ],
+  "col": [
+   "shimmering water｜波光粼粼的水面"
+  ],
+  "fam": [
+   "shimmer (v./n.)"
+  ],
+  "tip": "强调“微微晃动地闪”，比 shining 更柔。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "molten",
+  "w": "molten",
+  "uk": "/ˈməʊltən/",
+  "us": "/ˈmoʊltən/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "熔化的；熔融的",
+    "en": "Metal or rock made liquid by very high heat."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Molten rock flowed slowly down the side of the volcano.",
+    "zh": "熔岩沿着火山坡缓慢流下。"
+   },
+   {
+    "en": "Workers pour molten steel into moulds.",
+    "zh": "工人把钢水倒进模具。"
+   }
+  ],
+  "col": [
+   "molten lava｜熔岩",
+   "molten steel｜钢水"
+  ],
+  "fam": [
+   "melt (v.)"
+  ],
+  "tip": "只用于高温熔化的金属、岩石、玻璃。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "thieves",
+  "w": "thieves",
+  "uk": "/θiːvz/",
+  "us": "/θiːvz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "小偷（thief 的复数）",
+    "en": "People who steal things."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Two thieves broke into the shop during the night.",
+    "zh": "两名小偷夜里闯进了商店。"
+   },
+   {
+    "en": "Bicycle thieves are a common problem in university towns.",
+    "zh": "自行车盗窃在大学城是常见问题。"
+   }
+  ],
+  "col": [
+   "a gang of thieves｜一伙小偷"
+  ],
+  "fam": [
+   "thief (n. sg.)",
+   "theft (n.)"
+  ],
+  "tip": "不规则复数：thief → thieves，同 -f 变 -ves（leaf, knife）。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "dictation",
+  "w": "dictation",
+  "uk": "/dɪkˈteɪʃn/",
+  "us": "/dɪkˈteɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "听写；口述",
+    "en": "An exercise in which someone reads aloud and you write it down."
+   }
+  ],
+  "ex": [
+   {
+    "en": "We have a short dictation at the start of every English lesson.",
+    "zh": "每节英语课开始我们都有一次简短听写。"
+   },
+   {
+    "en": "The secretary took the letter down from dictation.",
+    "zh": "秘书按口述记录下这封信。"
+   }
+  ],
+  "col": [
+   "a dictation exercise｜听写练习"
+  ],
+  "fam": [
+   "dictate (v.)"
+  ],
+  "tip": "课堂听写是 dictation，不是 listening test。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "petite",
+  "w": "petite",
+  "uk": "/pəˈtiːt/",
+  "us": "/pəˈtiːt/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "（女子）娇小的",
+    "en": "Small and neat, used especially of a woman."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She bought a petite jacket that fitted her perfectly.",
+    "zh": "她买了一件很合身的娇小版外套。"
+   },
+   {
+    "en": "The brand now offers petite sizes for shorter customers.",
+    "zh": "该品牌现在为身材矮小的顾客提供娇小尺码。"
+   }
+  ],
+  "col": [
+   "petite size｜娇小尺码"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "源自法语，只形容女性身材，含褒义。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "diminutive",
+  "w": "diminutive",
+  "uk": "/dɪˈmɪnjətɪv/",
+  "us": "/dɪˈmɪnjətɪv/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "极小的；指小的",
+    "en": "Extremely small; also a word form showing smallness."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The diminutive goalkeeper surprised everyone with his saves.",
+    "zh": "这位身材矮小的守门员以扑救让所有人吃惊。"
+   },
+   {
+    "en": "In English, '-let' is a diminutive ending, as in 'booklet'.",
+    "zh": "英语中 -let 是指小后缀，如 booklet。"
+   }
+  ],
+  "col": [
+   "a diminutive figure｜矮小的身影"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "比 small 更书面，常含“小而可爱/不起眼”。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "attractive",
+  "w": "attractive",
+  "uk": "/əˈtræktɪv/",
+  "us": "/əˈtræktɪv/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "有吸引力的；好看的",
+    "en": "Pleasing to look at or interesting to have."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The town has an attractive old harbour and narrow streets.",
+    "zh": "这座小镇有迷人的老港和狭窄街道。"
+   },
+   {
+    "en": "Lower rents make the area attractive to young families.",
+    "zh": "较低的租金让该地区对年轻家庭很有吸引力。"
+   }
+  ],
+  "col": [
+   "attractive to sb｜对某人有吸引力",
+   "an attractive offer｜有吸引力的条件"
+  ],
+  "fam": [
+   "attract (v.)",
+   "attraction (n.)"
+  ],
+  "tip": "attractive to 后接人，不说 attractive for sb。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "glory",
+  "w": "glory",
+  "uk": "/ˈɡlɔːri/",
+  "us": "/ˈɡlɔːri/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "荣耀；壮丽",
+    "en": "Great honour and praise, or great beauty."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The team returned home in glory after winning the final.",
+    "zh": "球队赢得决赛后荣归故里。"
+   },
+   {
+    "en": "We watched the glory of the sunset over the sea.",
+    "zh": "我们看着海面上日落的壮丽景色。"
+   }
+  ],
+  "col": [
+   "in glory｜荣耀地",
+   "the glory days｜辉煌时期"
+  ],
+  "fam": [
+   "glorious (adj.)"
+  ],
+  "tip": "不可数；glory days 指“当年辉煌”。",
+  "cefr": "YuYang",
+  "topic": "sport"
+ },
+ {
+  "id": "trace",
+  "w": "trace",
+  "uk": "/treɪs/",
+  "us": "/treɪs/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "痕迹；追踪；少量",
+    "en": "A small sign that something existed; or to find by following signs."
+   }
+  ],
+  "ex": [
+   {
+    "en": "There was no trace of the missing dog after the storm.",
+    "zh": "风暴过后那只失踪的狗毫无踪迹。"
+   },
+   {
+    "en": "Researchers traced the pollution back to a single factory.",
+    "zh": "研究者把污染追溯到了一家工厂。"
+   }
+  ],
+  "col": [
+   "trace back to｜追溯到",
+   "without trace｜无影无踪"
+  ],
+  "fam": [
+   "traceable (adj.)"
+  ],
+  "tip": "a trace of = 一丝，如 a trace of irony。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "patrol",
+  "w": "patrol",
+  "uk": "/pəˈtrəʊl/",
+  "us": "/pəˈtroʊl/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "巡逻；巡逻队",
+    "en": "The act of moving around an area to keep it safe."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Police patrol the seafront more often during summer.",
+    "zh": "夏季警察更频繁地在海滨巡逻。"
+   },
+   {
+    "en": "A night patrol found the gate left open.",
+    "zh": "夜间巡逻发现大门没关。"
+   }
+  ],
+  "col": [
+   "on patrol｜在巡逻中",
+   "a police patrol｜警察巡逻队"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "过去式 patrolled，双写 l（英式）。",
+  "cefr": "YuYang",
+  "topic": "government"
+ },
+ {
+  "id": "obscurity",
+  "w": "obscurity",
+  "uk": "/əbˈskjʊərəti/",
+  "us": "/əbˈskjʊrəti/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "默默无闻；晦涩",
+    "en": "The state of being unknown, or of being hard to understand."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The band lived in obscurity for years before their first hit.",
+    "zh": "这支乐队在成名前默默无闻多年。"
+   },
+   {
+    "en": "The poem's obscurity makes it difficult for students.",
+    "zh": "这首诗的晦涩让学生难以理解。"
+   }
+  ],
+  "col": [
+   "fade into obscurity｜归于沉寂"
+  ],
+  "fam": [
+   "obscure (adj./v.)"
+  ],
+  "tip": "out of obscurity = 从默默无闻中走出来。",
+  "cefr": "YuYang",
+  "topic": "arts"
+ },
+ {
+  "id": "etched",
+  "w": "etched",
+  "uk": "/etʃt/",
+  "us": "/etʃt/",
+  "senses": [
+   {
+    "pos": "adj./v.",
+    "zh": "蚀刻的；深深印在（记忆）里的",
+    "en": "Cut into a surface; or fixed firmly in the memory."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Her name was etched into the silver cup.",
+    "zh": "她的名字被刻在银杯上。"
+   },
+   {
+    "en": "That first day at school is etched in my memory.",
+    "zh": "上学第一天的情景深深刻在我记忆里。"
+   }
+  ],
+  "col": [
+   "be etched in memory｜铭刻在记忆中"
+  ],
+  "fam": [
+   "etch (v.)",
+   "etching (n.)"
+  ],
+  "tip": "be etched on/in one's memory 是固定表达。",
+  "cefr": "YuYang",
+  "topic": "arts"
+ },
+ {
+  "id": "drudgery",
+  "w": "drudgery",
+  "uk": "/ˈdrʌdʒəri/",
+  "us": "/ˈdrʌdʒəri/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "苦差事；单调乏味的工作",
+    "en": "Hard, boring work that must be done repeatedly."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Machines have taken much of the drudgery out of farm work.",
+    "zh": "机器替农业劳动去掉了大量枯燥苦活。"
+   },
+   {
+    "en": "She escaped the drudgery of office filing by changing jobs.",
+    "zh": "她换工作摆脱了办公室归档的枯燥。"
+   }
+  ],
+  "col": [
+   "the drudgery of｜……的枯燥"
+  ],
+  "fam": [
+   "drudge (n./v.)"
+  ],
+  "tip": "不可数，常与 escape / relieve 搭配。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "destiny",
+  "w": "destiny",
+  "uk": "/ˈdestəni/",
+  "us": "/ˈdestəni/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "命运；天命",
+    "en": "What is certain to happen to someone in the future."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He believed it was his destiny to become a teacher.",
+    "zh": "他相信成为教师是他的命运。"
+   },
+   {
+    "en": "The novel asks whether people can control their own destiny.",
+    "zh": "这部小说追问人能否掌控自己的命运。"
+   }
+  ],
+  "col": [
+   "control one's destiny｜掌控命运"
+  ],
+  "fam": [
+   "destined (adj.)"
+  ],
+  "tip": "destiny 偏“注定”，fate 更中性甚至带悲剧感。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "glimpse",
+  "w": "glimpse",
+  "uk": "/ɡlɪmps/",
+  "us": "/ɡlɪmps/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "一瞥；瞥见",
+    "en": "A quick look at someone or something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "I caught a glimpse of the sea between the buildings.",
+    "zh": "我从楼缝间瞥见了大海。"
+   },
+   {
+    "en": "The report offers a glimpse into how small shops survive.",
+    "zh": "报告让人一窥小店铺如何生存。"
+   }
+  ],
+  "col": [
+   "catch a glimpse of｜瞥见",
+   "a glimpse into｜对……的一瞥"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "catch a glimpse of 是固定搭配，不用 take。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "souls",
+  "w": "souls",
+  "uk": "/səʊlz/",
+  "us": "/soʊlz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "灵魂；人（复数）",
+    "en": "Spirits of people; or people themselves."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The old story says the souls of sailors still walk the shore.",
+    "zh": "古老传说称水手的灵魂仍在岸边游走。"
+   },
+   {
+    "en": "Not a soul was left in the village after the flood warning.",
+    "zh": "洪水警报后村里一个人都没留下。"
+   }
+  ],
+  "col": [
+   "not a soul｜一个人也没有",
+   "body and soul｜身心"
+  ],
+  "fam": [
+   "soul (n. sg.)"
+  ],
+  "tip": "not a soul = 一个人也没有，比 nobody 更有画面感。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "enriches",
+  "w": "enriches",
+  "uk": "/ɪnˈrɪtʃɪz/",
+  "us": "/ɪnˈrɪtʃɪz/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "使丰富；使富裕",
+    "en": "Improves the quality of something, or makes someone richer."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Travel enriches our understanding of other cultures.",
+    "zh": "旅行丰富了我们对他文化的理解。"
+   },
+   {
+    "en": "The new port enriches the whole region.",
+    "zh": "新港口让整个地区富裕起来。"
+   }
+  ],
+  "col": [
+   "enrich one's life｜丰富人生"
+  ],
+  "fam": [
+   "enrich (v.)",
+   "enrichment (n.)"
+  ],
+  "tip": "主语多为经历、教育、资源，抽象宾语也常见。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "assured",
+  "w": "assured",
+  "uk": "/əˈʃʊəd/",
+  "us": "/əˈʃʊrd/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "有把握的；自信的；（成功）有保证的",
+    "en": "Confident; or certain to happen."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She spoke in an assured voice that calmed the room.",
+    "zh": "她用自信的语调说话，让全场安定下来。"
+   },
+   {
+    "en": "A steady income is no longer an assured future.",
+    "zh": "稳定收入不再等于有保障的未来。"
+   }
+  ],
+  "col": [
+   "rest assured｜请放心",
+   "an assured success｜必定成功"
+  ],
+  "fam": [
+   "assure (v.)",
+   "assurance (n.)"
+  ],
+  "tip": "rest assured 是常用客套，意为“请放心”。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "steering",
+  "w": "steering",
+  "uk": "/ˈstɪərɪŋ/",
+  "us": "/ˈstɪrɪŋ/",
+  "senses": [
+   {
+    "pos": "n./v-ing",
+    "zh": "转向系统；驾驶；引导",
+    "en": "The system that controls direction, or the act of guiding."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The steering on this old bike feels heavy.",
+    "zh": "这辆旧自行车的转向很沉。"
+   },
+   {
+    "en": "The committee plays a steering role in the whole project.",
+    "zh": "委员会在整个项目中起引导作用。"
+   }
+  ],
+  "col": [
+   "steering wheel｜方向盘",
+   "steering committee｜指导委员会"
+  ],
+  "fam": [
+   "steer (v.)"
+  ],
+  "tip": "steering committee 是“指导/筹备委员会”，高频词。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "goods",
+  "w": "goods",
+  "uk": "/ɡʊdz/",
+  "us": "/ɡʊdz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "货物；商品",
+    "en": "Things made to be sold."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The truck carries imported goods to local shops.",
+    "zh": "这辆卡车把进口货物运往本地商店。"
+   },
+   {
+    "en": "Demand for second-hand goods has risen sharply.",
+    "zh": "二手商品需求大幅上升。"
+   }
+  ],
+  "col": [
+   "imported goods｜进口商品",
+   "goods and services｜商品与服务"
+  ],
+  "fam": [
+   "good (adj.)"
+  ],
+  "tip": "恒用复数，说 goods，不说 a good（那是“好处”）。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "imported",
+  "w": "imported",
+  "uk": "/ɪmˈpɔːtɪd/",
+  "us": "/ɪmˈpɔːrtɪd/",
+  "senses": [
+   {
+    "pos": "adj./v.",
+    "zh": "进口的；进口（过去式）",
+    "en": "Brought in from another country to be sold."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Imported fruit is often cheaper than local produce.",
+    "zh": "进口水果常常比本地农产品便宜。"
+   },
+   {
+    "en": "The country imported most of its machinery last year.",
+    "zh": "该国去年大部分机械依靠进口。"
+   }
+  ],
+  "col": [
+   "imported goods｜进口货"
+  ],
+  "fam": [
+   "import (v./n.)"
+  ],
+  "tip": "重音在第二音节 /ɪmˈpɔːtɪd/（动词）；名词重音在前。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "exported",
+  "w": "exported",
+  "uk": "/ɪkˈspɔːtɪd/",
+  "us": "/ɪkˈspɔːrtɪd/",
+  "senses": [
+   {
+    "pos": "adj./v.",
+    "zh": "出口的；出口（过去式）",
+    "en": "Sent to another country to be sold."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Much of the region's wine is exported to Asia.",
+    "zh": "该地区大部分葡萄酒出口到亚洲。"
+   },
+   {
+    "en": "Cheap exported clothing changed local markets worldwide.",
+    "zh": "廉价出口服装改变了全球本地市场。"
+   }
+  ],
+  "col": [
+   "exported products｜出口产品"
+  ],
+  "fam": [
+   "export (v./n.)"
+  ],
+  "tip": "与 imported 成对；名词重音在前 /ˈekspɔːt/。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "celery",
+  "w": "celery",
+  "uk": "/ˈseləri/",
+  "us": "/ˈseləri/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "芹菜",
+    "en": "A long green vegetable with firm stems, eaten raw or cooked."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She added chopped celery to the soup.",
+    "zh": "她在汤里加了切碎的芹菜。"
+   },
+   {
+    "en": "Celery is often sold in bunches at British markets.",
+    "zh": "英国市场上芹菜常按把出售。"
+   }
+  ],
+  "col": [
+   "a stick of celery｜一根芹菜"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "不可数名词，计量用 a stick / a head of celery。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "dragon-fruit",
+  "w": "dragon fruit",
+  "uk": "/ˈdræɡən fruːt/",
+  "us": "/ˈdræɡən fruːt/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "火龙果",
+    "en": "A tropical fruit with pink skin and white or red flesh."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Dragon fruit is sweet but quite mild in flavour.",
+    "zh": "火龙果甜但味道比较淡。"
+   },
+   {
+    "en": "The supermarket sells dragon fruit next to the mangoes.",
+    "zh": "超市把火龙果摆在山竹旁边售卖。"
+   }
+  ],
+  "col": [
+   "a slice of dragon fruit｜一片火龙果"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "也叫 pitaya；id 用连字符 dragon-fruit。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "hinge",
+  "w": "hinge",
+  "uk": "/hɪndʒ/",
+  "us": "/hɪndʒ/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "铰链；取决于",
+    "en": "A metal joint that lets a door turn; or to depend on."
+   }
+  ],
+  "ex": [
+   {
+    "en": "One hinge on the garden gate had rusted through.",
+    "zh": "花园门上的一个铰链锈穿了。"
+   },
+   {
+    "en": "The whole plan hinges on whether funding is approved.",
+    "zh": "整个计划取决于资金能否获批。"
+   }
+  ],
+  "col": [
+   "hinge on｜取决于",
+   "door hinge｜门铰链"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "hinge on 是“取决于”，写作中可替换 depend on。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "particular",
+  "w": "particular",
+  "uk": "/pəˈtɪkjələ(r)/",
+  "us": "/pərˈtɪkjələr/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "特定的；特别的；挑剔的",
+    "en": "Specific; or special; or hard to please."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Is there a particular reason you chose this book?",
+    "zh": "你选这本书有什么特别的原因吗？"
+   },
+   {
+    "en": "She is very particular about how her tea is made.",
+    "zh": "她对泡茶的方式非常讲究。"
+   }
+  ],
+  "col": [
+   "in particular｜尤其",
+   "particular about｜对……挑剔"
+  ],
+  "fam": [
+   "particularly (adv.)"
+  ],
+  "tip": "in particular 是“尤其”，不是“在特定中”。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "peculiar",
+  "w": "peculiar",
+  "uk": "/pɪˈkjuːliə(r)/",
+  "us": "/pɪˈkjuːljər/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "奇怪的；特有的",
+    "en": "Strange; or belonging only to a particular place or person."
+   }
+  ],
+  "ex": [
+   {
+    "en": "There was a peculiar smell coming from the fridge.",
+    "zh": "冰箱里飘出一股怪味。"
+   },
+   {
+    "en": "This custom is peculiar to the northern villages.",
+    "zh": "这个习俗是北方村庄特有的。"
+   }
+  ],
+  "col": [
+   "peculiar to｜为……所特有"
+  ],
+  "fam": [
+   "peculiarity (n.)"
+  ],
+  "tip": "peculiar to 表示“独有”，不等于 strange to。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "terrain",
+  "w": "terrain",
+  "uk": "/təˈreɪn/",
+  "us": "/təˈreɪn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "地形；地势",
+    "en": "The physical features of an area of land."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The hikers struggled with the rocky terrain.",
+    "zh": "徒步者在多岩石的地形中艰难前行。"
+   },
+   {
+    "en": "Farming here depends on the gentle terrain and good soil.",
+    "zh": "这里的农业依赖平缓地形和肥沃土壤。"
+   }
+  ],
+  "col": [
+   "rough terrain｜崎岖地形"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "不可数；指“地的形态”，不指某块地。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "spying",
+  "w": "spying",
+  "uk": "/ˈspaɪɪŋ/",
+  "us": "/ˈspaɪɪŋ/",
+  "senses": [
+   {
+    "pos": "n./v-ing",
+    "zh": "间谍活动；窥探",
+    "en": "Secretly watching or gathering information about others."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The novel tells a story of spying during the Cold War.",
+    "zh": "这部小说讲述冷战时期的间谍故事。"
+   },
+   {
+    "en": "Spying on neighbours damages trust in a community.",
+    "zh": "窥探邻居会破坏社区信任。"
+   }
+  ],
+  "col": [
+   "spy on sb｜监视某人"
+  ],
+  "fam": [
+   "spy (n./v.)"
+  ],
+  "tip": "spy on 是“监视”，spy 作名词是“间谍”。",
+  "cefr": "YuYang",
+  "topic": "government"
+ },
+ {
+  "id": "bald",
+  "w": "bald",
+  "uk": "/bɔːld/",
+  "us": "/bɔːld/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "秃头的；直白的",
+    "en": "Having little or no hair; or stated very plainly."
+   }
+  ],
+  "ex": [
+   {
+    "en": "My grandfather went bald in his thirties.",
+    "zh": "我祖父三十多岁就秃了。"
+   },
+   {
+    "en": "The report gives a bald summary of the losses.",
+    "zh": "报告直白地概述了损失。"
+   }
+  ],
+  "col": [
+   "go bald｜变秃",
+   "a bald statement｜直白的说法"
+  ],
+  "fam": [
+   "baldness (n.)"
+  ],
+  "tip": "bald 指“头顶秃”，不是“头发短”。",
+  "cefr": "YuYang",
+  "topic": "health"
+ },
+ {
+  "id": "curling",
+  "w": "curling",
+  "uk": "/ˈkɜːlɪŋ/",
+  "us": "/ˈkɜːrlɪŋ/",
+  "senses": [
+   {
+    "pos": "n./v-ing/adj.",
+    "zh": "冰壶运动；卷曲的",
+    "en": "A team sport played on ice with heavy stones; or forming curves."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Curling is popular in Scotland and Canada.",
+    "zh": "冰壶在苏格兰和加拿大很流行。"
+   },
+   {
+    "en": "Smoke was curling up from the chimney.",
+    "zh": "烟从烟囱里袅袅升起。"
+   }
+  ],
+  "col": [
+   "play curling｜打冰壶"
+  ],
+  "fam": [
+   "curl (v./n.)"
+  ],
+  "tip": "首字母大写 Curling 指运动项目。",
+  "cefr": "YuYang",
+  "topic": "sport"
+ },
+ {
+  "id": "insert",
+  "w": "insert",
+  "uk": "/ɪnˈsɜːt/",
+  "us": "/ɪnˈsɜːrt/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "插入；嵌入",
+    "en": "To put something inside something else."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Insert the coin and wait for the ticket.",
+    "zh": "投入硬币，然后等票出来。"
+   },
+   {
+    "en": "Please insert the new paragraph after the second section.",
+    "zh": "请把新段落插在第二节之后。"
+   }
+  ],
+  "col": [
+   "insert A into B｜把 A 插入 B"
+  ],
+  "fam": [
+   "insertion (n.)"
+  ],
+  "tip": "重音在第二音节；名词 insert 指“插入物”，重音在前。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "previous",
+  "w": "previous",
+  "uk": "/ˈpriːviəs/",
+  "us": "/ˈpriːviəs/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "先前的；上一个的",
+    "en": "Coming before the one mentioned or the present one."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The previous owner had painted the walls dark green.",
+    "zh": "上一任房主把墙刷成了深绿。"
+   },
+   {
+    "en": "Previous studies reached a different conclusion.",
+    "zh": "先前的研究得出了不同结论。"
+   }
+  ],
+  "col": [
+   "previous experience｜以往经验",
+   "the previous day｜前一天"
+  ],
+  "fam": [
+   "previously (adv.)"
+  ],
+  "tip": "previous 前不加 the 时也可作定语，如 previous experience。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "punishment",
+  "w": "punishment",
+  "uk": "/ˈpʌnɪʃmənt/",
+  "us": "/ˈpʌnɪʃmənt/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "惩罚；处罚",
+    "en": "Something done to someone because they have broken a rule."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The punishment for littering in the park is a small fine.",
+    "zh": "在公园乱扔垃圾的处罚是小额罚款。"
+   },
+   {
+    "en": "Critics argue that long prison punishment does not reduce crime.",
+    "zh": "批评者认为长期监禁并不能减少犯罪。"
+   }
+  ],
+  "col": [
+   "capital punishment｜死刑",
+   "as a punishment｜作为惩罚"
+  ],
+  "fam": [
+   "punish (v.)",
+   "punishable (adj.)"
+  ],
+  "tip": "可数（a punishment）/不可数（punishment in general）。",
+  "cefr": "YuYang",
+  "topic": "government"
+ },
+ {
+  "id": "budge",
+  "w": "budge",
+  "uk": "/bʌdʒ/",
+  "us": "/bʌdʒ/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "（使）挪动；改变主意",
+    "en": "To move slightly, or to change an opinion."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The heavy wardrobe would not budge an inch.",
+    "zh": "那个沉重的衣柜一动不动。"
+   },
+   {
+    "en": "Neither side would budge on the price.",
+    "zh": "双方在价格上都不肯让步。"
+   }
+  ],
+  "col": [
+   "won't budge｜寸步不让"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "多用于否定句，含“怎么劝都不动”。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "prise",
+  "w": "prise",
+  "uk": "/praɪz/",
+  "us": "/praɪz/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "撬开；费力分开",
+    "en": "To force something open or away using a tool."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He used a knife to prise the lid off the tin.",
+    "zh": "他用刀把罐盖撬开。"
+   },
+   {
+    "en": "She prised the phone from her son's hand at bedtime.",
+    "zh": "睡前她从儿子手里硬把手机拿开。"
+   }
+  ],
+  "col": [
+   "prise sth open｜撬开某物",
+   "prise sth from sb｜从某人处硬取"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "英式 prise，美式 prize；与“奖品”的 prize 拼写相同但意义不同。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "fidgeting",
+  "w": "fidgeting",
+  "uk": "/ˈfɪdʒɪtɪŋ/",
+  "us": "/ˈfɪdʒɪtɪŋ/",
+  "senses": [
+   {
+    "pos": "v-ing/n.",
+    "zh": "坐立不安；小动作",
+    "en": "Moving your hands or body nervously because you are bored or anxious."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The child kept fidgeting during the long car journey.",
+    "zh": "长途车程中孩子一直动来动去。"
+   },
+   {
+    "en": "Stop fidgeting with your pen and listen.",
+    "zh": "别玩笔了，听我说。"
+   }
+  ],
+  "col": [
+   "fidget with sth｜摆弄某物"
+  ],
+  "fam": [
+   "fidget (v./n.)",
+   "fidgety (adj.)"
+  ],
+  "tip": "fidget with + 物，表示“手里不停摆弄”。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "bet",
+  "w": "bet",
+  "uk": "/bet/",
+  "us": "/bet/",
+  "senses": [
+   {
+    "pos": "v./n.",
+    "zh": "打赌；赌注",
+    "en": "To risk money on a result, or the money risked."
+   }
+  ],
+  "ex": [
+   {
+    "en": "I bet you cannot finish the puzzle in ten minutes.",
+    "zh": "我打赌你十分钟内解不完这个谜。"
+   },
+   {
+    "en": "Gambling firms profit from every losing bet.",
+    "zh": "赌博公司从每一个输掉的赌注中获利。"
+   }
+  ],
+  "col": [
+   "I bet (that)...｜我敢说……",
+   "place a bet｜下注"
+  ],
+  "fam": [
+   "betting (n.)"
+  ],
+  "tip": "过去式、过去分词同为 bet；I bet 口语常表示“我猜”。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "jagged",
+  "w": "jagged",
+  "uk": "/ˈdʒæɡɪd/",
+  "us": "/ˈdʒæɡɪd/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "锯齿状的；参差不齐的",
+    "en": "Having rough, sharp points along an edge."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He cut his hand on a jagged piece of glass.",
+    "zh": "他被一块带尖棱的玻璃划破了手。"
+   },
+   {
+    "en": "The coastline here is jagged and full of small coves.",
+    "zh": "这里的海岸线崎岖多小海湾。"
+   }
+  ],
+  "col": [
+   "jagged edge｜锯齿状边缘"
+  ],
+  "fam": [
+   "jag (n.)"
+  ],
+  "tip": "形容岩壁、玻璃、海岸线，不形容“整齐的三角形”。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "fibs",
+  "w": "fibs",
+  "uk": "/fɪbz/",
+  "us": "/fɪbz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "小谎（复数）",
+    "en": "Small harmless lies, usually about unimportant things."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Children often tell little fibs to avoid getting into trouble.",
+    "zh": "孩子常为逃避责罚说些小谎。"
+   },
+   {
+    "en": "He told fibs about finishing his homework.",
+    "zh": "他谎称作业做完了。"
+   }
+  ],
+  "col": [
+   "tell a fib｜撒个小谎"
+  ],
+  "fam": [
+   "fib (n./v.)"
+  ],
+  "tip": "fib 指无关紧要的“小谎”，lie 才是正式说谎。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "tightly",
+  "w": "tightly",
+  "uk": "/ˈtaɪtli/",
+  "us": "/ˈtaɪtli/",
+  "senses": [
+   {
+    "pos": "adv.",
+    "zh": "紧紧地；严密地",
+    "en": "Firmly and closely, or with strict control."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She held the child's hand tightly crossing the road.",
+    "zh": "过马路时她紧紧握着孩子的手。"
+   },
+   {
+    "en": "The new rules are tightly controlled by the council.",
+    "zh": "新规定由市政会严格控制。"
+   }
+  ],
+  "col": [
+   "hold tightly｜紧紧握住",
+   "tightly controlled｜严格控制"
+  ],
+  "fam": [
+   "tight (adj.)"
+  ],
+  "tip": "tightly 修饰动词，tight 作副词多见于 hold tight。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "pretended",
+  "w": "pretended",
+  "uk": "/prɪˈtendɪd/",
+  "us": "/prɪˈtendɪd/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "假装（过去式）",
+    "en": "Behaved as if something were true when it was not."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He pretended not to hear the question.",
+    "zh": "他假装没听见那个问题。"
+   },
+   {
+    "en": "She pretended to be surprised when they gave her the cake.",
+    "zh": "他们送她蛋糕时她假装很惊讶。"
+   }
+  ],
+  "col": [
+   "pretend to do sth｜假装做某事",
+   "pretend that...｜假装……"
+  ],
+  "fam": [
+   "pretence (n.)"
+  ],
+  "tip": "pretend 后接 to do，不接 doing。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "quirky",
+  "w": "quirky",
+  "uk": "/ˈkwɜːki/",
+  "us": "/ˈkwɜːrki/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "古怪有趣的；另类的",
+    "en": "Unusual in an amusing or attractive way."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The café is full of quirky furniture and old posters.",
+    "zh": "这家咖啡馆满是古怪有趣的家具和旧海报。"
+   },
+   {
+    "en": "Her quirky sense of humour makes lessons memorable.",
+    "zh": "她古怪的幽默感让课堂令人难忘。"
+   }
+  ],
+  "col": [
+   "a quirky style｜另类风格"
+  ],
+  "fam": [
+   "quirk (n.)"
+  ],
+  "tip": "褒义偏多，指“怪得可爱”，不是“变态”。",
+  "cefr": "YuYang",
+  "topic": "arts"
+ },
+ {
+  "id": "decontaminate",
+  "w": "decontaminate",
+  "uk": "/ˌdiːkənˈtæmɪneɪt/",
+  "us": "/ˌdiːkənˈtæmɪneɪt/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "净化；去污染",
+    "en": "To remove dangerous substances from a place or thing."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Crews worked for days to decontaminate the flooded basement.",
+    "zh": "工作人员花了好几天为被淹的地下室除污。"
+   },
+   {
+    "en": "All equipment must be decontaminated before reuse.",
+    "zh": "所有设备在重新使用前必须消毒净化。"
+   }
+  ],
+  "col": [
+   "decontaminate a site｜净化场地"
+  ],
+  "fam": [
+   "decontamination (n.)",
+   "contaminate (v.)"
+  ],
+  "tip": "与 contaminate（污染）成对记。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "cattails",
+  "w": "cattails",
+  "uk": "/ˈkækteɪlz/",
+  "us": "/ˈkækteɪlz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "香蒲（俗称“猫尾巴草”）",
+    "en": "Tall water plants with brown sausage-shaped heads."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Cattails grow thickly along the edge of the pond.",
+    "zh": "香蒲在池塘边长得密密的。"
+   },
+   {
+    "en": "Birds use cattails to hide their nests.",
+    "zh": "鸟利用香蒲隐藏巢穴。"
+   }
+  ],
+  "col": [
+   "a clump of cattails｜一丛香蒲"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "英式多说 bulrush，美式多说 cattail。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "bulrushes",
+  "w": "bulrushes",
+  "uk": "/ˈbʊlrʌʃɪz/",
+  "us": "/ˈbʊlrʌʃɪz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "芦苇；香蒲（复数）",
+    "en": "Tall plants growing in shallow water."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Bulrushes line the slow river behind the village.",
+    "zh": "芦苇长满村庄后面水流缓慢的河岸。"
+   },
+   {
+    "en": "The basket was woven from dried bulrushes.",
+    "zh": "篮子是用干芦苇编的。"
+   }
+  ],
+  "col": [
+   "a bed of bulrushes｜一片芦苇"
+  ],
+  "fam": [
+   "bulrush (n. sg.)"
+  ],
+  "tip": "与 cattails 常指同类植物，英美用词习惯不同。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "hamlet",
+  "w": "hamlet",
+  "uk": "/ˈhæmlət/",
+  "us": "/ˈhæmlət/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "小村庄",
+    "en": "A very small village, usually with no church."
+   }
+  ],
+  "ex": [
+   {
+    "en": "They moved to a hamlet of only twelve houses.",
+    "zh": "他们搬到了一个只有十二户人家的小村。"
+   },
+   {
+    "en": "The hamlet has no shop, so residents drive to town.",
+    "zh": "这个小村没有商店，居民得开车进城。"
+   }
+  ],
+  "col": [
+   "a remote hamlet｜偏远小村"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "规模：hamlet < village < town < city。注意别与《哈姆雷特》混。",
+  "cefr": "YuYang",
+  "topic": "city"
+ },
+ {
+  "id": "evaporating",
+  "w": "evaporating",
+  "uk": "/ɪˈvæpəreɪtɪŋ/",
+  "us": "/ɪˈvæpəreɪtɪŋ/",
+  "senses": [
+   {
+    "pos": "v-ing",
+    "zh": "蒸发；逐渐消失",
+    "en": "Changing from liquid into gas, or slowly disappearing."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The puddle is evaporating quickly in the hot sun.",
+    "zh": "水洼在烈日下很快蒸发。"
+   },
+   {
+    "en": "Public trust in the brand was evaporating day by day.",
+    "zh": "公众对该品牌的信任正一天天消失。"
+   }
+  ],
+  "col": [
+   "evaporate into｜蒸发成"
+  ],
+  "fam": [
+   "evaporate (v.)",
+   "evaporation (n.)"
+  ],
+  "tip": "水循环四词：evaporate / condense / freeze / melt。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "condensing",
+  "w": "condensing",
+  "uk": "/kənˈdensɪŋ/",
+  "us": "/kənˈdensɪŋ/",
+  "senses": [
+   {
+    "pos": "v-ing",
+    "zh": "凝结；浓缩",
+    "en": "Changing from gas into liquid, or making something shorter and denser."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Water vapour is condensing on the cold window.",
+    "zh": "水汽在冰冷的窗上凝结。"
+   },
+   {
+    "en": "The editor is condensing the report into two pages.",
+    "zh": "编辑正把报告压缩成两页。"
+   }
+  ],
+  "col": [
+   "condense into｜凝结成"
+  ],
+  "fam": [
+   "condense (v.)",
+   "condensation (n.)"
+  ],
+  "tip": "与 evaporating 互为相反过程。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "melting",
+  "w": "melting",
+  "uk": "/ˈmeltɪŋ/",
+  "us": "/ˈmeltɪŋ/",
+  "senses": [
+   {
+    "pos": "v-ing/adj.",
+    "zh": "融化；融化的",
+    "en": "Becoming liquid because of heat."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The snow was melting fast on the south-facing slope.",
+    "zh": "朝南坡上的雪正在快速融化。"
+   },
+   {
+    "en": "Melting ice sheets are raising sea levels worldwide.",
+    "zh": "融化的冰盖正在推高全球海平面。"
+   }
+  ],
+  "col": [
+   "melting point｜熔点",
+   "melting ice｜融冰"
+  ],
+  "fam": [
+   "melt (v.)"
+  ],
+  "tip": "melt 是受热融化；dissolve 是溶于液体。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "sieve",
+  "w": "sieve",
+  "uk": "/sɪv/",
+  "us": "/sɪv/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "筛子；筛",
+    "en": "A tool with small holes for separating solids from liquid or lumps from powder."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Sieve the flour before adding it to the mixture.",
+    "zh": "把面粉过筛后再加入混合物。"
+   },
+   {
+    "en": "Use a sieve to drain the pasta.",
+    "zh": "用筛网把意面滤干。"
+   }
+  ],
+  "col": [
+   "sieve the flour｜筛面粉"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "拼写规则：i before e，与 seize 区分。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "pebbles",
+  "w": "pebbles",
+  "uk": "/ˈpeblz/",
+  "us": "/ˈpeblz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "小卵石（复数）",
+    "en": "Small smooth stones, often found on beaches."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The beach is covered with grey pebbles.",
+    "zh": "这片海滩铺满灰色小卵石。"
+   },
+   {
+    "en": "He skimmed pebbles across the calm water.",
+    "zh": "他在平静的水面上打水漂。"
+   }
+  ],
+  "col": [
+   "a handful of pebbles｜一把小石子"
+  ],
+  "fam": [
+   "pebble (n. sg.)",
+   "pebbly (adj.)"
+  ],
+  "tip": "pebble 指被水磨圆的小石，stone 更泛。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "porches",
+  "w": "porches",
+  "uk": "/ˈpɔːtʃɪz/",
+  "us": "/ˈpɔːrtʃɪz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "门廊；走廊（复数）",
+    "en": "Covered areas at the entrance of a building."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Several houses on the street have wide wooden porches.",
+    "zh": "这条街上几栋房子都有宽敞的木门廊。"
+   },
+   {
+    "en": "They sat on the porches chatting until dark.",
+    "zh": "他们坐在门廊上聊到天黑。"
+   }
+  ],
+  "col": [
+   "a front porch｜前门廊"
+  ],
+  "fam": [
+   "porch (n. sg.)"
+  ],
+  "tip": "英式 porch 也指“门斗、小玻璃门厅”。",
+  "cefr": "YuYang",
+  "topic": "city"
+ },
+ {
+  "id": "stirred",
+  "w": "stirred",
+  "uk": "/stɜːd/",
+  "us": "/stɜːrd/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "搅拌；激起（情感）（过去式）",
+    "en": "Mixed something by moving a spoon around; or caused strong feelings."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She stirred the soup slowly for five minutes.",
+    "zh": "她把汤慢慢搅了五分钟。"
+   },
+   {
+    "en": "The speech stirred strong emotions in the audience.",
+    "zh": "演讲激起了听众强烈的情绪。"
+   }
+  ],
+  "col": [
+   "stir up｜激起",
+   "stir the mixture｜搅拌混合物"
+  ],
+  "fam": [
+   "stir (v./n.)"
+  ],
+  "tip": "stir up trouble 是“惹事”，不是“搅动麻烦”。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "disease",
+  "w": "disease",
+  "uk": "/dɪˈziːz/",
+  "us": "/dɪˈziːz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "疾病",
+    "en": "An illness that affects people, animals or plants."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The doctor explained that the disease is not infectious.",
+    "zh": "医生解释说这种病不传染。"
+   },
+   {
+    "en": "Poor sanitation helps disease spread quickly in crowded cities.",
+    "zh": "卫生条件差会让疾病在拥挤城市迅速传播。"
+   }
+  ],
+  "col": [
+   "heart disease｜心脏病",
+   "catch a disease｜染上疾病"
+  ],
+  "fam": [
+   "diseased (adj.)"
+  ],
+  "tip": "disease 指具体疾病；illness 偏“生病状态”。",
+  "cefr": "YuYang",
+  "topic": "health"
+ },
+ {
+  "id": "lawful",
+  "w": "lawful",
+  "uk": "/ˈlɔːfl/",
+  "us": "/ˈlɔːfl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "合法的；法定的",
+    "en": "Allowed by law."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Peaceful protest is a lawful way to express disagreement.",
+    "zh": "和平抗议是表达不同意见的合法方式。"
+   },
+   {
+    "en": "The council must act in a lawful manner at all times.",
+    "zh": "市政会任何时候都必须依法行事。"
+   }
+  ],
+  "col": [
+   "lawful business｜合法生意"
+  ],
+  "fam": [
+   "law (n.)",
+   "lawfully (adv.)"
+  ],
+  "tip": "lawful 与 legal 近义，lawful 更强调“合乎法度”。",
+  "cefr": "YuYang",
+  "topic": "government"
+ },
+ {
+  "id": "organic",
+  "w": "organic",
+  "uk": "/ɔːˈɡænɪk/",
+  "us": "/ɔːrˈɡænɪk/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "有机的；器官的；自然发展的",
+    "en": "Grown without chemicals; or relating to living things."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Organic vegetables cost more but sell well in Britain.",
+    "zh": "有机蔬菜更贵，在英国却卖得好。"
+   },
+   {
+    "en": "The business grew in an organic way rather than through advertising.",
+    "zh": "这家企业是靠自然生长而非广告做大的。"
+   }
+  ],
+  "col": [
+   "organic food｜有机食品",
+   "organic growth｜自然增长"
+  ],
+  "fam": [
+   "organically (adv.)"
+  ],
+  "tip": "商业语境 organic growth = 内生增长，非并购。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "vibrant",
+  "w": "vibrant",
+  "uk": "/ˈvaɪbrənt/",
+  "us": "/ˈvaɪbrənt/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "充满活力的；鲜艳的",
+    "en": "Full of energy and life; or bright and strong in colour."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The market is a vibrant mix of local food and music.",
+    "zh": "这个市集把本地美食和音乐活力地融合在一起。"
+   },
+   {
+    "en": "She painted the door a vibrant blue.",
+    "zh": "她把门刷成了鲜艳的蓝色。"
+   }
+  ],
+  "col": [
+   "a vibrant community｜充满活力的社区",
+   "vibrant colours｜鲜艳的色彩"
+  ],
+  "fam": [
+   "vibrance (n.)"
+  ],
+  "tip": "形容城市、社区、色彩，不形容“吵闹”。",
+  "cefr": "YuYang",
+  "topic": "city"
+ },
+ {
+  "id": "harmony",
+  "w": "harmony",
+  "uk": "/ˈhɑːməni/",
+  "us": "/ˈhɑːrməni/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "和谐；和声",
+    "en": "A peaceful situation, or notes that sound good together."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The village lives in harmony with the surrounding forest.",
+    "zh": "这个村庄与周边森林和谐共处。"
+   },
+   {
+    "en": "The choir sang in perfect harmony.",
+    "zh": "合唱团唱出了完美的和声。"
+   }
+  ],
+  "col": [
+   "in harmony with｜与……和谐相处"
+  ],
+  "fam": [
+   "harmonious (adj.)",
+   "harmonise (v.)"
+  ],
+  "tip": "不可数；in harmony with 是固定搭配。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "activist",
+  "w": "activist",
+  "uk": "/ˈæktɪvɪst/",
+  "us": "/ˈæktɪvɪst/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "活动家；积极分子",
+    "en": "Someone who works hard to bring about social or political change."
+   }
+  ],
+  "ex": [
+   {
+    "en": "A local activist campaigned for safer cycle lanes.",
+    "zh": "一位本地活动人士为更安全的自行车道奔走。"
+   },
+   {
+    "en": "Environmental activists blocked the road outside the factory.",
+    "zh": "环保活动人士堵住了工厂外的道路。"
+   }
+  ],
+  "col": [
+   "environmental activist｜环保活动人士"
+  ],
+  "fam": [
+   "activism (n.)"
+  ],
+  "tip": "中性词，贬称多用 protester 或 extremist。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "effect",
+  "w": "effect",
+  "uk": "/ɪˈfekt/",
+  "us": "/ɪˈfekt/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "影响；效果；实现",
+    "en": "A change caused by something; or to make something happen."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The new tax had an immediate effect on small shops.",
+    "zh": "新税对小店铺立刻产生了影响。"
+   },
+   {
+    "en": "Rising rent affects students more than any other group.",
+    "zh": "房租上涨对学生的影响超过其他群体。"
+   }
+  ],
+  "col": [
+   "have an effect on｜对……有影响",
+   "side effect｜副作用"
+  ],
+  "fam": [
+   "effective (adj.)",
+   "effectively (adv.)"
+  ],
+  "tip": "名词 effect / 动词 affect，写作高频错点。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "integer",
+  "w": "integer",
+  "uk": "/ˈɪntɪdʒə(r)/",
+  "us": "/ˈɪntɪdʒər/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "整数",
+    "en": "A whole number, not a fraction."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Enter a positive integer between one and ten.",
+    "zh": "请输入 1 到 10 之间的正整数。"
+   },
+   {
+    "en": "The program only accepts integers, so decimals cause an error.",
+    "zh": "程序只接受整数，小数会报错。"
+   }
+  ],
+  "col": [
+   "positive integer｜正整数"
+  ],
+  "fam": [
+   "integral (adj.)"
+  ],
+  "tip": "与 whole number 同义，编程高频。",
+  "cefr": "YuYang",
+  "topic": "technology"
+ },
+ {
+  "id": "perspective",
+  "w": "perspective",
+  "uk": "/pəˈspektɪv/",
+  "us": "/pərˈspektɪv/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "视角；观点；透视法",
+    "en": "A particular way of thinking about something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Living abroad gave her a new perspective on her own country.",
+    "zh": "海外生活让她对本国有了新视角。"
+   },
+   {
+    "en": "From an economic perspective, the plan is risky.",
+    "zh": "从经济角度看，这个计划有风险。"
+   }
+  ],
+  "col": [
+   "from a ... perspective｜从……角度",
+   "put sth in perspective｜客观看待"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "from a ... perspective 是写作高分句式。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "avatar",
+  "w": "avatar",
+  "uk": "/ˈævətɑː(r)/",
+  "us": "/ˈævətɑːr/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "头像；虚拟化身",
+    "en": "A picture or figure that represents a user online."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He changed his avatar to a photo of his dog.",
+    "zh": "他把头像换成了自家狗的照片。"
+   },
+   {
+    "en": "Players choose an avatar before entering the game.",
+    "zh": "玩家进入游戏前先选虚拟化身。"
+   }
+  ],
+  "col": [
+   "profile avatar｜头像"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "网络语境指“头像/虚拟人”，宗教语源为“神的下凡化身”。",
+  "cefr": "YuYang",
+  "topic": "technology"
+ },
+ {
+  "id": "curious",
+  "w": "curious",
+  "uk": "/ˈkjʊəriəs/",
+  "us": "/ˈkjʊriəs/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "好奇的；奇怪的",
+    "en": "Wanting to know or learn about something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Children are naturally curious about how things work.",
+    "zh": "孩子天生对事物如何运转感到好奇。"
+   },
+   {
+    "en": "A curious silence followed his question.",
+    "zh": "他提问后出现了一阵奇怪的沉默。"
+   }
+  ],
+  "col": [
+   "be curious about｜对……好奇"
+  ],
+  "fam": [
+   "curiosity (n.)",
+   "curiously (adv.)"
+  ],
+  "tip": "curious about 表示好奇；curious 也可指“古怪的”。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "explicit",
+  "w": "explicit",
+  "uk": "/ɪkˈsplɪsɪt/",
+  "us": "/ɪkˈsplɪsɪt/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "明确的；直白的",
+    "en": "Said or shown clearly and directly."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The rules must be explicit about what is not allowed.",
+    "zh": "规定必须明确说明什么不被允许。"
+   },
+   {
+    "en": "The film carries an explicit warning about violence.",
+    "zh": "这部影片有明确的暴力提示。"
+   }
+  ],
+  "col": [
+   "explicit instructions｜明确指示",
+   "be explicit about｜对……明说"
+  ],
+  "fam": [
+   "explicitly (adv.)"
+  ],
+  "tip": "反义 implicit；内容分级里 explicit 指“露骨”。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "implicit",
+  "w": "implicit",
+  "uk": "/ɪmˈplɪsɪt/",
+  "us": "/ɪmˈplɪsɪt/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "含蓄的；隐含的",
+    "en": "Suggested without being said directly."
+   }
+  ],
+  "ex": [
+   {
+    "en": "There was an implicit threat in his polite words.",
+    "zh": "他礼貌的话语里有一种隐含的威胁。"
+   },
+   {
+    "en": "Trust is implicit in any long-term business partnership.",
+    "zh": "信任是任何长期商业伙伴关系的内在要求。"
+   }
+  ],
+  "col": [
+   "implicit in｜内含于"
+  ],
+  "fam": [
+   "implicitly (adv.)"
+  ],
+  "tip": "与 explicit 成对：明说 vs 暗示。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "evidence",
+  "w": "evidence",
+  "uk": "/ˈevɪdəns/",
+  "us": "/ˈevɪdəns/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "证据；迹象",
+    "en": "Facts or signs that show something is true."
+   }
+  ],
+  "ex": [
+   {
+    "en": "There is little evidence that the policy has worked.",
+    "zh": "几乎没有证据表明该政策奏效。"
+   },
+   {
+    "en": "Police collected evidence from the scene overnight.",
+    "zh": "警方连夜在现场收集证据。"
+   }
+  ],
+  "col": [
+   "evidence of/for｜……的证据",
+   "clear evidence｜确凿证据"
+  ],
+  "fam": [
+   "evident (adj.)"
+  ],
+  "tip": "不可数名词，不说 an evidence，用 a piece of evidence。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "crumb",
+  "w": "crumb",
+  "uk": "/krʌm/",
+  "us": "/krʌm/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "面包屑；碎屑",
+    "en": "A very small piece broken off bread or cake."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She swept the crumbs off the table after breakfast.",
+    "zh": "早饭后她把桌上的面包屑扫掉。"
+   },
+   {
+    "en": "A few crumbs were all that remained of the cake.",
+    "zh": "蛋糕只剩几粒碎屑。"
+   }
+  ],
+  "col": [
+   "bread crumbs｜面包屑"
+  ],
+  "fam": [
+   "crumble (v.)",
+   "crumbly (adj.)"
+  ],
+  "tip": "crumbs 复数常指“碎屑”；可数。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "concluded",
+  "w": "concluded",
+  "uk": "/kənˈkluːdɪd/",
+  "us": "/kənˈkluːdɪd/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "得出结论；结束（过去式）",
+    "en": "Decided something after thinking, or brought something to an end."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The researchers concluded that sleep affects memory.",
+    "zh": "研究者得出结论：睡眠影响记忆。"
+   },
+   {
+    "en": "The meeting concluded with a short vote.",
+    "zh": "会议以一次简短表决结束。"
+   }
+  ],
+  "col": [
+   "conclude that...｜得出结论……",
+   "to conclude｜最后"
+  ],
+  "fam": [
+   "conclusion (n.)",
+   "conclusive (adj.)"
+  ],
+  "tip": "conclude 有两义：推论出 / 结束。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "reversible",
+  "w": "reversible",
+  "uk": "/rɪˈvɜːsəbl/",
+  "us": "/rɪˈvɜːrsəbl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "可逆的；可反转的；双面可穿的",
+    "en": "Able to be changed back to the previous state."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The damage to the tissue is reversible with early treatment.",
+    "zh": "早期治疗可使组织损伤逆转。"
+   },
+   {
+    "en": "This coat is reversible, so you get two colours.",
+    "zh": "这件外套可双面穿，等于有两种颜色。"
+   }
+  ],
+  "col": [
+   "a reversible process｜可逆过程"
+  ],
+  "fam": [
+   "reverse (v./adj.)"
+  ],
+  "tip": "化学/医学语境指“可逆”，衣服语境指“双面”。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "irreversible",
+  "w": "irreversible",
+  "uk": "/ˌɪrɪˈvɜːsəbl/",
+  "us": "/ˌɪrɪˈvɜːrsəbl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "不可逆的",
+    "en": "Impossible to change back or undo."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Burning fossil fuels causes irreversible damage to the climate.",
+    "zh": "燃烧化石燃料对气候造成不可逆的损害。"
+   },
+   {
+    "en": "The decision to close the school proved irreversible.",
+    "zh": "关闭学校的决定最终无法挽回。"
+   }
+  ],
+  "col": [
+   "irreversible damage｜不可逆损害"
+  ],
+  "fam": [
+   "reverse (v.)"
+  ],
+  "tip": "环保写作高频，用于强调后果严重。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "sponge",
+  "w": "sponge",
+  "uk": "/spʌndʒ/",
+  "us": "/spʌndʒ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "海绵；海绵状物",
+    "en": "A soft absorbent material, or a sea animal of that shape."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Wipe the table with a damp sponge.",
+    "zh": "用湿海绵擦桌子。"
+   },
+   {
+    "en": "The soil here acts like a sponge and holds water.",
+    "zh": "这里的土壤像海绵一样保水。"
+   }
+  ],
+  "col": [
+   "a kitchen sponge｜厨房海绵"
+  ],
+  "fam": [
+   "spongy (adj.)"
+  ],
+  "tip": "也可说 sponge off sb = 白吃白用别人。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "seaweed",
+  "w": "seaweed",
+  "uk": "/ˈsiːwiːd/",
+  "us": "/ˈsiːwiːd/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "海藻；海草",
+    "en": "Plants that grow in the sea."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Seaweed covered the rocks at low tide.",
+    "zh": "退潮时岩石上覆满海藻。"
+   },
+   {
+    "en": "Some British chefs now cook with dried seaweed.",
+    "zh": "一些英国厨师如今用干海藻做菜。"
+   }
+  ],
+  "col": [
+   "dried seaweed｜干海藻"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "不可数名词；寿司常用词。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "rockpool",
+  "w": "rockpool",
+  "uk": "/ˈrɒkpuːl/",
+  "us": "/ˈrɑːkpuːl/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "岩石间的水洼；潮池",
+    "en": "A small pool of water between rocks on the shore."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Children searched the rockpools for crabs.",
+    "zh": "孩子们在潮池里找螃蟹。"
+   },
+   {
+    "en": "Rockpools are full of small sea life at low tide.",
+    "zh": "退潮时潮池里充满小型海洋生物。"
+   }
+  ],
+  "col": [
+   "explore rockpools｜探索潮池"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "英国海滨亲子活动高频词；美式多说 tide pool。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "causeway",
+  "w": "causeway",
+  "uk": "/ˈkɔːzweɪ/",
+  "us": "/ˈkɔːzweɪ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "（跨水或低地的）堤道",
+    "en": "A raised road across water or low ground."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The causeway floods at high tide, so check the timetable.",
+    "zh": "堤道涨潮时会被淹，要查时间表。"
+   },
+   {
+    "en": "They walked along the causeway towards the island.",
+    "zh": "他们沿堤道走向那座岛。"
+   }
+  ],
+  "col": [
+   "a tidal causeway｜潮汐堤道"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "英国海滨常见，注意涨潮会断路。",
+  "cefr": "YuYang",
+  "topic": "travel"
+ },
+ {
+  "id": "conserving",
+  "w": "conserving",
+  "uk": "/kənˈsɜːvɪŋ/",
+  "us": "/kənˈsɜːrvɪŋ/",
+  "senses": [
+   {
+    "pos": "v-ing",
+    "zh": "保护；节约",
+    "en": "Protecting something from harm, or using it carefully to avoid waste."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Conserving water in summer is now a legal requirement here.",
+    "zh": "这里夏季节水已成法定要求。"
+   },
+   {
+    "en": "The trust is conserving ancient woodland for future generations.",
+    "zh": "该基金会为后代保护古老林地。"
+   }
+  ],
+  "col": [
+   "conserving energy｜节能"
+  ],
+  "fam": [
+   "conserve (v.)",
+   "conservation (n.)"
+  ],
+  "tip": "conserve 强调“防止损耗”，preserve 强调“保持原状”。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "resources",
+  "w": "resources",
+  "uk": "/rɪˈsɔːsɪz/",
+  "us": "/ˈriːsɔːrsɪz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "资源（复数）",
+    "en": "Useful things such as money, materials, people or time."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The school lacks the resources to run more clubs.",
+    "zh": "学校缺乏开办更多社团的资源。"
+   },
+   {
+    "en": "Water is one of the region's most limited natural resources.",
+    "zh": "水是该地区最有限的自然资源之一。"
+   }
+  ],
+  "col": [
+   "natural resources｜自然资源",
+   "allocate resources｜分配资源"
+  ],
+  "fam": [
+   "resource (n. sg.)"
+  ],
+  "tip": "常复数使用；注意美音重音在第一音节 /ˈriːsɔːrs/。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "efficiently",
+  "w": "efficiently",
+  "uk": "/ɪˈfɪʃntli/",
+  "us": "/ɪˈfɪʃntli/",
+  "senses": [
+   {
+    "pos": "adv.",
+    "zh": "高效地",
+    "en": "In a way that works well without wasting time or money."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The new heating system runs more efficiently than the old one.",
+    "zh": "新供暖系统比旧系统运行更高效。"
+   },
+   {
+    "en": "Staff were trained to handle complaints efficiently.",
+    "zh": "员工接受了高效处理投诉的培训。"
+   }
+  ],
+  "col": [
+   "work efficiently｜高效工作"
+  ],
+  "fam": [
+   "efficient (adj.)",
+   "efficiency (n.)"
+  ],
+  "tip": "注意拼写 efficiency / efficiently，-ci- 前是 f。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "efficiency",
+  "w": "efficiency",
+  "uk": "/ɪˈfɪʃnsi/",
+  "us": "/ɪˈfɪʃnsi/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "效率",
+    "en": "The quality of doing something well without waste."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Energy efficiency is now a selling point for old houses.",
+    "zh": "能效如今成了老房子的卖点。"
+   },
+   {
+    "en": "The factory raised efficiency by updating its machines.",
+    "zh": "工厂通过更新机器提高了效率。"
+   }
+  ],
+  "col": [
+   "energy efficiency｜能效",
+   "improve efficiency｜提高效率"
+  ],
+  "fam": [
+   "efficient (adj.)"
+  ],
+  "tip": "不可数；反义 inefficiency。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "confectionery",
+  "w": "confectionery",
+  "uk": "/kənˈfekʃənəri/",
+  "us": "/kənˈfekʃəneri/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "糖果糕点（总称）",
+    "en": "Sweets, chocolates and similar sweet foods."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The shop sells confectionery and local biscuits.",
+    "zh": "这家店卖糖果糕点和本地饼干。"
+   },
+   {
+    "en": "Confectionery sales rise sharply before Christmas.",
+    "zh": "圣诞节前糖果糕点销量大幅上升。"
+   }
+  ],
+  "col": [
+   "the confectionery aisle｜糖果货架"
+  ],
+  "fam": [
+   "confectioner (n.)"
+  ],
+  "tip": "不可数总称；具体一颗糖是 sweet / candy。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "tonne",
+  "w": "tonne",
+  "uk": "/tʌn/",
+  "us": "/tʌn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "公吨（1000 公斤）",
+    "en": "A metric unit of weight equal to 1,000 kilograms."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The farm produces about eighty tonnes of grain a year.",
+    "zh": "这个农场每年产约八十吨粮食。"
+   },
+   {
+    "en": "Each tonne of steel requires a huge amount of energy.",
+    "zh": "每吨钢都需要大量能源。"
+   }
+  ],
+  "col": [
+   "a metric tonne｜一公吨"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "tonne=公吨(1000kg)，ton=英吨(约1016kg)，科学语境用 tonne。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "decker",
+  "w": "decker",
+  "uk": "/ˈdekə(r)/",
+  "us": "/ˈdekər/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "（构成复合词）……层的东西",
+    "en": "Used in compounds to show how many levels something has."
+   }
+  ],
+  "ex": [
+   {
+    "en": "They travelled to London on a double-decker bus.",
+    "zh": "他们坐双层巴士去伦敦。"
+   },
+   {
+    "en": "A three-decker sandwich was far too big for lunch.",
+    "zh": "三层三明治当午餐实在太大了。"
+   }
+  ],
+  "col": [
+   "double-decker bus｜双层巴士"
+  ],
+  "fam": [
+   "deck (n.)"
+  ],
+  "tip": "几乎只出现在 double-decker / triple-decker 里。",
+  "cefr": "YuYang",
+  "topic": "travel"
+ },
+ {
+  "id": "carbon-neutral",
+  "w": "carbon-neutral",
+  "uk": "/ˌkɑːbən ˈnjuːtrəl/",
+  "us": "/ˌkɑːrbən ˈnuːtrəl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "碳中和的",
+    "en": "Balancing the carbon dioxide released with the amount removed."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The council aims to become carbon-neutral by 2030.",
+    "zh": "市政会目标是 2030 年实现碳中和。"
+   },
+   {
+    "en": "Some firms claim to be carbon-neutral but do not cut emissions.",
+    "zh": "一些企业声称碳中和，却没有真正减排。"
+   }
+  ],
+  "col": [
+   "carbon-neutral target｜碳中和目标"
+  ],
+  "fam": [
+   "carbon neutrality (n.)"
+  ],
+  "tip": "复合形容词，必须带连字符；常与 by 2030 搭配。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "thermostat",
+  "w": "thermostat",
+  "uk": "/ˈθɜːməstæt/",
+  "us": "/ˈθɜːrməstæt/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "温控器；恒温器",
+    "en": "A device that keeps a room or machine at a fixed temperature."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Turn the thermostat down one degree to save energy.",
+    "zh": "把温控器调低一度可省电。"
+   },
+   {
+    "en": "The thermostat seems broken because the radiators stay cold.",
+    "zh": "温控器似乎坏了，暖气一直不热。"
+   }
+  ],
+  "col": [
+   "adjust the thermostat｜调节温控器"
+  ],
+  "fam": [
+   "thermostatic (adj.)"
+  ],
+  "tip": "英国家庭冬季高频词，能源账单话题常用。",
+  "cefr": "YuYang",
+  "topic": "technology"
+ },
+ {
+  "id": "programmable",
+  "w": "programmable",
+  "uk": "/ˈprəʊɡræməbl/",
+  "us": "/ˈproʊɡræməbl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "可编程的",
+    "en": "Able to be set to work in a chosen way at chosen times."
+   }
+  ],
+  "ex": [
+   {
+    "en": "A programmable thermostat can cut heating bills.",
+    "zh": "可编程温控器能降低取暖费。"
+   },
+   {
+    "en": "The toy has a simple programmable controller.",
+    "zh": "这个玩具有一个简易可编程控制器。"
+   }
+  ],
+  "col": [
+   "programmable heating｜可编程供暖"
+  ],
+  "fam": [
+   "program (v./n.)"
+  ],
+  "tip": "英式拼写 programmable 也作 programmeable，通用前者。",
+  "cefr": "YuYang",
+  "topic": "technology"
+ },
+ {
+  "id": "accommodate",
+  "w": "accommodate",
+  "uk": "/əˈkɒmədeɪt/",
+  "us": "/əˈkɑːmədeɪt/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "容纳；为……提供住宿；适应",
+    "en": "To provide room for someone, or to adjust to someone's needs."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The hall can accommodate two hundred people.",
+    "zh": "这个大厅能容纳两百人。"
+   },
+   {
+    "en": "The timetable was changed to accommodate working parents.",
+    "zh": "时间表调整以照顾在职父母。"
+   }
+  ],
+  "col": [
+   "accommodate sb's needs｜顾及某人的需要"
+  ],
+  "fam": [
+   "accommodation (n.)"
+  ],
+  "tip": "拼写坑：双 c 双 m；名词 accommodation 英式不可数。",
+  "cefr": "YuYang",
+  "topic": "travel"
+ },
+ {
+  "id": "accompany",
+  "w": "accompany",
+  "uk": "/əˈkʌmpəni/",
+  "us": "/əˈkʌmpəni/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "陪伴；伴随；为……伴奏",
+    "en": "To go somewhere with someone, or to happen at the same time."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Children under twelve must be accompanied by an adult.",
+    "zh": "十二岁以下儿童须由成人陪同。"
+   },
+   {
+    "en": "The announcement was accompanied by loud cheering.",
+    "zh": "公告伴随着热烈的欢呼。"
+   }
+  ],
+  "col": [
+   "be accompanied by｜由……陪同"
+  ],
+  "fam": [
+   "accompaniment (n.)"
+  ],
+  "tip": "常用被动 be accompanied by；拼写双 c 双 n。",
+  "cefr": "YuYang",
+  "topic": "travel"
+ },
+ {
+  "id": "amateur",
+  "w": "amateur",
+  "uk": "/ˈæmətə(r)/",
+  "us": "/ˈæmətʃər/",
+  "senses": [
+   {
+    "pos": "n./adj.",
+    "zh": "业余爱好者；业余的",
+    "en": "Someone who does an activity for pleasure, not for money."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He plays football as an amateur on Saturdays.",
+    "zh": "他每周六作为业余球员踢球。"
+   },
+   {
+    "en": "The photos look surprisingly good for an amateur.",
+    "zh": "作为业余作品，这些照片出奇地好。"
+   }
+  ],
+  "col": [
+   "amateur photographer｜业余摄影师"
+  ],
+  "fam": [
+   "amateurism (n.)"
+  ],
+  "tip": "含“非专业”意味，别用来夸人；反义 professional。",
+  "cefr": "YuYang",
+  "topic": "sport"
+ },
+ {
+  "id": "miracle",
+  "w": "miracle",
+  "uk": "/ˈmɪrəkl/",
+  "us": "/ˈmɪrəkl/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "奇迹",
+    "en": "A wonderful event that seems impossible to explain."
+   }
+  ],
+  "ex": [
+   {
+    "en": "It was a miracle that nobody was hurt in the crash.",
+    "zh": "撞车事故中无人受伤真是个奇迹。"
+   },
+   {
+    "en": "Doctors described her recovery as a small miracle.",
+    "zh": "医生称她的康复是个小小奇迹。"
+   }
+  ],
+  "col": [
+   "work miracles｜创造奇迹"
+  ],
+  "fam": [
+   "miraculous (adj.)"
+  ],
+  "tip": "可数；work miracles 是固定搭配。",
+  "cefr": "YuYang",
+  "topic": "history"
+ },
+ {
+  "id": "christianity",
+  "w": "Christianity",
+  "uk": "/ˌkrɪstiˈænəti/",
+  "us": "/ˌkrɪstiˈænəti/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "基督教",
+    "en": "The religion based on the teachings of Jesus Christ."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Christianity spread across Europe over many centuries.",
+    "zh": "基督教在数百年间传遍欧洲。"
+   },
+   {
+    "en": "The course compares Christianity, Islam and Judaism.",
+    "zh": "该课程比较基督教、伊斯兰教和犹太教。"
+   }
+  ],
+  "col": [
+   "the spread of Christianity｜基督教的传播"
+  ],
+  "fam": [
+   "Christian (n./adj.)"
+  ],
+  "tip": "宗教名首字母大写；Christian 才是“基督徒”。",
+  "cefr": "YuYang",
+  "topic": "history"
+ },
+ {
+  "id": "blasphemy",
+  "w": "blasphemy",
+  "uk": "/ˈblæsfəmi/",
+  "us": "/ˈblæsfəmi/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "亵渎神明",
+    "en": "Speech or action that shows disrespect for God or religion."
+   }
+  ],
+  "ex": [
+   {
+    "en": "In some countries blasphemy is still a criminal offence.",
+    "zh": "在一些国家亵渎神明仍是刑事犯罪。"
+   },
+   {
+    "en": "The novel was accused of blasphemy when it was published.",
+    "zh": "这部小说出版时被指亵渎神明。"
+   }
+  ],
+  "col": [
+   "commit blasphemy｜犯亵渎罪"
+  ],
+  "fam": [
+   "blasphemous (adj.)"
+  ],
+  "tip": "不可数；宗教与言论自由话题常见。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "disrespects",
+  "w": "disrespects",
+  "uk": "/ˌdɪsrɪˈspekts/",
+  "us": "/ˌdɪsrɪˈspekts/",
+  "senses": [
+   {
+    "pos": "v./n.",
+    "zh": "不尊重；无礼（第三人称单数 / 复数）",
+    "en": "Shows no respect for someone or something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He disrespects anyone who disagrees with him.",
+    "zh": "他对任何不同意他的人都毫不尊重。"
+   },
+   {
+    "en": "Loud phone calls in the library disrespect everyone studying there.",
+    "zh": "在图书馆大声打电话是对所有自习者的不尊重。"
+   }
+  ],
+  "col": [
+   "disrespect for｜对……的不尊重"
+  ],
+  "fam": [
+   "disrespect (n./v.)"
+  ],
+  "tip": "口语常见，正式写作多用 show no respect for。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "insult",
+  "w": "insult",
+  "uk": "/ˈɪnsʌlt/",
+  "us": "/ˈɪnsʌlt/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "侮辱；辱骂",
+    "en": "Rude words or behaviour that offend someone."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He took the remark as a personal insult.",
+    "zh": "他把那句话当作对自己的侮辱。"
+   },
+   {
+    "en": "Never insult the people who serve you.",
+    "zh": "永远不要辱骂为你服务的人。"
+   }
+  ],
+  "col": [
+   "an insult to｜对……的侮辱",
+   "add insult to injury｜雪上加霜"
+  ],
+  "fam": [
+   "insulting (adj.)"
+  ],
+  "tip": "名词重音在前 /ˈɪnsʌlt/，动词在后 /ɪnˈsʌlt/。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "sins",
+  "w": "sins",
+  "uk": "/sɪnz/",
+  "us": "/sɪnz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "罪（宗教意义，复数）",
+    "en": "Acts that break religious or moral laws."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The priest spoke about forgiving people's sins.",
+    "zh": "神父谈到宽恕人们的罪。"
+   },
+   {
+    "en": "In the story, the king's sins are finally punished.",
+    "zh": "故事里国王的罪最终受到惩罚。"
+   }
+  ],
+  "col": [
+   "confess one's sins｜忏悔罪过",
+   "original sin｜原罪"
+  ],
+  "fam": [
+   "sin (n./v.)",
+   "sinful (adj.)"
+  ],
+  "tip": "宗教/道德语境的“罪”，法律上的“罪”用 crime。",
+  "cefr": "YuYang",
+  "topic": "history"
+ },
+ {
+  "id": "forgiven",
+  "w": "forgiven",
+  "uk": "/fəˈɡɪvn/",
+  "us": "/fərˈɡɪvn/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "被原谅（forgive 的过去分词）",
+    "en": "The past participle of forgive: no longer blamed for something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She has forgiven him for missing her birthday.",
+    "zh": "她已原谅他忘了她的生日。"
+   },
+   {
+    "en": "All debts were forgiven after the disaster.",
+    "zh": "灾难后所有债务被免除。"
+   }
+  ],
+  "col": [
+   "be forgiven for｜因……被原谅"
+  ],
+  "fam": [
+   "forgive (v.)",
+   "forgiveness (n.)"
+  ],
+  "tip": "过去式 forgave，过去分词 forgiven，不规则变化。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "fabulous",
+  "w": "fabulous",
+  "uk": "/ˈfæbjələs/",
+  "us": "/ˈfæbjələs/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "极好的；巨大的",
+    "en": "Extremely good, or very large in amount."
+   }
+  ],
+  "ex": [
+   {
+    "en": "We had a fabulous time at the seaside.",
+    "zh": "我们在海边玩得非常开心。"
+   },
+   {
+    "en": "The project cost a fabulous sum of money.",
+    "zh": "这个项目花了巨额资金。"
+   }
+  ],
+  "col": [
+   "a fabulous view｜绝佳的景色"
+  ],
+  "fam": [
+   "fabulously (adv.)"
+  ],
+  "tip": "口语里表示“太棒了”，正式文本慎用。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "feminine",
+  "w": "feminine",
+  "uk": "/ˈfemənɪn/",
+  "us": "/ˈfemənɪn/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "女性的；阴性的",
+    "en": "Having qualities traditionally thought typical of women; or female in grammar."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The dress has a soft, feminine cut.",
+    "zh": "这条裙子剪裁柔和、有女人味。"
+   },
+   {
+    "en": "In French, 'la table' is a feminine noun.",
+    "zh": "法语中 la table 是阴性名词。"
+   }
+  ],
+  "col": [
+   "feminine qualities｜女性特质"
+  ],
+  "fam": [
+   "femininity (n.)",
+   "female (adj.)"
+  ],
+  "tip": "female 指生理性别，feminine 指“女性化的气质”。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "masculine",
+  "w": "masculine",
+  "uk": "/ˈmæskjəlɪn/",
+  "us": "/ˈmæskjəlɪn/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "男性的；阳性的",
+    "en": "Having qualities traditionally thought typical of men; or male in grammar."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The building's heavy stone front looks quite masculine.",
+    "zh": "这栋楼厚重的石质正面显得很有男性气概。"
+   },
+   {
+    "en": "Spanish uses different articles for masculine and feminine nouns.",
+    "zh": "西班牙语对阳性和阴性名词使用不同冠词。"
+   }
+  ],
+  "col": [
+   "masculine voice｜男声"
+  ],
+  "fam": [
+   "masculinity (n.)"
+  ],
+  "tip": "与 feminine 成对；语法“阴阳性”固定用这对词。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "sip",
+  "w": "sip",
+  "uk": "/sɪp/",
+  "us": "/sɪp/",
+  "senses": [
+   {
+    "pos": "v./n.",
+    "zh": "小口喝；一小口",
+    "en": "To drink slowly in small amounts."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She sipped her tea while reading the letter.",
+    "zh": "她一边读信一边小口喝茶。"
+   },
+   {
+    "en": "Take a sip of water before you start speaking.",
+    "zh": "开口前先喝一小口水。"
+   }
+  ],
+  "col": [
+   "take a sip｜喝一小口",
+   "sip at｜小口抿"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "与 gulp（大口吞）相对；过去式 sipped，双写 p。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "subtractive",
+  "w": "subtractive",
+  "uk": "/səbˈtræktɪv/",
+  "us": "/səbˈtræktɪv/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "减法的；减色的",
+    "en": "Relating to taking something away, as in subtractive colour mixing."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Printing uses subtractive colour mixing with cyan, magenta and yellow.",
+    "zh": "印刷使用青、品红、黄的减色混合。"
+   },
+   {
+    "en": "The course explains subtractive and additive methods of sculpture.",
+    "zh": "课程讲解雕塑的减材与增材方法。"
+   }
+  ],
+  "col": [
+   "subtractive colour｜减色"
+  ],
+  "fam": [
+   "subtract (v.)",
+   "subtraction (n.)"
+  ],
+  "tip": "反义 additive；艺术与物理语境常见。",
+  "cefr": "YuYang",
+  "topic": "arts"
+ },
+ {
+  "id": "subordinating",
+  "w": "subordinating",
+  "uk": "/səˈbɔːdɪneɪtɪŋ/",
+  "us": "/səˈbɔːrdɪneɪtɪŋ/",
+  "senses": [
+   {
+    "pos": "adj./v-ing",
+    "zh": "引导从句的；使服从的",
+    "en": "A word such as 'because' or 'although' that introduces a dependent clause."
+   }
+  ],
+  "ex": [
+   {
+    "en": "'Although' is a common subordinating conjunction.",
+    "zh": "although 是常见的从属连词。"
+   },
+   {
+    "en": "The exercise asks you to underline every subordinating clause.",
+    "zh": "这道练习要求你画出每个从属从句。"
+   }
+  ],
+  "col": [
+   "subordinating conjunction｜从属连词"
+  ],
+  "fam": [
+   "subordinate (adj./n.)"
+  ],
+  "tip": "与 coordinating conjunction（并列连词）成对记。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "fluency",
+  "w": "fluency",
+  "uk": "/ˈfluːənsi/",
+  "us": "/ˈfluːənsi/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "流利；流畅",
+    "en": "The ability to speak or write a language easily and well."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Reading aloud every day improved her fluency in English.",
+    "zh": "每天朗读提高了她的英语流利度。"
+   },
+   {
+    "en": "Employers value fluency more than perfect grammar.",
+    "zh": "雇主更看重流利度而非完美语法。"
+   }
+  ],
+  "col": [
+   "fluency in English｜英语流利"
+  ],
+  "fam": [
+   "fluent (adj.)",
+   "fluently (adv.)"
+  ],
+  "tip": "不可数；fluency in + 语言。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "savannah",
+  "w": "savannah",
+  "uk": "/səˈvænə/",
+  "us": "/səˈvænə/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "热带稀树草原",
+    "en": "A wide grassy plain in a hot region, with few trees."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Lions hunt across the African savannah at dawn.",
+    "zh": "狮子在黎明时穿越非洲稀树草原捕猎。"
+   },
+   {
+    "en": "The savannah turns green within days of the first rain.",
+    "zh": "第一场雨后几天内草原就变绿了。"
+   }
+  ],
+  "col": [
+   "the African savannah｜非洲稀树草原"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "英式常写 savannah，美式 savanna。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "delicate",
+  "w": "delicate",
+  "uk": "/ˈdelɪkət/",
+  "us": "/ˈdelɪkət/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "精致的；易碎的；微妙的",
+    "en": "Easily damaged, finely made, or needing careful handling."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Handle the delicate glassware with both hands.",
+    "zh": "请用双手拿这些易碎玻璃器皿。"
+   },
+   {
+    "en": "The two countries are at a delicate stage of negotiation.",
+    "zh": "两国正处于谈判的微妙阶段。"
+   }
+  ],
+  "col": [
+   "a delicate balance｜微妙的平衡",
+   "delicate skin｜娇嫩的皮肤"
+  ],
+  "fam": [
+   "delicacy (n.)",
+   "delicately (adv.)"
+  ],
+  "tip": "修饰“局面/平衡”时表示“微妙”，不指“脆弱”。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "acacia",
+  "w": "acacia",
+  "uk": "/əˈkeɪʃə/",
+  "us": "/əˈkeɪʃə/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "金合欢（树）",
+    "en": "A tree with small yellow flowers, common in Africa and Australia."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Giraffes reach high into the acacia for fresh leaves.",
+    "zh": "长颈鹿伸长脖子够金合欢的新叶。"
+   },
+   {
+    "en": "Acacia trees provide shade on the dry plain.",
+    "zh": "金合欢树在干旱平原上提供阴凉。"
+   }
+  ],
+  "col": [
+   "an acacia tree｜金合欢树"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "非洲野生动物话题常见。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "emerald",
+  "w": "emerald",
+  "uk": "/ˈemərəld/",
+  "us": "/ˈemərəld/",
+  "senses": [
+   {
+    "pos": "n./adj.",
+    "zh": "祖母绿；翠绿色的",
+    "en": "A bright green precious stone, or its colour."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The ring is set with a small emerald.",
+    "zh": "这枚戒指镶着一颗小祖母绿。"
+   },
+   {
+    "en": "The sea turned a deep emerald green near the cliffs.",
+    "zh": "靠近悬崖处海水变成深翠绿色。"
+   }
+  ],
+  "col": [
+   "emerald green｜翠绿"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "宝石与颜色双义；英国海岸描写常用。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "mug",
+  "w": "mug",
+  "uk": "/mʌɡ/",
+  "us": "/mʌɡ/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "马克杯；行凶抢劫",
+    "en": "A large cup with a handle; or to attack and rob someone."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He made a mug of tea and sat by the window.",
+    "zh": "他泡了一大杯茶，坐在窗边。"
+   },
+   {
+    "en": "Two men were arrested for mugging a tourist near the station.",
+    "zh": "两名男子因在车站附近抢劫游客被捕。"
+   }
+  ],
+  "col": [
+   "a mug of tea｜一大杯茶"
+  ],
+  "fam": [
+   "mugging (n.)"
+  ],
+  "tip": "英式口语 a mug of tea 很高频；动词指“街头抢劫”。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "sneezing",
+  "w": "sneezing",
+  "uk": "/ˈsniːzɪŋ/",
+  "us": "/ˈsniːzɪŋ/",
+  "senses": [
+   {
+    "pos": "v-ing/n.",
+    "zh": "打喷嚏",
+    "en": "Suddenly forcing air out of your nose and mouth."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The pollen makes him sneeze all spring.",
+    "zh": "花粉让他在整个春天不停打喷嚏。"
+   },
+   {
+    "en": "Constant sneezing can be a sign of an allergy.",
+    "zh": "不停打喷嚏可能是过敏的表现。"
+   }
+  ],
+  "col": [
+   "sneeze at｜（口）轻视"
+  ],
+  "fam": [
+   "sneeze (v./n.)"
+  ],
+  "tip": "not to be sneezed at = 不可小看，习语。",
+  "cefr": "YuYang",
+  "topic": "health"
+ },
+ {
+  "id": "steady",
+  "w": "steady",
+  "uk": "/ˈstedi/",
+  "us": "/ˈstedi/",
+  "senses": [
+   {
+    "pos": "adj./v.",
+    "zh": "稳定的；使稳定",
+    "en": "Firm and not shaking, or developing at an even rate."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Keep the ladder steady while I climb.",
+    "zh": "我爬的时候你把梯子扶稳。"
+   },
+   {
+    "en": "The shop has seen steady growth over five years.",
+    "zh": "这家店五年来稳步增长。"
+   }
+  ],
+  "col": [
+   "a steady income｜稳定收入",
+   "steady growth｜稳步增长"
+  ],
+  "fam": [
+   "steadily (adv.)"
+  ],
+  "tip": "比较级 steadier，双写？不双写：steadier。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "ridiculous",
+  "w": "ridiculous",
+  "uk": "/rɪˈdɪkjələs/",
+  "us": "/rɪˈdɪkjələs/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "荒谬的；可笑的",
+    "en": "Very silly or unreasonable."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The price of a coffee here is ridiculous.",
+    "zh": "这里一杯咖啡的价格离谱得可笑。"
+   },
+   {
+    "en": "It seems ridiculous to drive two hundred metres.",
+    "zh": "开两百米车实在荒谬。"
+   }
+  ],
+  "col": [
+   "a ridiculous idea｜荒唐的想法"
+  ],
+  "fam": [
+   "ridicule (v./n.)"
+  ],
+  "tip": "口语常表示“离谱”，比 funny 更带批评。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "insubordination",
+  "w": "insubordination",
+  "uk": "/ˌɪnsəˌbɔːdɪˈneɪʃn/",
+  "us": "/ˌɪnsəˌbɔːrdɪˈneɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "不服从；违抗上级",
+    "en": "Refusing to obey someone in authority."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He was dismissed for insubordination after ignoring orders.",
+    "zh": "他因无视命令、不服从上级被解职。"
+   },
+   {
+    "en": "The report lists insubordination as a serious disciplinary matter.",
+    "zh": "报告把违抗命令列为严重违纪事项。"
+   }
+  ],
+  "col": [
+   "gross insubordination｜严重违抗"
+  ],
+  "fam": [
+   "insubordinate (adj.)"
+  ],
+  "tip": "不可数；军事/职场正式用语。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "encounter",
+  "w": "encounter",
+  "uk": "/ɪnˈkaʊntə(r)/",
+  "us": "/ɪnˈkaʊntər/",
+  "senses": [
+   {
+    "pos": "v./n.",
+    "zh": "遇到；遭遇；邂逅",
+    "en": "To meet or experience something, especially unexpectedly."
+   }
+  ],
+  "ex": [
+   {
+    "en": "We encountered heavy traffic on the way to the airport.",
+    "zh": "去机场路上我们遇到严重堵车。"
+   },
+   {
+    "en": "The study found that many migrants encounter language barriers.",
+    "zh": "研究发现许多移民遭遇语言障碍。"
+   }
+  ],
+  "col": [
+   "encounter a problem｜遇到问题",
+   "a chance encounter｜偶遇"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "比 meet 正式，常搭 difficulty / problem / resistance。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "abundant",
+  "w": "abundant",
+  "uk": "/əˈbʌndənt/",
+  "us": "/əˈbʌndənt/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "丰富的；大量的",
+    "en": "Existing in large quantities."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Fish were once abundant in these waters.",
+    "zh": "这些海域曾经鱼类丰富。"
+   },
+   {
+    "en": "The region has abundant wind and sunlight.",
+    "zh": "该地区风能和日照都很充足。"
+   }
+  ],
+  "col": [
+   "abundant in｜富有……",
+   "abundant evidence｜大量证据"
+  ],
+  "fam": [
+   "abundance (n.)",
+   "abundantly (adv.)"
+  ],
+  "tip": "abundant in + 资源，表示“富含”。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "comparison",
+  "w": "comparison",
+  "uk": "/kəmˈpærɪsn/",
+  "us": "/kəmˈpærɪsn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "比较；对比",
+    "en": "The act of examining how things are similar or different."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The article makes a comparison between rural and city schools.",
+    "zh": "这篇文章比较了农村与城市学校。"
+   },
+   {
+    "en": "By comparison, the second shop is much cheaper.",
+    "zh": "相比之下，第二家店便宜得多。"
+   }
+  ],
+  "col": [
+   "in comparison with｜与……相比",
+   "by comparison｜相比之下"
+  ],
+  "fam": [
+   "compare (v.)",
+   "comparable (adj.)"
+  ],
+  "tip": "in comparison with / to 都可用，with 更常见。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "compare",
+  "w": "compare",
+  "uk": "/kəmˈpeə(r)/",
+  "us": "/kəmˈper/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "比较；比作",
+    "en": "To examine similarities and differences, or to say something is like another."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Compare the two pictures and note three differences.",
+    "zh": "比较两幅图并记下三处不同。"
+   },
+   {
+    "en": "Critics compared the novel to a modern fairy tale.",
+    "zh": "评论家把这部小说比作现代童话。"
+   }
+  ],
+  "col": [
+   "compare A with B｜把 A 与 B 比较",
+   "compared to｜相比"
+  ],
+  "fam": [
+   "comparison (n.)"
+  ],
+  "tip": "compare with 找差异，compare to 说“比作”。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "distinguishing",
+  "w": "distinguishing",
+  "uk": "/dɪˈstɪŋɡwɪʃɪŋ/",
+  "us": "/dɪˈstɪŋɡwɪʃɪŋ/",
+  "senses": [
+   {
+    "pos": "v-ing/adj.",
+    "zh": "区分；显著的（特征）",
+    "en": "Recognising a difference, or serving as a typical feature."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Distinguishing the two species is difficult without a guide.",
+    "zh": "没有图鉴很难区分这两个物种。"
+   },
+   {
+    "en": "Its red beak is the bird's distinguishing feature.",
+    "zh": "红色的喙是这种鸟的显著特征。"
+   }
+  ],
+  "col": [
+   "distinguishing feature｜显著特征"
+  ],
+  "fam": [
+   "distinguish (v.)",
+   "distinct (adj.)"
+  ],
+  "tip": "distinguish A from B 表示“把 A 与 B 区分开”。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "conditions",
+  "w": "conditions",
+  "uk": "/kənˈdɪʃnz/",
+  "us": "/kənˈdɪʃnz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "条件；状况；环境（复数）",
+    "en": "The situation or circumstances in which something happens."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Working conditions in the warehouse were poor.",
+    "zh": "仓库的工作条件很差。"
+   },
+   {
+    "en": "The plants grow well in wet conditions.",
+    "zh": "这些植物在潮湿环境中长得好。"
+   }
+  ],
+  "col": [
+   "working conditions｜工作条件",
+   "under these conditions｜在这种情况下"
+  ],
+  "fam": [
+   "condition (n. sg.)",
+   "conditional (adj.)"
+  ],
+  "tip": "复数常指“环境/条件”；on condition that 是“条件是”。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "beset",
+  "w": "beset",
+  "uk": "/bɪˈset/",
+  "us": "/bɪˈset/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "困扰；包围",
+    "en": "To cause continual problems for someone or something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The project was beset by delays from the start.",
+    "zh": "项目从一开始就被延误困扰。"
+   },
+   {
+    "en": "The industry is beset with rising costs.",
+    "zh": "该行业被不断上升的成本困扰。"
+   }
+  ],
+  "col": [
+   "be beset by/with｜被……困扰"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "多用被动 be beset by；过去式仍 beset。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "emotions",
+  "w": "emotions",
+  "uk": "/ɪˈməʊʃnz/",
+  "us": "/ɪˈmoʊʃnz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "情绪；情感（复数）",
+    "en": "Strong feelings such as love, anger or fear."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Children need help naming their emotions.",
+    "zh": "孩子需要帮助来识别自己的情绪。"
+   },
+   {
+    "en": "He found it hard to control his emotions during the debate.",
+    "zh": "辩论中他很难控制情绪。"
+   }
+  ],
+  "col": [
+   "control one's emotions｜控制情绪",
+   "mixed emotions｜复杂的情绪"
+  ],
+  "fam": [
+   "emotion (n. sg.)",
+   "emotional (adj.)"
+  ],
+  "tip": "emotion 可数；emotional 可指“情绪化的”。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "identify",
+  "w": "identify",
+  "uk": "/aɪˈdentɪfaɪ/",
+  "us": "/aɪˈdentɪfaɪ/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "识别；确认；认同",
+    "en": "To recognise something, or to say who or what it is."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Can you identify the bird in this photo?",
+    "zh": "你能认出这张照片里的鸟吗？"
+   },
+   {
+    "en": "The survey identified three main causes of stress.",
+    "zh": "调查确认了三个主要压力来源。"
+   }
+  ],
+  "col": [
+   "identify with｜认同",
+   "identify A as B｜认定 A 为 B"
+  ],
+  "fam": [
+   "identification (n.)",
+   "identity (n.)"
+  ],
+  "tip": "identify with sb 是“产生认同”，不是“识别”。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "organise",
+  "w": "organise",
+  "uk": "/ˈɔːɡənaɪz/",
+  "us": "/ˈɔːrɡənaɪz/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "组织；安排；整理",
+    "en": "To plan and arrange an activity, or put things in order."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She organised a cake sale to raise money for the library.",
+    "zh": "她组织了一场蛋糕义卖为图书馆筹款。"
+   },
+   {
+    "en": "Please organise your notes before the exam.",
+    "zh": "考试前请把笔记整理好。"
+   }
+  ],
+  "col": [
+   "organise an event｜组织活动"
+  ],
+  "fam": [
+   "organisation (n.)",
+   "organised (adj.)"
+  ],
+  "tip": "英式 organise，美式 organize。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "expanded",
+  "w": "expanded",
+  "uk": "/ɪkˈspændɪd/",
+  "us": "/ɪkˈspændɪd/",
+  "senses": [
+   {
+    "pos": "adj./v.",
+    "zh": "扩大的；扩展（过去式）",
+    "en": "Made larger or more extensive."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The school has expanded its music programme.",
+    "zh": "学校扩大了音乐课程。"
+   },
+   {
+    "en": "The expanded edition includes three new chapters.",
+    "zh": "扩充版新增了三章。"
+   }
+  ],
+  "col": [
+   "expanded edition｜扩充版"
+  ],
+  "fam": [
+   "expand (v.)",
+   "expansion (n.)"
+  ],
+  "tip": "expand 是不及物也可及物，注意别写成 expension。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "mist",
+  "w": "mist",
+  "uk": "/mɪst/",
+  "us": "/mɪst/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "薄雾；水汽",
+    "en": "Thin cloud low in the air that makes it hard to see far."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Morning mist covered the fields until nine.",
+    "zh": "晨雾一直覆盖田野到九点。"
+   },
+   {
+    "en": "The windscreen was covered in mist.",
+    "zh": "挡风玻璃上蒙了一层水汽。"
+   }
+  ],
+  "col": [
+   "morning mist｜晨雾"
+  ],
+  "fam": [
+   "misty (adj.)"
+  ],
+  "tip": "mist 薄雾 < fog 浓雾 < haze 霾，程度要分清。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "blazing",
+  "w": "blazing",
+  "uk": "/ˈbleɪzɪŋ/",
+  "us": "/ˈbleɪzɪŋ/",
+  "senses": [
+   {
+    "pos": "adj./v-ing",
+    "zh": "炽热的；熊熊燃烧的",
+    "en": "Burning very strongly, or extremely hot and bright."
+   }
+  ],
+  "ex": [
+   {
+    "en": "We walked home under a blazing sun.",
+    "zh": "我们顶着烈日走回家。"
+   },
+   {
+    "en": "Firefighters tackled the blazing warehouse for hours.",
+    "zh": "消防员扑救燃烧的仓库数小时。"
+   }
+  ],
+  "col": [
+   "blazing sun｜烈日",
+   "blazing fire｜熊熊大火"
+  ],
+  "fam": [
+   "blaze (n./v.)"
+  ],
+  "tip": "blazing row 是“大吵一架”，英式口语。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "forbidden",
+  "w": "forbidden",
+  "uk": "/fəˈbɪdn/",
+  "us": "/fərˈbɪdn/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "被禁止的",
+    "en": "Not allowed, especially by a rule or law."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Smoking is forbidden in all school buildings.",
+    "zh": "所有校舍内禁止吸烟。"
+   },
+   {
+    "en": "The topic was long considered forbidden in public debate.",
+    "zh": "这个话题长期被视为公共讨论的禁区。"
+   }
+  ],
+  "col": [
+   "forbidden to do sth｜被禁止做某事",
+   "forbidden fruit｜禁果"
+  ],
+  "fam": [
+   "forbid (v.)"
+  ],
+  "tip": "forbid sb to do；被动 be forbidden to do。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "evacuated",
+  "w": "evacuated",
+  "uk": "/ɪˈvækjueɪtɪd/",
+  "us": "/ɪˈvækjueɪtɪd/",
+  "senses": [
+   {
+    "pos": "adj./v.",
+    "zh": "被疏散的；撤离（过去式）",
+    "en": "Moved away from a dangerous place."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Hundreds of residents were evacuated before the flood peak.",
+    "zh": "洪峰到来前数百名居民被疏散。"
+   },
+   {
+    "en": "The evacuated families stayed in a school hall for two nights.",
+    "zh": "被疏散的家庭在学校礼堂住了两晚。"
+   }
+  ],
+  "col": [
+   "be evacuated from｜从……撤离"
+  ],
+  "fam": [
+   "evacuate (v.)",
+   "evacuation (n.)"
+  ],
+  "tip": "evacuate 的宾语是“人/地点”，不是“危险”。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "leftovers",
+  "w": "leftovers",
+  "uk": "/ˈleftəʊvəz/",
+  "us": "/ˈleftoʊvərz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "剩饭；剩余物",
+    "en": "Food or material left after a meal or process."
+   }
+  ],
+  "ex": [
+   {
+    "en": "We had leftovers from Sunday lunch on Monday.",
+    "zh": "周一我们吃了周日午餐的剩菜。"
+   },
+   {
+    "en": "Restaurants are now encouraged to sell leftovers cheaply.",
+    "zh": "餐馆如今被鼓励低价出售剩食。"
+   }
+  ],
+  "col": [
+   "leftovers from｜……的剩余"
+  ],
+  "fam": [
+   "leftover (adj.)"
+  ],
+  "tip": "食物剩菜常用复数；leftover 可作形容词。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "gunk",
+  "w": "gunk",
+  "uk": "/ɡʌŋk/",
+  "us": "/ɡʌŋk/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "黏糊糊的脏东西",
+    "en": "Thick, unpleasant dirt or sticky substance."
+   }
+  ],
+  "ex": [
+   {
+    "en": "There was black gunk under the old sink.",
+    "zh": "旧水槽下面有黑色黏污。"
+   },
+   {
+    "en": "He spent an hour cleaning gunk off the bike chain.",
+    "zh": "他花了一小时清理自行车链条上的油泥。"
+   }
+  ],
+  "col": [
+   "a layer of gunk｜一层黏污"
+  ],
+  "fam": [
+   "gunky (adj.)"
+  ],
+  "tip": "口语贬义词，不可数。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "stank",
+  "w": "stank",
+  "uk": "/stæŋk/",
+  "us": "/stæŋk/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "发出恶臭（stink 的过去式）",
+    "en": "The past tense of stink: had a very bad smell."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The whole kitchen stank of fish.",
+    "zh": "整个厨房一股鱼腥味。"
+   },
+   {
+    "en": "His football kit stank after the match.",
+    "zh": "比赛后他的球衣臭得不行。"
+   }
+  ],
+  "col": [
+   "stink of｜散发……的气味"
+  ],
+  "fam": [
+   "stink (v./n.)",
+   "stinky (adj.)"
+  ],
+  "tip": "过去式 stank，过去分词 stunk。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "custard",
+  "w": "custard",
+  "uk": "/ˈkʌstəd/",
+  "us": "/ˈkʌstərd/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "蛋奶糊；（英）卡士达酱",
+    "en": "A sweet yellow sauce made from milk, sugar and eggs."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Apple crumble is best served with hot custard.",
+    "zh": "苹果酥配热蛋奶糊最好吃。"
+   },
+   {
+    "en": "He poured custard over the pudding.",
+    "zh": "他把蛋奶糊浇在布丁上。"
+   }
+  ],
+  "col": [
+   "hot custard｜热蛋奶糊"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "英国经典搭配：crumble / sponge pudding + custard。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "gravy",
+  "w": "gravy",
+  "uk": "/ˈɡreɪvi/",
+  "us": "/ˈɡreɪvi/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "肉汁；肉卤",
+    "en": "A sauce made from the juices of cooked meat."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Pour the gravy over the roast potatoes.",
+    "zh": "把肉汁浇在烤土豆上。"
+   },
+   {
+    "en": "Sunday roast is never complete without gravy.",
+    "zh": "没有肉汁的周日烤肉就不完整。"
+   }
+  ],
+  "col": [
+   "meat gravy｜肉汁"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "英式家庭餐桌高频；美式 gravy 也指“意外之财”。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "immediately",
+  "w": "immediately",
+  "uk": "/ɪˈmiːdiətli/",
+  "us": "/ɪˈmiːdiətli/",
+  "senses": [
+   {
+    "pos": "adv.",
+    "zh": "立即；直接地",
+    "en": "At once, without delay."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Call me immediately if the alarm goes off.",
+    "zh": "如果警报响了立刻给我打电话。"
+   },
+   {
+    "en": "The building was closed immediately after the inspection.",
+    "zh": "检查后这栋楼立即被关闭。"
+   }
+  ],
+  "col": [
+   "immediately after｜紧接……之后"
+  ],
+  "fam": [
+   "immediate (adj.)"
+  ],
+  "tip": "immediately after 可作连词用，等于 as soon as。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "shelter",
+  "w": "shelter",
+  "uk": "/ˈʃeltə(r)/",
+  "us": "/ˈʃeltər/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "庇护所；躲避；保护",
+    "en": "A place giving protection, or the act of protecting."
+   }
+  ],
+  "ex": [
+   {
+    "en": "We took shelter in a bus stop during the downpour.",
+    "zh": "暴雨中我们在公交站躲雨。"
+   },
+   {
+    "en": "The charity provides shelter for homeless families.",
+    "zh": "该慈善机构为无家可归的家庭提供住所。"
+   }
+  ],
+  "col": [
+   "take shelter｜躲避",
+   "food and shelter｜食宿"
+  ],
+  "fam": [
+   "sheltered (adj.)"
+  ],
+  "tip": "take shelter from the rain 是固定说法。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "renewable",
+  "w": "renewable",
+  "uk": "/rɪˈnjuːəbl/",
+  "us": "/rɪˈnuːəbl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "可再生的",
+    "en": "Naturally replaced and not used up, like wind or solar power."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Britain now generates more electricity from renewable sources.",
+    "zh": "英国如今更多电力来自可再生能源。"
+   },
+   {
+    "en": "Renewable energy costs have fallen sharply.",
+    "zh": "可再生能源成本大幅下降。"
+   }
+  ],
+  "col": [
+   "renewable energy｜可再生能源"
+  ],
+  "fam": [
+   "renew (v.)",
+   "renewables (n.)"
+  ],
+  "tip": "反义 non-renewable；写作能源话题必用。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "biomass",
+  "w": "biomass",
+  "uk": "/ˈbaɪəʊmæs/",
+  "us": "/ˈbaɪoʊmæs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "生物质；生物量",
+    "en": "Plant or animal material used as fuel, or the total mass of living things."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The power station burns biomass instead of coal.",
+    "zh": "这座电站燃烧生物质而非煤炭。"
+   },
+   {
+    "en": "Forest biomass stores large amounts of carbon.",
+    "zh": "森林生物量储存大量碳。"
+   }
+  ],
+  "col": [
+   "biomass energy｜生物质能"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "不可数；能源话题与 renewable 常同现。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "sustainable",
+  "w": "sustainable",
+  "uk": "/səˈsteɪnəbl/",
+  "us": "/səˈsteɪnəbl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "可持续的；可维持的",
+    "en": "Able to continue without damaging the environment or using up resources."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The shop sells sustainable clothing made from recycled cotton.",
+    "zh": "这家店出售用再生棉制成的可持续服装。"
+   },
+   {
+    "en": "Faster growth may not be sustainable in the long term.",
+    "zh": "更快的增长长期来看未必可持续。"
+   }
+  ],
+  "col": [
+   "sustainable development｜可持续发展"
+  ],
+  "fam": [
+   "sustain (v.)",
+   "sustainability (n.)"
+  ],
+  "tip": "写作万能词，注意别与 sustained（持续的）混。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "solar",
+  "w": "solar",
+  "uk": "/ˈsəʊlə(r)/",
+  "us": "/ˈsoʊlər/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "太阳的；太阳能的",
+    "en": "Relating to the sun, or powered by its energy."
+   }
+  ],
+  "ex": [
+   {
+    "en": "They installed solar panels on the roof last spring.",
+    "zh": "去年春天他们在屋顶装了太阳能板。"
+   },
+   {
+    "en": "Solar power works poorly in northern winters.",
+    "zh": "太阳能在北方冬季效果不佳。"
+   }
+  ],
+  "col": [
+   "solar panel｜太阳能板",
+   "solar system｜太阳系"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "注意 solar system 是“太阳系”，不是“太阳能系统”。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "persuade",
+  "w": "persuade",
+  "uk": "/pəˈsweɪd/",
+  "us": "/pərˈsweɪd/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "说服；劝服",
+    "en": "To make someone agree to do something by giving good reasons."
+   }
+  ],
+  "ex": [
+   {
+    "en": "I managed to persuade my friend to visit the coastal town in Brighton.",
+    "zh": "我成功说服朋友去布莱顿的海滨小镇看看。"
+   },
+   {
+    "en": "It is hard to persuade him to change his mind once he has made a decision.",
+    "zh": "一旦他做了决定，就很难说服他改变主意。"
+   }
+  ],
+  "col": [
+   "persuade sb to do sth｜说服某人做某事",
+   "persuade sb of sth｜使某人相信某事"
+  ],
+  "fam": [
+   "persuasion (n.)",
+   "persuasive (adj.)"
+  ],
+  "tip": "persuade 偏“用道理说服”，比 tell 更强调对方心甘情愿。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "punctal",
+  "w": "punctal",
+  "uk": "/ˈpʌŋktəl/",
+  "us": "/ˈpʌŋktəl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "（眼）泪点的",
+    "en": "Relating to the small opening in the eyelid through which tears drain."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The doctor examined her punctal ducts to check for dry eye symptoms.",
+    "zh": "医生检查了她的泪点导管，以判断是否有干眼症状。"
+   },
+   {
+    "en": "Punctal plugs are a common treatment for people who cannot produce enough tears.",
+    "zh": "泪点栓是治疗泪液分泌不足者的常见方法。"
+   }
+  ],
+  "col": [
+   "punctal plug｜泪点栓",
+   "punctal duct｜泪点导管"
+  ],
+  "fam": [
+   "punctum (n.)"
+  ],
+  "tip": "医学专科词，日常几乎不用；记住 punct- 表示“点”。",
+  "cefr": "YuYang",
+  "topic": "health"
+ },
+ {
+  "id": "adverbial",
+  "w": "adverbial",
+  "uk": "/ədˈvɜːbiəl/",
+  "us": "/ədˈvɜːrbiəl/",
+  "senses": [
+   {
+    "pos": "adj./n.",
+    "zh": "状语的；状语",
+    "en": "A word or phrase that works like an adverb and tells when, where or how."
+   }
+  ],
+  "ex": [
+   {
+    "en": "In this grammar exercise, you need to find the adverbial phrase in each sentence.",
+    "zh": "在这道语法练习里，你要找出每句话中的状语短语。"
+   },
+   {
+    "en": "An adverbial clause often tells us when, where or how an action happens.",
+    "zh": "状语从句常常说明一个动作发生的时间、地点或方式。"
+   }
+  ],
+  "col": [
+   "adverbial phrase｜状语短语",
+   "adverbial clause｜状语从句"
+  ],
+  "fam": [
+   "adverb (n.)"
+  ],
+  "tip": "adverb 是“副词”，adverbial 是“起副词/状语作用的成分”，别混淆。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "manner",
+  "w": "manner",
+  "uk": "/ˈmænə(r)/",
+  "us": "/ˈmænər/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "方式；态度；礼貌（复数）",
+    "en": "The way in which something is done, or the way someone behaves towards others."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He spoke in a calm and thoughtful manner during the discussion.",
+    "zh": "讨论中他以平静而深思的方式发言。"
+   },
+   {
+    "en": "It is important to treat others in a respectful manner at all times.",
+    "zh": "任何时候都以尊重的态度待人，这一点很重要。"
+   }
+  ],
+  "col": [
+   "in a ... manner｜以……的方式",
+   "table manners｜餐桌礼仪"
+  ],
+  "fam": [
+   "manners (n.)",
+   "well-mannered (adj.)"
+  ],
+  "tip": "manner 单数指“方式”，复数 manners 常指“礼仪、礼貌”。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "frequency",
+  "w": "frequency",
+  "uk": "/ˈfriːkwənsi/",
+  "us": "/ˈfriːkwənsi/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "频率；频繁",
+    "en": "The rate at which something happens or is repeated."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The frequency of heavy rain in southern Britain has risen in recent years.",
+    "zh": "近年来英格兰南部暴雨的发生频率上升了。"
+   },
+   {
+    "en": "You can adjust the frequency of the alarm to remind yourself of daily tasks.",
+    "zh": "你可以调整闹钟的响铃频率，提醒自己每日待办。"
+   }
+  ],
+  "col": [
+   "high frequency｜高频",
+   "with increasing frequency｜越来越频繁地"
+  ],
+  "fam": [
+   "frequent (adj.)",
+   "frequently (adv.)"
+  ],
+  "tip": "frequency 指“发生次数多/次数本身”，不是“速度”。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "contrasting",
+  "w": "contrasting",
+  "uk": "/kənˈtrɑːstɪŋ/",
+  "us": "/kənˈtræstɪŋ/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "形成鲜明对比的；截然不同的",
+    "en": "Very different in a way that makes the difference easy to notice."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The artist used contrasting colours to make the painting more eye-catching.",
+    "zh": "艺术家用对比色让这幅画更抓眼球。"
+   },
+   {
+    "en": "Contrasting ideas about retail business can create valuable debates.",
+    "zh": "关于零售业的不同观点能带来有价值的讨论。"
+   }
+  ],
+  "col": [
+   "contrasting colours｜对比色",
+   "in contrast to｜与……形成对比"
+  ],
+  "fam": [
+   "contrast (n./v.)",
+   "contrastingly (adv.)"
+  ],
+  "tip": "contrasting 是形容词，contrast 才是名词/动词。",
+  "cefr": "YuYang",
+  "topic": "arts"
+ },
+ {
+  "id": "conversely",
+  "w": "conversely",
+  "uk": "/ˈkɒnvɜːsli/",
+  "us": "/ˈkɑːnvɜːrsli/",
+  "senses": [
+   {
+    "pos": "adv.",
+    "zh": "相反地；反过来",
+    "en": "Used to introduce an idea that is the opposite of what you have just said."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Warm weather helps plant growth; conversely, frost will damage young shoots.",
+    "zh": "温暖天气有助植物生长；相反，霜冻会伤害嫩芽。"
+   },
+   {
+    "en": "City centres attract huge crowds; conversely, remote villages stay quiet all year.",
+    "zh": "市中心吸引大量人流；反过来，偏远村庄一年到头都很安静。"
+   }
+  ],
+  "col": [
+   "and conversely｜反之亦然"
+  ],
+  "fam": [
+   "converse (adj./n.)"
+  ],
+  "tip": "conversely 强在“正反论证”，作文与雅思写作高频。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "alternatively",
+  "w": "alternatively",
+  "uk": "/ɔːlˈtɜːnətɪvli/",
+  "us": "/ɔːlˈtɜːrnətɪvli/",
+  "senses": [
+   {
+    "pos": "adv.",
+    "zh": "或者；另一种做法是",
+    "en": "Used to offer another possible choice or way of doing something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "You can take the train to London; alternatively, you may drive along the motorway.",
+    "zh": "你可以坐火车去伦敦；或者也可以走高速公路开车去。"
+   },
+   {
+    "en": "Use olive oil for the recipe, or alternatively, you can try rapeseed oil.",
+    "zh": "这道做法用橄榄油，或者也可以试试芥花籽油。"
+   }
+  ],
+  "col": [
+   "alternatively, ...｜或者……"
+  ],
+  "fam": [
+   "alternative (n./adj.)"
+  ],
+  "tip": "alternatively 提出“另一个选项”，不是“相反”（那是 conversely）。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "likewise",
+  "w": "likewise",
+  "uk": "/ˈlaɪkwaɪz/",
+  "us": "/ˈlaɪkwaɪz/",
+  "senses": [
+   {
+    "pos": "adv.",
+    "zh": "同样地；也",
+    "en": "In the same way; also."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Sarah enjoys long walks by the sea; likewise, her brother loves coastal hiking.",
+    "zh": "萨拉喜欢在海边散步；同样，她弟弟也爱沿海徒步。"
+   },
+   {
+    "en": "Fresh vegetables support good health, and likewise regular exercise improves fitness.",
+    "zh": "新鲜蔬菜有益健康，同样，规律运动也能增强体能。"
+   }
+  ],
+  "col": [
+   "and likewise｜同样地"
+  ],
+  "fam": [
+   "like (prep.)"
+  ],
+  "tip": "likewise 用于“同理类推”，写作里可替代 also，更书面。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "persuasive",
+  "w": "persuasive",
+  "uk": "/pəˈsweɪsɪv/",
+  "us": "/pərˈsweɪsɪv/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "有说服力的",
+    "en": "Good at making people believe or agree with something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She gave a persuasive argument for changing the local shop's opening hours.",
+    "zh": "她为调整本地商店营业时间给出了很有说服力的理由。"
+   },
+   {
+    "en": "A good sales speech must sound persuasive without being pushy.",
+    "zh": "好的销售话术必须有说服力，却不能咄咄逼人。"
+   }
+  ],
+  "col": [
+   "a persuasive argument｜有说服力的论点",
+   "sound persuasive｜听起来有说服力"
+  ],
+  "fam": [
+   "persuade (v.)",
+   "persuasion (n.)"
+  ],
+  "tip": "persuasive 形容“论点/人”，persuaded 形容“被说服的”。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "application",
+  "w": "application",
+  "uk": "/ˌæplɪˈkeɪʃn/",
+  "us": "/ˌæplɪˈkeɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "申请；应用；应用程序",
+    "en": "An official request, or the practical use of an idea or tool."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He submitted his application for a one-year visiting scholar programme in the UK.",
+    "zh": "他提交了赴英一年访问学者项目的申请。"
+   },
+   {
+    "en": "The new application of AI tools has changed many business industries.",
+    "zh": "AI 工具的新应用已经改变了许多商业行业。"
+   }
+  ],
+  "col": [
+   "fill in an application｜填写申请",
+   "practical application｜实际应用"
+  ],
+  "fam": [
+   "apply (v.)",
+   "applicant (n.)"
+  ],
+  "tip": "application 三义要按语境判断：申请 / 应用 / APP。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "wrestle",
+  "w": "wrestle",
+  "uk": "/ˈresl/",
+  "us": "/ˈresl/",
+  "senses": [
+   {
+    "pos": "v./n.",
+    "zh": "摔跤；努力对付（难题）",
+    "en": "To fight by holding and pushing someone, or to struggle hard with a problem."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She had to wrestle with difficult data while finishing her research paper.",
+    "zh": "她在完成论文时不得不费力对付棘手的数据。"
+   },
+   {
+    "en": "Teenagers often wrestle with confusing feelings about their future plans.",
+    "zh": "青少年常为对未来的迷茫情绪而纠结。"
+   }
+  ],
+  "col": [
+   "wrestle with a problem｜努力解决难题"
+  ],
+  "fam": [
+   "wrestler (n.)",
+   "wrestling (n.)"
+  ],
+  "tip": "wrestle with 是固定搭配，表示“艰难应对”。",
+  "cefr": "YuYang",
+  "topic": "sport"
+ },
+ {
+  "id": "debris",
+  "w": "debris",
+  "uk": "/ˈdebriː/",
+  "us": "/dəˈbriː/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "残骸；碎片；垃圾",
+    "en": "Broken pieces and rubbish left after something has been destroyed."
+   }
+  ],
+  "ex": [
+   {
+    "en": "After the storm, volunteers cleared wood and stone debris from the beach.",
+    "zh": "风暴过后，志愿者清理了海滩上的木石碎片。"
+   },
+   {
+    "en": "The rescue team searched through building debris for survivors.",
+    "zh": "救援队在建筑残骸中搜寻生还者。"
+   }
+  ],
+  "col": [
+   "clear the debris｜清理残骸",
+   "building debris｜建筑废墟"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "debris 是不可数名词，不加 s，也不说 a debris。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "reliable",
+  "w": "reliable",
+  "uk": "/rɪˈlaɪəbl/",
+  "us": "/rɪˈlaɪəbl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "可靠的；可信的",
+    "en": "Able to be trusted to work well or to tell the truth."
+   }
+  ],
+  "ex": [
+   {
+    "en": "This old bicycle remains reliable even after years of riding around Brighton.",
+    "zh": "这辆旧自行车在布莱顿骑了多年依然可靠。"
+   },
+   {
+    "en": "You need a reliable source of information for your economic observation articles.",
+    "zh": "写经济观察类文章需要可靠的信息来源。"
+   }
+  ],
+  "col": [
+   "a reliable source｜可靠来源",
+   "highly reliable｜非常可靠"
+  ],
+  "fam": [
+   "rely (v.)",
+   "reliability (n.)"
+  ],
+  "tip": "rely on 是动词搭配，形容词是 reliable，名词是 reliability。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "confiscate",
+  "w": "confiscate",
+  "uk": "/ˈkɒnfɪskeɪt/",
+  "us": "/ˈkɑːnfɪskeɪt/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "没收；充公",
+    "en": "To officially take something away from someone, usually as a punishment."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Customs officers may confiscate forbidden goods entering the country.",
+    "zh": "海关人员可以没收入境违禁物品。"
+   },
+   {
+    "en": "The teacher will confiscate mobile phones used during class.",
+    "zh": "老师会没收上课时使用的手机。"
+   }
+  ],
+  "col": [
+   "confiscate sth from sb｜从某人处没收某物"
+  ],
+  "fam": [
+   "confiscation (n.)"
+  ],
+  "tip": "confiscate 是“官方没收”，不是“偷”或“抢”。",
+  "cefr": "YuYang",
+  "topic": "government"
+ },
+ {
+  "id": "rendition",
+  "w": "rendition",
+  "uk": "/renˈdɪʃn/",
+  "us": "/renˈdɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "（音乐、表演的）演绎；译文版本",
+    "en": "A particular way of performing or presenting a song, play or text."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The musician's soft rendition of the old folk song moved every listener.",
+    "zh": "音乐家对这首老民歌的轻柔演绎打动了每位听众。"
+   },
+   {
+    "en": "This painting is a modern rendition of a classic countryside scene.",
+    "zh": "这幅画是经典田园景象的现代演绎。"
+   }
+  ],
+  "col": [
+   "a moving rendition｜动人的演绎"
+  ],
+  "fam": [
+   "render (v.)"
+  ],
+  "tip": "rendition 强调“呈现方式”，不是原作。",
+  "cefr": "YuYang",
+  "topic": "arts"
+ },
+ {
+  "id": "evacuation",
+  "w": "evacuation",
+  "uk": "/ɪˌvækjuˈeɪʃn/",
+  "us": "/ɪˌvækjuˈeɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "疏散；撤离",
+    "en": "The act of moving people away from a dangerous place."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The fire alarm triggered the quick evacuation of the whole office building.",
+    "zh": "火警警报触发了整栋办公楼的人员疏散。"
+   },
+   {
+    "en": "Mass evacuation became necessary when the flood water kept rising.",
+    "zh": "洪水持续上涨时，大规模撤离变得必要。"
+   }
+  ],
+  "col": [
+   "mass evacuation｜大规模疏散",
+   "evacuation plan｜疏散方案"
+  ],
+  "fam": [
+   "evacuate (v.)",
+   "evacuee (n.)"
+  ],
+  "tip": "evacuate 主语是“人被撤走”，宾语不能是危险本身。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "civilisation",
+  "w": "civilisation",
+  "uk": "/ˌsɪvəlaɪˈzeɪʃn/",
+  "us": "/ˌsɪvələˈzeɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "文明；文明社会",
+    "en": "A developed society with its own culture, cities and systems."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Ancient European civilisation left many historic buildings we can still visit.",
+    "zh": "古代欧洲文明留下了许多至今可参观的历史建筑。"
+   },
+   {
+    "en": "Trade and communication helped push human civilisation forward for thousands of years.",
+    "zh": "贸易与交流在数千年间推动人类文明前进。"
+   }
+  ],
+  "col": [
+   "human civilisation｜人类文明",
+   "ancient civilisation｜古代文明"
+  ],
+  "fam": [
+   "civilise (v.)",
+   "civilised (adj.)"
+  ],
+  "tip": "英式拼写 civilisation，美式为 civilization。",
+  "cefr": "YuYang",
+  "topic": "history"
+ },
+ {
+  "id": "feasible",
+  "w": "feasible",
+  "uk": "/ˈfiːzəbl/",
+  "us": "/ˈfiːzəbl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "可行的；行得通的",
+    "en": "Possible to do in practice without too much difficulty."
+   }
+  ],
+  "ex": [
+   {
+    "en": "It is not feasible to finish such a long research report within two days.",
+    "zh": "两天内完成这么长的研究报告不现实。"
+   },
+   {
+    "en": "Building a new local community shop is financially feasible under the new plan.",
+    "zh": "在方案下新建社区商店在财务上是可行的。"
+   }
+  ],
+  "col": [
+   "technically feasible｜技术上可行",
+   "a feasible plan｜可行方案"
+  ],
+  "fam": [
+   "feasibility (n.)"
+  ],
+  "tip": "feasible 是“能做得到”，不是“容易做”。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "crisis",
+  "w": "crisis",
+  "uk": "/ˈkraɪsɪs/",
+  "us": "/ˈkraɪsɪs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "危机；关键时刻",
+    "en": "A time of great danger or difficulty that needs immediate action."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Many retail businesses learned valuable lessons during the economic crisis.",
+    "zh": "许多零售企业在经济危机中汲取了宝贵教训。"
+   },
+   {
+    "en": "The government took fast action to solve the public health crisis.",
+    "zh": "政府迅速行动应对公共卫生危机。"
+   }
+  ],
+  "col": [
+   "economic crisis｜经济危机",
+   "face a crisis｜面临危机"
+  ],
+  "fam": [
+   "crises (n. pl.)"
+  ],
+  "tip": "复数是 crises /ˈkraɪsiːz/，不是 crisises。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "floe",
+  "w": "floe",
+  "uk": "/fləʊ/",
+  "us": "/floʊ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "（海上的）浮冰块",
+    "en": "A large flat piece of ice floating on the sea."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The polar bear jumped carefully from one ice floe to another across the arctic sea.",
+    "zh": "北极熊小心翼翼地从一个浮冰块跳到另一个，横穿北冰洋。"
+   },
+   {
+    "en": "Strong ocean currents can carry a large ice floe hundreds of miles.",
+    "zh": "强劲洋流能把大浮冰块带走几百英里。"
+   }
+  ],
+  "col": [
+   "ice floe｜浮冰"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "常与 ice 连用成 ice floe，单说 floe 较少。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "adore",
+  "w": "adore",
+  "uk": "/əˈdɔː(r)/",
+  "us": "/əˈdɔːr/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "热爱；崇拜",
+    "en": "To like or love someone or something very much."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Many visitors adore the quiet golden beaches along the Sussex coast.",
+    "zh": "许多游客喜爱萨塞克斯海岸安静的金色沙滩。"
+   },
+   {
+    "en": "She adores spending weekends reading books in the university library.",
+    "zh": "她特别喜欢周末在大学图书馆读书。"
+   }
+  ],
+  "col": [
+   "absolutely adore｜非常喜爱",
+   "adore doing sth｜喜爱做某事"
+  ],
+  "fam": [
+   "adoration (n.)",
+   "adorable (adj.)"
+  ],
+  "tip": "adore 后接动名词，比 like 情感强得多。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "relative",
+  "w": "relative",
+  "uk": "/ˈrelətɪv/",
+  "us": "/ˈrelətɪv/",
+  "senses": [
+   {
+    "pos": "adj./n.",
+    "zh": "相对的；亲戚",
+    "en": "Considered in comparison with something else; or a family member."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The relative cost of living in Brighton is higher than in smaller British towns.",
+    "zh": "布莱顿的相对生活成本高于英国小城镇。"
+   },
+   {
+    "en": "A close relative sent me a box of homemade biscuits from Scotland.",
+    "zh": "一位近亲从苏格兰给我寄了一盒自制饼干。"
+   }
+  ],
+  "col": [
+   "relative to｜相对于",
+   "a close relative｜近亲"
+  ],
+  "fam": [
+   "relatively (adv.)",
+   "relativity (n.)"
+  ],
+  "tip": "relative 作形容词是“相对的”，别与 relevant（相关的）混。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "bogies",
+  "w": "bogies",
+  "uk": "/ˈbəʊɡiz/",
+  "us": "/ˈboʊɡiz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "（铁路车辆的）转向架",
+    "en": "The wheeled frame under a railway carriage that carries its weight."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The train driver checked the bogies carefully before starting the long journey.",
+    "zh": "列车司机在开始长途行程前仔细检查了转向架。"
+   },
+   {
+    "en": "Engineers found small cracks on the bogies during the regular train inspection.",
+    "zh": "工程师在例行列车检查中发现转向架上有细小裂纹。"
+   }
+  ],
+  "col": [
+   "bogie frame｜转向架构架"
+  ],
+  "fam": [
+   "bogie (n. sg.)"
+  ],
+  "tip": "铁路术语，单数 bogie；不要与 bogey（妖怪/担忧）混淆。",
+  "cefr": "YuYang",
+  "topic": "technology"
+ },
+ {
+  "id": "shrill",
+  "w": "shrill",
+  "uk": "/ʃrɪl/",
+  "us": "/ʃrɪl/",
+  "senses": [
+   {
+    "pos": "adj./v.",
+    "zh": "尖厉的；发出尖叫声",
+    "en": "Very high and loud in an unpleasant way."
+   }
+  ],
+  "ex": [
+   {
+    "en": "A shrill alarm rang out when smoke was detected in the hallway.",
+    "zh": "走廊探测到烟雾时，刺耳的警报响了。"
+   },
+   {
+    "en": "The shrill cry of seagulls can be heard everywhere along the seafront.",
+    "zh": "海滨到处都能听到海鸥尖厉的叫声。"
+   }
+  ],
+  "col": [
+   "a shrill voice｜尖厉的嗓音",
+   "a shrill whistle｜尖锐的哨声"
+  ],
+  "fam": [
+   "shrilly (adv.)"
+  ],
+  "tip": "shrill 带“刺耳、不悦”的负面评价，shrill voice 多是贬义。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "piercing",
+  "w": "piercing",
+  "uk": "/ˈpɪəsɪŋ/",
+  "us": "/ˈpɪrsɪŋ/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "刺骨的；尖锐的；洞察的",
+    "en": "Very cold, loud or sharp; also describes a strong, searching look."
+   }
+  ],
+  "ex": [
+   {
+    "en": "A piercing cold wind swept across the hilltop on that November evening.",
+    "zh": "十一月那个傍晚，刺骨的寒风扫过山顶。"
+   },
+   {
+    "en": "Her piercing gaze made the student stop talking immediately.",
+    "zh": "她锐利的目光让学生立刻住了口。"
+   }
+  ],
+  "col": [
+   "a piercing wind｜刺骨的寒风",
+   "a piercing scream｜刺耳的尖叫"
+  ],
+  "fam": [
+   "pierce (v.)"
+  ],
+  "tip": "piercing 修饰风、声音、目光，不修饰“人”。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "shriek",
+  "w": "shriek",
+  "uk": "/ʃriːk/",
+  "us": "/ʃriːk/",
+  "senses": [
+   {
+    "pos": "v./n.",
+    "zh": "尖叫；尖叫声",
+    "en": "To give a loud high cry, often because of fear or excitement."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The children shrieked with joy as waves splashed onto their feet.",
+    "zh": "浪花拍到脚上时，孩子们高兴得尖叫起来。"
+   },
+   {
+    "en": "We heard a sudden shriek from the next room and rushed over to help.",
+    "zh": "我们听到隔壁突然一声尖叫，赶紧跑过去帮忙。"
+   }
+  ],
+  "col": [
+   "shriek with laughter｜尖声大笑",
+   "a shriek of delight｜欣喜的尖叫"
+  ],
+  "fam": [
+   "shrieky (adj.)"
+  ],
+  "tip": "shriek 比 scream 音更高更短促，常含兴奋意味。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "blood-curdling",
+  "w": "blood-curdling",
+  "uk": "/ˈblʌd kɜːdlɪŋ/",
+  "us": "/ˈblʌd kɜːrdlɪŋ/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "令人毛骨悚然的",
+    "en": "Extremely frightening, in a way that makes you feel cold with fear."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The film's blood-curdling sound effects made many audience members jump.",
+    "zh": "这部电影令人毛骨悚然的音效吓得不少观众一跳。"
+   },
+   {
+    "en": "We heard a blood-curdling howl coming from deep inside the dark forest.",
+    "zh": "我们听到黑暗森林深处传来令人毛骨悚然的嚎叫。"
+   }
+  ],
+  "col": [
+   "a blood-curdling scream｜令人毛骨悚然的尖叫"
+  ],
+  "fam": [
+   "blood-curdlingly (adv.)"
+  ],
+  "tip": "复合形容词，中间必须有连字符。",
+  "cefr": "YuYang",
+  "topic": "arts"
+ },
+ {
+  "id": "gestation",
+  "w": "gestation",
+  "uk": "/dʒeˈsteɪʃn/",
+  "us": "/dʒeˈsteɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "妊娠期；孕育期",
+    "en": "The period during which a baby or young animal develops inside its mother."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The gestation period for an elephant lasts nearly two years.",
+    "zh": "大象的妊娠期长达近两年。"
+   },
+   {
+    "en": "Scientists study how nutrition affects animal gestation and newborn health.",
+    "zh": "科学家研究营养如何影响动物妊娠与新生幼体健康。"
+   }
+  ],
+  "col": [
+   "gestation period｜妊娠期"
+  ],
+  "fam": [
+   "gestate (v.)"
+  ],
+  "tip": "也可比喻“计划的酝酿期”。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "periods",
+  "w": "periods",
+  "uk": "/ˈpɪəriədz/",
+  "us": "/ˈpɪriədz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "时期；阶段；课时",
+    "en": "Lengths of time, especially ones with a particular feature."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Many historical periods shaped the architecture we see around Britain today.",
+    "zh": "许多历史时期塑造了今天英国各地的建筑。"
+   },
+   {
+    "en": "You should split your long study time into shorter working periods.",
+    "zh": "你应该把长时间学习拆成更短的学习阶段。"
+   }
+  ],
+  "col": [
+   "historical periods｜历史时期",
+   "study periods｜学习时段"
+  ],
+  "fam": [
+   "period (n. sg.)",
+   "periodic (adj.)"
+  ],
+  "tip": "period 还有“句号”“月经”义，看语境。",
+  "cefr": "YuYang",
+  "topic": "history"
+ },
+ {
+  "id": "mammals",
+  "w": "mammals",
+  "uk": "/ˈmæmlz/",
+  "us": "/ˈmæmlz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "哺乳动物",
+    "en": "Warm-blooded animals that feed their young with milk."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Whales and dolphins are sea mammals that breathe air at the water surface.",
+    "zh": "鲸和海豚是在水面呼吸空气的海洋哺乳动物。"
+   },
+   {
+    "en": "Unlike reptiles, most mammals give birth to live young instead of laying eggs.",
+    "zh": "与爬行动物不同，多数哺乳动物直接产下幼体而非产卵。"
+   }
+  ],
+  "col": [
+   "marine mammals｜海洋哺乳动物"
+  ],
+  "fam": [
+   "mammal (n. sg.)",
+   "mammalian (adj.)"
+  ],
+  "tip": "鲸鱼是 mammal 不是 fish，这是常见常识考点。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "fertilisation",
+  "w": "fertilisation",
+  "uk": "/ˌfɜːtəlaɪˈzeɪʃn/",
+  "us": "/ˌfɜːrtələˈzeɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "受精；施肥",
+    "en": "The joining of a male and female cell to start new life; or adding nutrients to soil."
+   }
+  ],
+  "col": [
+   "external fertilisation｜体外受精",
+   "fertilisation of soil｜土壤施肥"
+  ],
+  "fam": [
+   "fertilise (v.)",
+   "fertile (adj.)"
+  ],
+  "ex": [
+   {
+    "en": "Fertilisation takes place when sperm successfully meets an egg cell.",
+    "zh": "当精子成功与卵细胞结合时即发生受精。"
+   },
+   {
+    "en": "Garden bees play a key role in the fertilisation of wild flowering plants.",
+    "zh": "园中蜜蜂对野生开花植物的授粉受精起关键作用。"
+   }
+  ],
+  "tip": "英式拼写 -isation，美式 -ization。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "uterus",
+  "w": "uterus",
+  "uk": "/ˈjuːtərəs/",
+  "us": "/ˈjuːtərəs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "子宫",
+    "en": "The organ in a female body where a baby develops before birth."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The foetus develops and grows safely inside its mother's uterus.",
+    "zh": "胎儿在母亲子宫内安全发育成长。"
+   },
+   {
+    "en": "The doctor explained how hormone changes can affect the health of the uterus.",
+    "zh": "医生解释了激素变化如何影响子宫健康。"
+   }
+  ],
+  "col": [
+   "uterine wall｜子宫壁"
+  ],
+  "fam": [
+   "uterine (adj.)"
+  ],
+  "tip": "复数为 uteri 或 uteruses，医学语境多用 uteri。",
+  "cefr": "YuYang",
+  "topic": "health"
+ },
+ {
+  "id": "offspring",
+  "w": "offspring",
+  "uk": "/ˈɒfsprɪŋ/",
+  "us": "/ˈɔːfsprɪŋ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "后代；子女",
+    "en": "The young of a person or animal; children."
+   }
+  ],
+  "ex": [
+   {
+    "en": "A mother deer will fiercely protect her offspring from wild predators.",
+    "zh": "母鹿会奋力保护幼崽免受野兽侵害。"
+   },
+   {
+    "en": "Birds carry food back to the nest to feed their hungry offspring.",
+    "zh": "鸟把食物带回巢中喂养饥饿的雏鸟。"
+   }
+  ],
+  "col": [
+   "produce offspring｜繁衍后代"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "单复数同形，不说 offsprings。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "sperm",
+  "w": "sperm",
+  "uk": "/spɜːm/",
+  "us": "/spɜːrm/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "精子；精液",
+    "en": "The male cell that can join with an egg to produce young."
+   }
+  ],
+  "ex": [
+   {
+    "en": "A single sperm cell carries half of the genetic information needed for new life.",
+    "zh": "单个精子细胞携带新生命所需的一半遗传信息。"
+   },
+   {
+    "en": "Male fish release sperm over eggs to complete external fertilisation in water.",
+    "zh": "雄鱼把精子释放到卵上，在水中完成体外受精。"
+   }
+  ],
+  "col": [
+   "sperm cell｜精子细胞"
+  ],
+  "fam": [
+   "spermatozoon (n.)"
+  ],
+  "tip": "可数（sperm/sperms）也可作不可数统称。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "placental",
+  "w": "placental",
+  "uk": "/pləˈsentl/",
+  "us": "/pləˈsentl/",
+  "senses": [
+   {
+    "pos": "adj./n.",
+    "zh": "有胎盘的；胎盘哺乳动物",
+    "en": "Relating to the placenta, the organ that feeds a baby before birth."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Humans are placental mammals whose young develop fully inside the mother's body.",
+    "zh": "人类是胎盘哺乳动物，幼体在母体内完整发育。"
+   },
+   {
+    "en": "The placental tissue delivers oxygen and nutrients from mother to baby.",
+    "zh": "胎盘组织把氧气和营养从母体输送给胎儿。"
+   }
+  ],
+  "col": [
+   "placental mammal｜胎盘哺乳动物"
+  ],
+  "fam": [
+   "placenta (n.)"
+  ],
+  "tip": "与 marsupial（有袋类）、monotreme（单孔类）对照记。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "umbilical",
+  "w": "umbilical",
+  "uk": "/ʌmˈbɪlɪkl/",
+  "us": "/ʌmˈbɪlɪkl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "脐带的；脐的",
+    "en": "Relating to the cord that connects a baby to its mother before birth."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The umbilical cord connects the developing baby to its mother inside the uterus.",
+    "zh": "脐带把发育中的胎儿与母亲子宫相连。"
+   },
+   {
+    "en": "Doctors carefully clamp and cut the umbilical cord after childbirth.",
+    "zh": "医生在分娩后小心夹住并剪断脐带。"
+   }
+  ],
+  "col": [
+   "umbilical cord｜脐带"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "几乎只用于 umbilical cord 这一固定搭配。",
+  "cefr": "YuYang",
+  "topic": "health"
+ },
+ {
+  "id": "marsupial",
+  "w": "marsupial",
+  "uk": "/mɑːˈsjuːpiəl/",
+  "us": "/mɑːrˈsuːpiəl/",
+  "senses": [
+   {
+    "pos": "n./adj.",
+    "zh": "有袋类动物；有袋的",
+    "en": "An animal that carries its young in a pouch on its body."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Kangaroos and koalas are famous marsupials native to Australia.",
+    "zh": "袋鼠和考拉是澳大利亚著名的有袋类动物。"
+   },
+   {
+    "en": "A marsupial baby continues to grow inside its mother's special pouch after birth.",
+    "zh": "有袋类幼崽出生后仍在母体育儿袋中继续成长。"
+   }
+  ],
+  "col": [
+   "marsupial pouch｜育儿袋"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "英美发音差别较大：英 /mɑːˈsjuːpiəl/，美 /mɑːrˈsuːpiəl/。",
+  "cefr": "YuYang",
+  "topic": "nature"
+ },
+ {
+  "id": "monotreme",
+  "w": "monotreme",
+  "uk": "/ˈmɒnətriːm/",
+  "us": "/ˈmɑːnətriːm/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "单孔目动物（卵生哺乳动物）",
+    "en": "An egg-laying mammal such as the platypus."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The platypus is one of only a few monotremes alive on Earth today.",
+    "zh": "鸭嘴兽是当今地球上仅有的少数单孔目动物之一。"
+   },
+   {
+    "en": "Unlike most mammals, every monotreme reproduces by laying eggs.",
+    "zh": "与多数哺乳动物不同，所有单孔目动物都靠产卵繁殖。"
+   }
+  ],
+  "col": [
+   "egg-laying monotreme｜卵生单孔类"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "三个哺乳类分支：placental / marsupial / monotreme。",
+  "cefr": "YuYang",
+  "topic": "science"
+ },
+ {
+  "id": "cemetery",
+  "w": "cemetery",
+  "uk": "/ˈsemətri/",
+  "us": "/ˈseməteri/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "墓地；公墓",
+    "en": "An area of ground where dead people are buried."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Many old stone graves can be seen in the quiet village cemetery.",
+    "zh": "安静的村庄公墓里能看到许多古老的石碑坟墓。"
+   },
+   {
+    "en": "People visit the cemetery to lay flowers for their loved ones on remembrance days.",
+    "zh": "纪念日人们到公墓为逝去的亲人献花。"
+   }
+  ],
+  "col": [
+   "village cemetery｜村庄公墓"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "拼写坑：cemetery 三个 e，别写成 cemetry。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "committee",
+  "w": "committee",
+  "uk": "/kəˈmɪti/",
+  "us": "/kəˈmɪti/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "委员会",
+    "en": "A group of people chosen to make decisions or do a particular job."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The university committee discussed new rules for visiting researchers.",
+    "zh": "大学委员会讨论了访问学者的新规定。"
+   },
+   {
+    "en": "A local community committee organises seasonal markets across the town.",
+    "zh": "社区委员会在镇上组织季节性市集。"
+   }
+  ],
+  "col": [
+   "organising committee｜组委会",
+   "sit on a committee｜担任委员"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "拼写坑：双 m 双 t 双 e。英式集合名词，谓语可单可复。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "sabbath",
+  "w": "sabbath",
+  "uk": "/ˈsæbəθ/",
+  "us": "/ˈsæbəθ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "安息日",
+    "en": "A weekly day of rest and worship in some religions."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Believers rest and attend religious services on their sabbath each week.",
+    "zh": "信徒每周在安息日休息并参加宗教活动。"
+   },
+   {
+    "en": "Different faiths observe the sabbath on different days of the week.",
+    "zh": "不同信仰在一周中的不同日子守安息日。"
+   }
+  ],
+  "col": [
+   "keep the sabbath｜守安息日"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "犹太教为周五日落至周六，基督教多为周日。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "commercialisation",
+  "w": "commercialisation",
+  "uk": "/kəˌmɜːʃəlaɪˈzeɪʃn/",
+  "us": "/kəˌmɜːrʃələˈzeɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "商业化",
+    "en": "The process of making something a business activity aimed at profit."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Many critics worry about the over-commercialisation of traditional festivals.",
+    "zh": "许多批评者担忧传统节日的过度商业化。"
+   },
+   {
+    "en": "The rapid commercialisation of rural tourism changed the quiet village greatly.",
+    "zh": "乡村旅游的快速商业化让这个安静的村庄变化很大。"
+   }
+  ],
+  "col": [
+   "over-commercialisation｜过度商业化"
+  ],
+  "fam": [
+   "commercialise (v.)",
+   "commercial (adj.)"
+  ],
+  "tip": "英式 -isation / 美式 -ization，考试按题目拼写规则。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "gratitude",
+  "w": "gratitude",
+  "uk": "/ˈɡrætɪtjuːd/",
+  "us": "/ˈɡrætɪtuːd/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "感激；感谢",
+    "en": "The feeling of being thankful to someone."
+   }
+  ],
+  "ex": [
+   {
+    "en": "She expressed deep gratitude to the neighbour who helped her during illness.",
+    "zh": "她向在她生病时帮助她的邻居表达了深深的谢意。"
+   },
+   {
+    "en": "Hand-written cards are a lovely way to show gratitude to your supporters.",
+    "zh": "手写卡片是向支持者表达感谢的美好方式。"
+   }
+  ],
+  "col": [
+   "express gratitude｜表达感谢",
+   "deep gratitude｜深切感激"
+  ],
+  "fam": [
+   "grateful (adj.)"
+  ],
+  "tip": "gratitude 是不可数名词，不说 gratitudes。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "sacrifice",
+  "w": "sacrifice",
+  "uk": "/ˈsækrɪfaɪs/",
+  "us": "/ˈsækrɪfaɪs/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "牺牲；舍弃",
+    "en": "Giving up something valuable for a better purpose."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Many parents make great personal sacrifice to support their children's education.",
+    "zh": "许多父母为支持孩子教育做出巨大个人牺牲。"
+   },
+   {
+    "en": "You do not need to sacrifice your health just to finish heavy work tasks.",
+    "zh": "你不必为了完成繁重工作而牺牲健康。"
+   }
+  ],
+  "col": [
+   "make a sacrifice｜作出牺牲",
+   "sacrifice sth for sth｜为……舍弃……"
+  ],
+  "fam": [
+   "sacrificial (adj.)"
+  ],
+  "tip": "sacrifice A for B 是“为 B 舍弃 A”，方向别反。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "secular",
+  "w": "secular",
+  "uk": "/ˈsekjələ(r)/",
+  "us": "/ˈsekjələr/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "世俗的；非宗教的",
+    "en": "Not connected with religion."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Most state schools in England follow a secular education system.",
+    "zh": "英格兰多数公立学校采用世俗教育体系。"
+   },
+   {
+    "en": "The local art festival is a secular event open to people of all beliefs.",
+    "zh": "当地艺术节是面向所有信仰的世俗活动。"
+   }
+  ],
+  "col": [
+   "secular education｜世俗教育",
+   "a secular state｜世俗国家"
+  ],
+  "fam": [
+   "secularism (n.)"
+  ],
+  "tip": "反义为 religious；常与 state、education 搭配。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "incarnation",
+  "w": "incarnation",
+  "uk": "/ˌɪnkɑːˈneɪʃn/",
+  "us": "/ˌɪnkɑːrˈneɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "化身；（神的）道成肉身",
+    "en": "A person or thing that shows a quality in physical form, or a god taking human form."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The old legend describes the god's incarnation as a human traveller.",
+    "zh": "这则古老传说把神描述为一位人类旅人的化身。"
+   },
+   {
+    "en": "This modern electric car is the latest incarnation of the classic vehicle design.",
+    "zh": "这款现代电动车是经典车型设计的最新化身。"
+   }
+  ],
+  "col": [
+   "the incarnation of｜……的化身"
+  ],
+  "fam": [
+   "incarnate (adj.)"
+  ],
+  "tip": "宗教语境专指基督“道成肉身”。",
+  "cefr": "YuYang",
+  "topic": "history"
+ },
+ {
+  "id": "vulnerability",
+  "w": "vulnerability",
+  "uk": "/ˌvʌlnərəˈbɪləti/",
+  "us": "/ˌvʌlnərəˈbɪləti/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "脆弱性；易受伤害",
+    "en": "The state of being easily harmed or attacked."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Economic downturn exposes the vulnerability of small independent shops.",
+    "zh": "经济下行暴露了小独立店铺的脆弱性。"
+   },
+   {
+    "en": "Good social support can reduce the vulnerability of elderly people living alone.",
+    "zh": "良好的社会支持能降低独居老人的脆弱性。"
+   }
+  ],
+  "col": [
+   "expose vulnerability｜暴露脆弱性",
+   "reduce vulnerability｜降低脆弱性"
+  ],
+  "fam": [
+   "vulnerable (adj.)"
+  ],
+  "tip": "vulnerable to sth 表示“易受……影响”。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "holy-trinity",
+  "w": "Holy Trinity",
+  "uk": "/ˌhəʊli ˈtrɪnəti/",
+  "us": "/ˌhoʊli ˈtrɪnəti/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "三位一体（圣父、圣子、圣灵）",
+    "en": "In Christianity, the three persons of God: Father, Son and Holy Spirit."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The church's stained glass window illustrates the Holy Trinity.",
+    "zh": "教堂的彩绘玻璃描绘了三位一体。"
+   },
+   {
+    "en": "Many Christian churches hold special services focused on the Holy Trinity.",
+    "zh": "许多基督教堂举行以三位一体为主题的特殊礼拜。"
+   }
+  ],
+  "col": [
+   "the doctrine of the Holy Trinity｜三位一体教义"
+  ],
+  "fam": [
+   "Trinitarian (adj.)"
+  ],
+  "tip": "专有名词，首字母必须大写；id 用连字符保证 URL 安全。",
+  "cefr": "YuYang",
+  "topic": "history"
+ },
+ {
+  "id": "tradition",
+  "w": "tradition",
+  "uk": "/trəˈdɪʃn/",
+  "us": "/trəˈdɪʃn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "传统；惯例",
+    "en": "A belief or way of doing something passed down over many years."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Bonfire Night is a famous British tradition celebrated every November.",
+    "zh": "篝火之夜是英国每年十一月庆祝的著名传统。"
+   },
+   {
+    "en": "Family meals at Christmas remain an important tradition across the country.",
+    "zh": "圣诞家庭聚餐仍是全英重要的传统。"
+   }
+  ],
+  "col": [
+   "by tradition｜按照传统",
+   "break with tradition｜打破传统"
+  ],
+  "fam": [
+   "traditional (adj.)",
+   "traditionally (adv.)"
+  ],
+  "tip": "tradition 强调“传承下来的”，habit 只是个人习惯。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "associated",
+  "w": "associated",
+  "uk": "/əˈsəʊʃieɪtɪd/",
+  "us": "/əˈsoʊʃieɪtɪd/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "相关的；有联系的",
+    "en": "Connected with or related to something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Cold, rainy weather is often associated with late autumn in England.",
+    "zh": "寒冷多雨的天气常与英格兰深秋联系在一起。"
+   },
+   {
+    "en": "Risks associated with long-distance travel must be considered carefully.",
+    "zh": "与长途旅行相关的风险必须仔细考虑。"
+   }
+  ],
+  "col": [
+   "be associated with｜与……相关",
+   "associated costs｜相关成本"
+  ],
+  "fam": [
+   "associate (v.)",
+   "association (n.)"
+  ],
+  "tip": "固定搭配 be associated with，写作中替换 connected with。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "religious",
+  "w": "religious",
+  "uk": "/rɪˈlɪdʒəs/",
+  "us": "/rɪˈlɪdʒəs/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "宗教的；虔诚的",
+    "en": "Connected with religion, or believing strongly in a religion."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The town hosts several buildings for different religious communities.",
+    "zh": "这座镇上有供不同宗教社群使用的多座建筑。"
+   },
+   {
+    "en": "Many people attend religious ceremonies at local cathedrals and chapels.",
+    "zh": "许多人到当地大教堂和小礼拜堂参加宗教仪式。"
+   }
+  ],
+  "col": [
+   "religious belief｜宗教信仰",
+   "religious ceremony｜宗教仪式"
+  ],
+  "fam": [
+   "religion (n.)",
+   "religiously (adv.)"
+  ],
+  "tip": "religious 修饰事物是“宗教的”，修饰人是“虔诚的”。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "commercialised",
+  "w": "commercialised",
+  "uk": "/kəˈmɜːʃəlaɪzd/",
+  "us": "/kəˈmɜːrʃəlaɪzd/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "过度商业化的",
+    "en": "Made too much into a business, often losing original character."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The once quiet holiday spot has become heavily commercialised in recent years.",
+    "zh": "这个曾经安静的度假地近年变得高度商业化。"
+   },
+   {
+    "en": "Some people dislike a commercialised Christmas filled only with shopping promotions.",
+    "zh": "有些人不喜欢只剩购物促销的商业化圣诞节。"
+   }
+  ],
+  "col": [
+   "heavily commercialised｜高度商业化"
+  ],
+  "fam": [
+   "commercialise (v.)",
+   "commercial (adj.)"
+  ],
+  "tip": "常含贬义，暗示原味被破坏。",
+  "cefr": "YuYang",
+  "topic": "economy"
+ },
+ {
+  "id": "emphasis",
+  "w": "emphasis",
+  "uk": "/ˈemfəsɪs/",
+  "us": "/ˈemfəsɪs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "强调；重点",
+    "en": "Special importance given to something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The course places strong emphasis on real-world economic observation.",
+    "zh": "该课程高度重视真实世界的经济观察。"
+   },
+   {
+    "en": "Her teaching style puts great emphasis on independent critical thinking.",
+    "zh": "她的教学风格非常强调独立思考。"
+   }
+  ],
+  "col": [
+   "place emphasis on｜重视",
+   "with emphasis｜强调地"
+  ],
+  "fam": [
+   "emphasise (v.)",
+   "emphatic (adj.)"
+  ],
+  "tip": "复数是 emphases /ˈemfəsiːz/；动词英式 emphasise。",
+  "cefr": "YuYang",
+  "topic": "education"
+ },
+ {
+  "id": "flesh",
+  "w": "flesh",
+  "uk": "/fleʃ/",
+  "us": "/fleʃ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "（人或动物的）肉；果肉",
+    "en": "The soft part of a body between skin and bones; also the soft part of fruit."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The fruit's soft sweet flesh can be eaten raw after removing the hard seed.",
+    "zh": "去掉硬籽后，这种水果柔软甜美的果肉可以生吃。"
+   },
+   {
+    "en": "The wound cut deep into the flesh of his forearm during the accident.",
+    "zh": "事故中伤口深深割进了他前臂的肉里。"
+   }
+  ],
+  "col": [
+   "flesh and blood｜血肉之亲",
+   "in the flesh｜本人；亲自"
+  ],
+  "fam": [
+   "fleshy (adj.)"
+  ],
+  "tip": "指“食用肉”用 meat，flesh 是解剖意义上的“肉”。",
+  "cefr": "YuYang",
+  "topic": "health"
+ },
+ {
+  "id": "decorating",
+  "w": "decorating",
+  "uk": "/ˈdekəreɪtɪŋ/",
+  "us": "/ˈdekəreɪtɪŋ/",
+  "senses": [
+   {
+    "pos": "v-ing/n.",
+    "zh": "装饰；粉刷装修",
+    "en": "Making something look more attractive by adding things to it."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The whole family spent the afternoon decorating the house for Christmas.",
+    "zh": "一家人花了一下午给房子做圣诞装饰。"
+   },
+   {
+    "en": "Decorating old stone walls requires special paint for outdoor British weather.",
+    "zh": "粉刷老旧石墙需要用适应英国户外气候的专用涂料。"
+   }
+  ],
+  "col": [
+   "decorate sth with sth｜用……装饰……"
+  ],
+  "fam": [
+   "decorate (v.)",
+   "decoration (n.)"
+  ],
+  "tip": "英式口语里 do the decorating 指“装修粉刷房子”。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "overlay",
+  "w": "overlay",
+  "uk": "/ˌəʊvəˈleɪ/",
+  "us": "/ˌoʊvərˈleɪ/",
+  "senses": [
+   {
+    "pos": "v./n.",
+    "zh": "覆盖；叠加层",
+    "en": "To put something on top of something else; or a layer placed on top."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The designer chose to overlay faint text onto the background of the poster.",
+    "zh": "设计师选择在海报背景上叠加淡色文字。"
+   },
+   {
+    "en": "An overlay of data charts helps readers understand the research results quickly.",
+    "zh": "叠加的数据图表帮助读者快速理解研究结果。"
+   }
+  ],
+  "col": [
+   "overlay A onto B｜把 A 叠加到 B 上"
+  ],
+  "fam": [
+   "overlaid (v. past)"
+  ],
+  "tip": "过去式是 overlaid，不是 overlay 加 ed。",
+  "cefr": "YuYang",
+  "topic": "technology"
+ },
+ {
+  "id": "unrealistic",
+  "w": "unrealistic",
+  "uk": "/ˌʌnrɪəˈlɪstɪk/",
+  "us": "/ˌʌnriːəˈlɪstɪk/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "不切实际的",
+    "en": "Not sensible or possible to achieve."
+   }
+  ],
+  "ex": [
+   {
+    "en": "It is unrealistic to expect every new business to make large profits in its first year.",
+    "zh": "指望每个新企业在第一年就大赚是不现实的。"
+   },
+   {
+    "en": "Many teenagers hold unrealistic ideas about how easy adult life will be.",
+    "zh": "许多青少年对成年生活之轻松抱有不切实际的想象。"
+   }
+  ],
+  "col": [
+   "an unrealistic expectation｜不切实际的期望"
+  ],
+  "fam": [
+   "realistic (adj.)",
+   "realism (n.)"
+  ],
+  "tip": "常与 expectation、target、deadline 搭配。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ },
+ {
+  "id": "spitting",
+  "w": "spitting",
+  "uk": "/ˈspɪtɪŋ/",
+  "us": "/ˈspɪtɪŋ/",
+  "senses": [
+   {
+    "pos": "v-ing/n.",
+    "zh": "吐痰；喷溅",
+    "en": "Forcing saliva out of the mouth; or sending out small drops."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Spitting in public spaces is considered rude and illegal in many British cities.",
+    "zh": "在英国许多城市，公共场所吐痰被视为粗鲁且违法。"
+   },
+   {
+    "en": "The old engine kept spitting smoke as it drove slowly along the road.",
+    "zh": "那台旧发动机沿路慢行时不断喷出烟雾。"
+   }
+  ],
+  "col": [
+   "spit at sb｜朝某人吐口水"
+  ],
+  "fam": [
+   "spit (v.)"
+  ],
+  "tip": "过去式 spat（英式常用），美式也用 spit。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "jilt",
+  "w": "jilt",
+  "uk": "/dʒɪlt/",
+  "us": "/dʒɪlt/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "（突然）抛弃情人；悔婚",
+    "en": "To end a romantic relationship suddenly, especially before a wedding."
+   }
+  ],
+  "ex": [
+   {
+    "en": "He felt heartbroken after his partner chose to jilt him right before their wedding.",
+    "zh": "伴侣在婚礼前突然抛弃他，他心碎不已。"
+   },
+   {
+    "en": "In the novel, the young woman decides to jilt her fiancé for her true dream.",
+    "zh": "小说中，年轻女子为了真正的梦想决定抛弃未婚夫。"
+   }
+  ],
+  "col": [
+   "jilt sb at the altar｜在婚礼上抛弃某人"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "特指“感情上突然甩掉”，不用来说商业解约。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "discard",
+  "w": "discard",
+  "uk": "/dɪsˈkɑːd/",
+  "us": "/dɪsˈkɑːrd/",
+  "senses": [
+   {
+    "pos": "v./n.",
+    "zh": "丢弃；抛弃",
+    "en": "To throw something away because it is no longer wanted."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Please discard broken glass into the special waste bin for sharp objects.",
+    "zh": "请把碎玻璃丢进专门的尖锐物垃圾桶。"
+   },
+   {
+    "en": "Many fast-fashion customers discard clothes after wearing them only a few times.",
+    "zh": "许多快时尚顾客只穿几次就把衣服丢掉。"
+   }
+  ],
+  "col": [
+   "discard old habits｜摒弃旧习惯"
+  ],
+  "fam": [
+   "—"
+  ],
+  "tip": "比 throw away 正式，可用于抽象事物（想法、习惯）。",
+  "cefr": "YuYang",
+  "topic": "environment"
+ },
+ {
+  "id": "remorse",
+  "w": "remorse",
+  "uk": "/rɪˈmɔːs/",
+  "us": "/rɪˈmɔːrs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "懊悔；悔恨",
+    "en": "A strong feeling of being sorry for something wrong you have done."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The young offender showed genuine remorse for the harm he had caused others.",
+    "zh": "这名少年犯对自己给他人造成的伤害表现出真诚的懊悔。"
+   },
+   {
+    "en": "She felt deep remorse after speaking angrily to her closest friend.",
+    "zh": "她对最亲密的朋友发火后深感懊悔。"
+   }
+  ],
+  "col": [
+   "feel remorse for｜为……感到懊悔",
+   "without remorse｜毫无悔意"
+  ],
+  "fam": [
+   "remorseful (adj.)"
+  ],
+  "tip": "不可数，不说 a remorse。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "nasty",
+  "w": "nasty",
+  "uk": "/ˈnɑːsti/",
+  "us": "/ˈnæsti/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "恶劣的；令人不快的；严重的",
+    "en": "Very unpleasant, or serious and painful."
+   }
+  ],
+  "ex": [
+   {
+    "en": "A nasty storm swept across the south coast and damaged many garden fences.",
+    "zh": "一场恶劣的风暴扫过南海岸，损毁了许多花园围栏。"
+   },
+   {
+    "en": "He received a nasty cut on his hand while preparing dinner with a sharp knife.",
+    "zh": "他用快刀做晚饭时把手割了一道严重的口子。"
+   }
+  ],
+  "col": [
+   "a nasty shock｜沉重打击",
+   "a nasty injury｜严重的伤"
+  ],
+  "fam": [
+   "nastily (adv.)",
+   "nastiness (n.)"
+  ],
+  "tip": "a nasty cut/fall 是“严重”而非“恶心”，别只记“肮脏的”。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "teasing",
+  "w": "teasing",
+  "uk": "/ˈtiːzɪŋ/",
+  "us": "/ˈtiːzɪŋ/",
+  "senses": [
+   {
+    "pos": "n./adj.",
+    "zh": "取笑；戏弄",
+    "en": "Making fun of someone, either playfully or unkindly."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Good-natured teasing between close friends can strengthen relationships.",
+    "zh": "好友之间善意的玩笑能增进关系。"
+   },
+   {
+    "en": "Continuous cruel teasing at school can seriously hurt a child's confidence.",
+    "zh": "校园里持续的恶意取笑会严重打击孩子的自信。"
+   }
+  ],
+  "col": [
+   "tease sb about sth｜拿某事取笑某人"
+  ],
+  "fam": [
+   "tease (v.)"
+  ],
+  "tip": "区分 good-natured（善意）与 cruel（恶意）——词本身中性。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "rumours",
+  "w": "rumours",
+  "uk": "/ˈruːməz/",
+  "us": "/ˈruːmərz/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "谣言；传闻",
+    "en": "Unconfirmed stories that people spread about something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Wild rumours about the shop closing spread quickly across the whole town.",
+    "zh": "关于商店要关门的传言迅速传遍全镇。"
+   },
+   {
+    "en": "You should never trust online rumours without checking reliable sources first.",
+    "zh": "未经核实可靠来源，绝不要轻信网络传言。"
+   }
+  ],
+  "col": [
+   "spread a rumour｜散布谣言",
+   "rumour has it that...｜有传闻说……"
+  ],
+  "fam": [
+   "rumoured (adj.)"
+  ],
+  "tip": "英式 rumours / 美式 rumors；可数名词。",
+  "cefr": "YuYang",
+  "topic": "media"
+ },
+ {
+  "id": "mobbing",
+  "w": "mobbing",
+  "uk": "/ˈmɒbɪŋ/",
+  "us": "/ˈmɑːbɪŋ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "群体欺凌；围攻",
+    "en": "A group repeatedly bullying or attacking one person, often at work."
+   }
+  ],
+  "ex": [
+   {
+    "en": "School mobbing can leave long-term psychological damage on young victims.",
+    "zh": "校园群体欺凌会给年幼受害者留下长期心理伤害。"
+   },
+   {
+    "en": "The team discussed how to stop workplace mobbing in their monthly meeting.",
+    "zh": "团队在月度会议上讨论如何制止职场围攻。"
+   }
+  ],
+  "col": [
+   "workplace mobbing｜职场围攻"
+  ],
+  "fam": [
+   "mob (n./v.)"
+  ],
+  "tip": "职场语境中 mobbing 与 bullying 近义，前者强调“一群人围攻”。",
+  "cefr": "YuYang",
+  "topic": "work"
+ },
+ {
+  "id": "mean",
+  "w": "mean",
+  "uk": "/miːn/",
+  "us": "/miːn/",
+  "senses": [
+   {
+    "pos": "adj./v.",
+    "zh": "刻薄的；意味着；打算",
+    "en": "Unkind; or to have a particular meaning or intention."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Don't be so mean to your classmates; try to speak to them politely.",
+    "zh": "不要对同学这么刻薄，试着礼貌地和他们说话。"
+   },
+   {
+    "en": "What does this ancient phrase mean in a modern English context?",
+    "zh": "这个古老的词组在现代英语语境中是什么意思？"
+   }
+  ],
+  "col": [
+   "mean well｜出发点是好的",
+   "mean to do sth｜打算做某事"
+  ],
+  "fam": [
+   "meaning (n.)",
+   "meanly (adv.)"
+  ],
+  "tip": "mean to do 是“打算做”，mean doing 是“意味着做”。",
+  "cefr": "YuYang",
+  "topic": "daily"
+ },
+ {
+  "id": "regret",
+  "w": "regret",
+  "uk": "/rɪˈɡret/",
+  "us": "/rɪˈɡret/",
+  "senses": [
+   {
+    "pos": "v./n.",
+    "zh": "后悔；遗憾",
+    "en": "To feel sorry about something you did or did not do."
+   }
+  ],
+  "ex": [
+   {
+    "en": "Many people regret spending too much time working instead of staying with family.",
+    "zh": "很多人后悔把太多时间花在工作上而没陪伴家人。"
+   },
+   {
+    "en": "To my deep regret, I missed the public lecture given by the visiting professor.",
+    "zh": "非常遗憾的是，我错过了那位访问教授的公开讲座。"
+   }
+  ],
+  "col": [
+   "regret doing sth｜后悔做过某事",
+   "to my regret｜令我遗憾的是"
+  ],
+  "fam": [
+   "regretful (adj.)",
+   "regrettable (adj.)"
+  ],
+  "tip": "regret doing 是“后悔做过”；regret to say 是“遗憾地告知”。",
+  "cefr": "YuYang",
+  "topic": "emotion"
+ },
+ {
+  "id": "lack",
+  "w": "lack",
+  "uk": "/læk/",
+  "us": "/læk/",
+  "senses": [
+   {
+    "pos": "n./v.",
+    "zh": "缺乏；缺少",
+    "en": "The state of not having enough of something."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The project failed due to a lack of enough funding and manpower.",
+    "zh": "项目因资金和人力不足而失败。"
+   },
+   {
+    "en": "Many rural areas still lack convenient public transport services.",
+    "zh": "许多农村地区仍缺乏便捷的公共交通。"
+   }
+  ],
+  "col": [
+   "lack of｜缺乏",
+   "for lack of｜因缺少"
+  ],
+  "fam": [
+   "lacking (adj.)"
+  ],
+  "tip": "名词用 a lack of；动词 lack 后直接接宾语，不加 of。",
+  "cefr": "YuYang",
+  "topic": "society"
+ },
+ {
+  "id": "consist",
+  "w": "consist",
+  "uk": "/kənˈsɪst/",
+  "us": "/kənˈsɪst/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "由……组成；在于",
+    "en": "To be made up of particular parts."
+   }
+  ],
+  "ex": [
+   {
+    "en": "The committee consists of researchers, local merchants and community representatives.",
+    "zh": "该委员会由研究者、本地商户和社区代表组成。"
+   },
+   {
+    "en": "Happiness does not consist only of wealth and material possessions.",
+    "zh": "幸福并不只在于财富和物质。"
+   }
+  ],
+  "col": [
+   "consist of｜由……组成",
+   "consist in｜在于"
+  ],
+  "fam": [
+   "consistent (adj.)",
+   "consistency (n.)"
+  ],
+  "tip": "consist 不用被动语态，不说 be consisted of。",
+  "cefr": "YuYang",
+  "topic": "thinking"
+ }
+]

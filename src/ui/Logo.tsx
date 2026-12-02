@@ -18,7 +18,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
     <span className="logo">
       <Mark />
       <span className="logo-text">
-        <b>词光</b>
+        <b>小左背单词</b>
         {!compact && <small>Word Atlas</small>}
       </span>
     </span>

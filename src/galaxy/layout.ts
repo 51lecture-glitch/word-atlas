@@ -50,7 +50,7 @@ export function layoutGalaxy(atlas: Atlas): GalaxyLayout {
   words.forEach((w, i) => {
     const r = rand(hashSeed(w.id));
     const gauss = () => (r() + r() + r() - 1.5) / 1.5;
-    const radius = 0.1 + (w.cefr / 5) * 0.72 + r() * 0.16;
+    const radius = 0.1 + (w.cefr / Math.max(1, atlas.cefr.length - 1)) * 0.72 + r() * 0.16;
     const arm = (w.topic / arms) * Math.PI * 2;
     const spread = Math.sqrt(Math.max(0.6, counts[w.topic] / avg));
     const angle = arm + radius * 3.4 + gauss() * (0.05 + 0.03 / radius) * spread;

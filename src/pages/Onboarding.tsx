@@ -8,6 +8,7 @@ const LEVELS = [
   ["B1", "进阶", "目标 5.5 – 6 分"],
   ["B2", "中高", "目标 6.5 – 7 分"],
   ["C1", "高级", "冲刺 7.5 分以上"],
+  ["YuYang", "专属", "只学 YuYang 词库"],
 ];
 
 export function Onboarding() {
@@ -20,7 +21,7 @@ export function Onboarding() {
       <div className="onboard-card">
         <img className="onboard-art" src={`${import.meta.env.BASE_URL}brand/hero.webp`} alt="" />
         <div className="onboard-body">
-          <p className="eyebrow">欢迎来到词光</p>
+          <p className="eyebrow">欢迎来到小左背单词</p>
           <h1 className="display">
             {atlas.count.toLocaleString()} 颗星，
             <br />
