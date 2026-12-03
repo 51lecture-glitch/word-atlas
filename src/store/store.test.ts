@@ -29,3 +29,8 @@ test("rejects other versions and unknown settings", () => {
   assert.equal(s.theme, "dark");
   assert.equal(s.retention, 0.9);
 });
+
+test("daily new words accept up to 200 and reject larger values", () => {
+  for (const n of [30, 50, 100, 150, 200]) assert.equal(sanitizeSettings({ dailyNew: n }).dailyNew, n);
+  assert.equal(sanitizeSettings({ dailyNew: 201 }).dailyNew, 10);
+});

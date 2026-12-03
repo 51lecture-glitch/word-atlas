@@ -110,3 +110,12 @@ test("practice can draw words from the whole pool, not just the first 60", () =>
     "words after index 60 should be reachable",
   );
 });
+
+test("practiceBatch honours a larger size and never repeats a word", () => {
+  const pool = Array.from({ length: 264 }, (_, i) => `w${i}`);
+  for (const n of [100, 200, 300]) {
+    const batch = practiceBatch(pool, 7, n);
+    assert.equal(batch.length, Math.min(n, pool.length));
+    assert.equal(new Set(batch).size, batch.length);
+  }
+});

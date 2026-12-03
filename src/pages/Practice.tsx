@@ -11,7 +11,10 @@ import { AmbiencePicker } from "../ui/Ambience";
 import { Illustration } from "../ui/Illustration";
 
 type Mode = "word" | "sentence" | "dictation";
-type Source = "recent" | "mistakes" | "saved" | "path";
+type Source = "recent" | "mistakes" | "saved" | "path" | "yuyang";
+
+/** How many random words a 昱扬练习 round draws from the chosen level. */
+const YUYANG_COUNTS = [100, 200, 300];
 
 const MODES: [Mode, string, string, typeof Type][] = [
   ["word", "单词", "看图写出单词", Type],
@@ -23,6 +26,7 @@ const SOURCES: [Source, string][] = [
   ["mistakes", "错词本"],
   ["saved", "收藏"],
   ["path", "学习路线"],
+  ["yuyang", "昱扬练习"],
 ];
 
 export function Practice() {
@@ -31,6 +35,8 @@ export function Practice() {
   const startLevel = useStore((s) => s.settings.startLevel);
   const [mode, setMode] = useState<Mode>("word");
   const [source, setSource] = useState<Source>(() => (Object.keys(progress.cards).length ? "recent" : "path"));
+  const [yyLevel, setYyLevel] = useState(() => atlas.cefr.length - 1);
+  const [yyCount, setYyCount] = useState(YUYANG_COUNTS[0]);
   const [round, setRound] = useState<{ entries: Entry[]; key: number } | null>(null);
 
   const pool = useMemo(() => {
@@ -38,12 +44,20 @@ export function Practice() {
       .sort((a, b) => (b[1].last ?? 0) - (a[1].last ?? 0))
       .map(([id]) => id);
     const ids =
-      source === "recent" ? learned : source === "mistakes" ? progress.mistakes : source === "saved" ? progress.bookmarks : atlas.words.filter((w) => w.cefr >= startLevel).slice(0, 400).map((w) => w.id);
+      source === "recent"
+        ? learned
+        : source === "mistakes"
+          ? progress.mistakes
+          : source === "saved"
+            ? progress.bookmarks
+            : source === "yuyang"
+              ? atlas.words.filter((w) => w.cefr === yyLevel).map((w) => w.id)
+              : atlas.words.filter((w) => w.cefr >= startLevel).slice(0, 400).map((w) => w.id);
     return ids.filter((id) => atlas.byId.has(id));
-  }, [atlas, progress.cards, progress.mistakes, progress.bookmarks, source, startLevel]);
+  }, [atlas, progress.cards, progress.mistakes, progress.bookmarks, source, startLevel, yyLevel]);
 
   const start = async () => {
-    const ids = practiceBatch(pool, hashSeed(String(Date.now())));
+    const ids = practiceBatch(pool, hashSeed(String(Date.now())), source === "yuyang" ? yyCount : 10);
     const entries = (await prefetch(atlas, ids)).filter((e): e is Entry => !!e && (mode === "word" || e.ex.length > 0));
     if (entries.length) setRound({ entries, key: Date.now() });
   };
@@ -78,12 +92,38 @@ export function Practice() {
               </button>
             ))}
           </div>
+          {source === "yuyang" && (
+            <>
+              <h3 className="eyebrow">选择难度</h3>
+              <div className="segmented segmented-wide">
+                {atlas.cefr.map((l, i) => (
+                  <button key={l} className={yyLevel === i ? "is-on" : ""} onClick={() => setYyLevel(i)} aria-pressed={yyLevel === i}>
+                    {l}
+                  </button>
+                ))}
+              </div>
+              <h3 className="eyebrow">随机抽取</h3>
+              <div className="segmented segmented-wide">
+                {YUYANG_COUNTS.map((n) => (
+                  <button key={n} className={yyCount === n ? "is-on" : ""} onClick={() => setYyCount(n)} aria-pressed={yyCount === n}>
+                    {n} 个词
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
           <p className="muted">
-            {pool.length
-              ? source === "path"
-                ? "从学习路线的前 400 个词里随机抽 10 个。"
-                : `可练 ${pool.length} 个词，每轮随机 10 个。`
-              : "这里还没有词，先去学几个，或换个来源。"}
+            {source === "yuyang"
+              ? pool.length
+                ? pool.length < yyCount
+                  ? `${atlas.cefr[yyLevel]} 难度共 ${pool.length} 个词，不足 ${yyCount} 个，本轮会练全部 ${pool.length} 个。`
+                  : `从 ${atlas.cefr[yyLevel]} 难度的 ${pool.length} 个词里随机抽 ${yyCount} 个。`
+                : "这个难度里没有词。"
+              : pool.length
+                ? source === "path"
+                  ? "从学习路线的前 400 个词里随机抽 10 个。"
+                  : `可练 ${pool.length} 个词，每轮随机 10 个。`
+                : "这里还没有词，先去学几个，或换个来源。"}
           </p>
           <button className="btn btn-primary btn-xl" onClick={start} disabled={!pool.length}>
             开始一轮

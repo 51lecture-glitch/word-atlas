@@ -162,7 +162,7 @@ export function sanitizeSettings(v: unknown): Settings {
   if (!isObj(v)) return s;
   if (v.accent === "uk" || v.accent === "us") s.accent = v.accent;
   if (typeof v.autoplay === "boolean") s.autoplay = v.autoplay;
-  if (num(v.dailyNew, 0, 100)) s.dailyNew = Math.round(v.dailyNew as number);
+  if (num(v.dailyNew, 0, 200)) s.dailyNew = Math.round(v.dailyNew as number);
   if (num(v.retention, 0.7, 0.97)) s.retention = v.retention as number;
   if (v.theme === "system" || v.theme === "light" || v.theme === "dark") s.theme = v.theme;
   if (typeof v.sfx === "boolean") s.sfx = v.sfx;

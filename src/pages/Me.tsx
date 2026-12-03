@@ -111,7 +111,7 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
           <h3 className="eyebrow">学习设置</h3>
           <Field label="每日新词" hint="复习不设上限，算法只安排快要遗忘的词。">
             <div className="segmented">
-              {[5, 10, 15, 20, 30].map((n) => (
+              {[5, 10, 15, 20, 30, 50, 100, 150, 200].map((n) => (
                 <button key={n} className={settings.dailyNew === n ? "is-on" : ""} onClick={() => set({ dailyNew: n })}>
                   {n}
                 </button>
