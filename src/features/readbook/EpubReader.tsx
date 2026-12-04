@@ -47,6 +47,8 @@ interface Props {
 const SWIPE_MIN = 90;
 const SWIPE_MAX_VERTICAL = 80;
 const MAX_SELECTION = 60;
+const TAP_SLOP = 10;
+const TAP_MAX_MS = 450;
 
 const cssVar = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
@@ -69,6 +71,10 @@ function applyTheme(rendition: Rendition, fontSize: number) {
       "font-family": `"Fraunces Variable", Georgia, "Songti SC", "Noto Serif SC", serif !important`,
       "line-height": "1.75 !important",
       "-webkit-text-size-adjust": "100%",
+      // iOS Safari only treats elements it considers clickable as tap targets.
+      cursor: "pointer",
+      "-webkit-user-select": "text",
+      "-webkit-tap-highlight-color": "transparent",
     },
     "p, li, div, span": { color: "inherit" },
     a: { color: `${t.link} !important` },
@@ -209,27 +215,14 @@ export function EpubReader({ data, initialCfi, fontSize, lockSpine, notes, onPro
         const win = contents.window;
         let sx = 0;
         let sy = 0;
-        doc.addEventListener("touchstart", (e: TouchEvent) => {
-          sx = e.touches[0]?.clientX ?? 0;
-          sy = e.touches[0]?.clientY ?? 0;
-        }, { passive: true });
-        doc.addEventListener("touchend", (e: TouchEvent) => {
-          const t = e.changedTouches[0];
-          if (!t) return;
-          const dx = t.clientX - sx;
-          const dy = t.clientY - sy;
-          if (Math.abs(dx) < SWIPE_MIN || Math.abs(dy) > SWIPE_MAX_VERTICAL || Math.abs(dx) < Math.abs(dy)) return;
-          win.getSelection()?.removeAllRanges();
-          live.current.onSelect(null);
-          if (dx < 0) controls.next();
-          else controls.prev();
-        }, { passive: true });
-        // A plain tap on a word selects it; dragging a selection is handled by epubjs' own "selected" event.
-        doc.addEventListener("click", (e: MouseEvent) => {
-          if ((e.target as HTMLElement | null)?.closest("a")) return;
+        let st = 0;
+        let lastTap = 0;
+        // Select the word under (x, y). Used by both the touch-tap path and the mouse click path.
+        const pickWord = (target: EventTarget | null, x: number, y: number) => {
+          if ((target as HTMLElement | null)?.closest?.("a")) return;
           const sel = win.getSelection();
           if (sel && !sel.isCollapsed && sel.toString().trim()) return;
-          const range = wordRangeAt(doc, e.clientX, e.clientY);
+          const range = wordRangeAt(doc, x, y);
           if (!range) {
             selectedCfi = "";
             live.current.onSelect(null);
@@ -238,6 +231,35 @@ export function EpubReader({ data, initialCfi, fontSize, lockSpine, notes, onPro
           sel?.removeAllRanges();
           sel?.addRange(range);
           emitSelection(contents, range);
+        };
+        doc.addEventListener("touchstart", (e: TouchEvent) => {
+          sx = e.touches[0]?.clientX ?? 0;
+          sy = e.touches[0]?.clientY ?? 0;
+          st = Date.now();
+        }, { passive: true });
+        doc.addEventListener("touchend", (e: TouchEvent) => {
+          const t = e.changedTouches[0];
+          if (!t) return;
+          const dx = t.clientX - sx;
+          const dy = t.clientY - sy;
+          if (Math.abs(dx) >= SWIPE_MIN && Math.abs(dy) <= SWIPE_MAX_VERTICAL && Math.abs(dx) >= Math.abs(dy)) {
+            win.getSelection()?.removeAllRanges();
+            live.current.onSelect(null);
+            if (dx < 0) controls.next();
+            else controls.prev();
+            return;
+          }
+          // iPad/iPhone Safari does not reliably deliver "click" to a listener on the document for plain text,
+          // so a short, still touch is treated as a tap on its own. A long press is left to native selection.
+          if (Math.abs(dx) < TAP_SLOP && Math.abs(dy) < TAP_SLOP && Date.now() - st < TAP_MAX_MS) {
+            lastTap = Date.now();
+            pickWord(e.target, t.clientX, t.clientY);
+          }
+        }, { passive: true });
+        // Mouse / trackpad / pen. A touch tap was already handled above, so its follow-up click is ignored.
+        doc.addEventListener("click", (e: MouseEvent) => {
+          if (Date.now() - lastTap < 700) return;
+          pickWord(e.target, e.clientX, e.clientY);
         });
       });
 
