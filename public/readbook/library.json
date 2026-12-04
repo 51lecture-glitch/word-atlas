@@ -3,5 +3,45 @@
     "title": "The Lighthouse Visitor",
     "author": "示例短篇（原创，6 章）",
     "file": "lighthouse-visitor.epub"
+  },
+    {
+    "title": "a tale of two cities",
+    "author": "小佐",
+    "file": "a-tale-of-two-cities-charles-dickens.epub"
+  },
+    {
+    "title": "alices adventures in wonderland",
+    "author": "猪佐",
+    "file": "alice-s-adventures-in-wonderland-lewis-carroll.epub"
+  },
+    {
+    "title": "Four Steps to Forgiveness",
+    "author": "猫佐",
+    "file": "Four-Steps-to-Forgiveness-William-Fergus-Martin.epub"
+  },
+    {
+    "title": "pride and prejudice",
+    "author": "龙佐",
+    "file": "pride-and-prejudice-jane-austen.epub"
+  },
+    {
+    "title": "the railway children",
+    "author": "弹弹佐",
+    "file": "the-railway-children-e-nesbit.epub"
+  },
+    {
+    "title": "the secret garden",
+    "author": "兔佐",
+    "file": "the-secret-garden-frances-hodgson-burnett.epub"
+  },
+    {
+    "title": "the wind in the willows",
+    "author": "蛙佐",
+    "file": "the-wind-in-the-willows-kenneth-grahame.epub"
+  },
+    {
+    "title": "treasure island",
+    "author": "狗佐",
+    "file": "treasure-island-robert-louis-stevenson.epub"
   }
 ]
