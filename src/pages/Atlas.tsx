@@ -1,5 +1,5 @@
 import { Grid3x3, List, Search, Sparkles, X } from "lucide-react";
-import { Galaxy } from "../galaxy/Galaxy";
+import { ToyShelf } from "../toys/ToyShelf";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useAtlas } from "../atlas/context";
 import type { WordRef } from "../atlas/types";
@@ -188,7 +188,7 @@ export function AtlasPage({
           )}
           <span className="result-count">
             {view === "galaxy"
-              ? "搜索一个词，星图会带你飞过去"
+              ? "搜索一个词，小佐屋会带你找到它"
               : `${list.length.toLocaleString()} 个结果`}
           </span>
           <div
@@ -215,7 +215,7 @@ export function AtlasPage({
             <button
               className={view === "galaxy" ? "is-on" : ""}
               onClick={() => setView("galaxy")}
-              aria-label="星图视图"
+              aria-label="小佐屋视图"
               aria-pressed={view === "galaxy"}
             >
               <Sparkles size={17} />
@@ -225,11 +225,11 @@ export function AtlasPage({
       </div>
 
       {view === "galaxy" ? (
-        <Galaxy mode="full" focus={q.trim() ? list[0]?.id : null} />
+        <ToyShelf focus={q.trim() ? list[0]?.id : null} />
       ) : list.length === 0 ? (
         <div className="empty">
           <img src={`${import.meta.env.BASE_URL}brand/empty.webp`} alt="" />
-          <p>这片星域还没有词。换个筛选条件试试。</p>
+          <p>这里还没有词。换个筛选条件试试。</p>
         </div>
       ) : view === "grid" ? (
         <VirtualGrid items={list} cards={cards} />

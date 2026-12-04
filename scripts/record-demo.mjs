@@ -89,10 +89,10 @@ await wait(1600);
 await page.keyboard.press("Escape");
 await wait(500);
 
-// The word galaxy: every word a star.
+// The toy cabinet: every word a plush.
 await page.goto(new URL("#/atlas?view=galaxy", app).href, { waitUntil: "networkidle" });
 await wait(4200);
-const box = await page.locator(".galaxy-full canvas").boundingBox();
+const box = await page.locator(".toyshelf .toy").boundingBox();
 if (box) {
   for (let k = 0; k <= 30; k++) {
     await page.mouse.move(box.x + box.width * (0.35 + k * 0.006), box.y + box.height * (0.4 + k * 0.004));

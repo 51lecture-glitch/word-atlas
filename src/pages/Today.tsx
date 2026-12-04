@@ -7,7 +7,7 @@ import { hashSeed } from "../lib/text";
 import { buildSession, masteredCount, todayPlan } from "../store/session";
 import { isMastered } from "../store/srs";
 import { dayKey, store, useStore } from "../store/store";
-import { Galaxy } from "../galaxy/Galaxy";
+import { ToyPanel } from "../toys/ToyPanel";
 import { Highlight, Pronounce } from "../ui/EntryView";
 import { Illustration } from "../ui/Illustration";
 import { Ring } from "../ui/Ring";
@@ -115,7 +115,7 @@ export function Today() {
           ) : (
             <>
               <p className="eyebrow eyebrow-light">今日已完成</p>
-              <h2>今天的星，都亮了。</h2>
+              <h2>今天的小佐，都捕获啦。</h2>
               <p className="journey-lede">记忆需要一点留白。想多走一段，也可以。</p>
             </>
           )}
@@ -177,7 +177,7 @@ export function Today() {
           </div>
           <dl className="mini-stats">
             <div>
-              <dt>已点亮</dt>
+              <dt>已捕获</dt>
               <dd>{learned.toLocaleString()}</dd>
             </div>
             <div>
@@ -192,38 +192,10 @@ export function Today() {
         </section>
 
         <LevelPath />
-        <GalaxyPanel learned={learned} total={atlas.count} />
+        <ToyPanel learned={learned} total={atlas.count} />
         <Topics />
       </div>
     </div>
-  );
-}
-
-function GalaxyPanel({ learned, total }: { learned: number; total: number }) {
-  const today = useStore((s) => s.progress.days[dayKey()]);
-  const ids = useStore((s) => s.progress.cards);
-  const todayIds = useMemo(() => {
-    const start = new Date();
-    start.setHours(0, 0, 0, 0);
-    return Object.entries(ids)
-      .filter(([, c]) => c.seen >= start.getTime())
-      .map(([id]) => id);
-  }, [ids]);
-  void today;
-  return (
-    <section className="galaxy-panel" onClick={() => go({ page: "atlas", view: "galaxy" })} role="link" tabIndex={0} onKeyDown={(e) => e.key === "Enter" && go({ page: "atlas", view: "galaxy" })}>
-      <Galaxy mode="mini" highlight={todayIds} />
-      <div className="galaxy-panel-copy">
-        <p className="eyebrow eyebrow-light">你的词汇星图</p>
-        <h3>
-          已点亮 <b>{learned.toLocaleString()}</b> 颗星
-        </h3>
-        <p>{learned ? `还有 ${(total - learned).toLocaleString()} 颗在等你。金色是今天新点亮的。` : `${total.toLocaleString()} 个词是 ${total.toLocaleString()} 颗星。学会一个，就点亮一颗。`}</p>
-        <span className="btn btn-glass">
-          进入星图 <ArrowRight size={18} />
-        </span>
-      </div>
-    </section>
   );
 }
 

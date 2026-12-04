@@ -23,9 +23,9 @@ export function Onboarding() {
         <div className="onboard-body">
           <p className="eyebrow">欢迎来到小佐背单词</p>
           <h1 className="display">
-            {atlas.count.toLocaleString()} 颗星，
+            {atlas.count.toLocaleString()} 只小佐，
             <br />
-            等你一颗颗点亮。
+            等你一只只捕获。
           </h1>
           <fieldset>
             <legend>你从哪里出发？</legend>
@@ -40,11 +40,11 @@ export function Onboarding() {
             </div>
           </fieldset>
           <fieldset>
-            <legend>每天点亮几颗新星？</legend>
+            <legend>每天捕获几只新小佐？</legend>
             <div className="segmented segmented-wide">
               {[5, 10, 15, 20].map((n) => (
                 <button key={n} className={goal === n ? "is-on" : ""} onClick={() => setGoal(n)} aria-pressed={goal === n}>
-                  {n} 颗{n === 10 ? " · 推荐" : ""}
+                  {n} 只{n === 10 ? " · 推荐" : ""}
                 </button>
               ))}
             </div>

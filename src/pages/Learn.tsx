@@ -12,7 +12,7 @@ import { Rating } from "../store/srs";
 import { store, useStore, type ActiveSession, type QuizKind, type Step } from "../store/store";
 import { EntryView, Highlight } from "../ui/EntryView";
 import { Illustration } from "../ui/Illustration";
-import { Galaxy } from "../galaxy/Galaxy";
+import { ToyBurst } from "../toys/ToyBurst";
 import { AmbiencePicker } from "../ui/Ambience";
 import { Ring } from "../ui/Ring";
 import { Speak } from "../ui/Speak";
@@ -386,10 +386,7 @@ function Summary({ session }: { session: ActiveSession }) {
   return (
     <div className="learn summary">
       <div className="summary-card">
-        <div className="summary-sky">
-          <Galaxy mode="mini" highlight={words.map((w) => w.id)} ignite />
-          <p>今天点亮了 {words.length} 颗星</p>
-        </div>
+        <ToyBurst ids={words.map((w) => w.id)} />
         <p className="eyebrow">这一程结束了</p>
         <h1 className="display">{stats.accuracy >= 90 ? "漂亮的一程。" : stats.accuracy >= 60 ? "稳稳向前。" : "错过的，会再相遇。"}</h1>
         <div className="summary-stats">

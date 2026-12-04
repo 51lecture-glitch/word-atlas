@@ -52,7 +52,7 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
     <div className="page me">
       <header className="page-head">
         <p className="eyebrow">我的</p>
-        <h1 className="display">你的星空</h1>
+        <h1 className="display">你的小佐屋</h1>
       </header>
 
       <section className="stat-strip">
@@ -64,7 +64,7 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
           </dd>
         </div>
         <div>
-          <dt>已点亮</dt>
+          <dt>已捕获</dt>
           <dd>{stats.learned.toLocaleString()}</dd>
         </div>
         <div>

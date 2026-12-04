@@ -14,7 +14,7 @@ export function About() {
           <p className="eyebrow">关于小佐背单词</p>
           <h1 className="display">一词一画，点亮雅思。</h1>
           <p className="lede">
-            小佐背单词把雅思阅读 8000 词整理成 {atlas.count.toLocaleString()} 个词条。每个词一幅原创插画，一句日常例句，一句雅思例句，配英美发音、常用搭配和易混提示。学会一个，就在你的星图上点亮一颗星。
+            小佐背单词把雅思阅读 8000 词整理成 {atlas.count.toLocaleString()} 个词条。每个词一幅原创插画，一句日常例句，一句雅思例句，配英美发音、常用搭配和易混提示。学会一个，就在你的小佐屋里捕获一只毛绒小佐。
           </p>
           <p className="lede">它免费、开源、无需注册。代码用 MIT，词库用 CC BY 4.0，谁都可以拿去用。</p>
           <div className="about-actions">
