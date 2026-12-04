@@ -109,7 +109,7 @@ export async function renderWordCard(atlas: Atlas, e: Entry) {
   ctx.fillText("小佐背单词 · Word Atlas", pad, H - 62);
   ctx.font = `400 26px ${SANS}`;
   ctx.fillStyle = "#7A7C88";
-  const tag = "一词一画，点亮雅思";
+  const tag = "大佐小佐，走向世界";
   ctx.fillText(tag, W - pad - ctx.measureText(tag).width, H - 64);
   return c;
 }

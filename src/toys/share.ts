@@ -65,7 +65,7 @@ export async function shareToys(cards: Record<string, unknown>, total: number, o
     g.fillText("小佐背单词 · Word Atlas", pad, H - 26);
     g.font = `400 24px ${SANS}`;
     g.fillStyle = "rgba(60,40,30,.55)";
-    const tag = "一词一佐，捕获雅思";
+    const tag = "大佐小佐，走向世界";
     g.fillText(tag, W - pad - g.measureText(tag).width, H - 28);
 
     const blob = await new Promise<Blob | null>((r) => c.toBlob(r, "image/png"));
