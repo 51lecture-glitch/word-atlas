@@ -1,5 +1,5 @@
-import { BookOpen, ChevronLeft, ChevronRight, Compass, Github, Keyboard, Moon, Search, Sun, User } from "lucide-react";
-import { useCallback, useEffect, useState } from "react";
+import { BookOpen, ChevronLeft, ChevronRight, Compass, Github, Keyboard, Library, Moon, Search, Sun, User } from "lucide-react";
+import { lazy, Suspense, useCallback, useEffect, useState } from "react";
 import { AtlasContext, useAtlas, useEntry } from "./atlas/context";
 import { loadOpenAtlas, loadPrivateAtlas } from "./atlas/data";
 import type { Atlas } from "./atlas/types";
@@ -12,6 +12,9 @@ import { Me } from "./pages/Me";
 import { Onboarding } from "./pages/Onboarding";
 import { Practice } from "./pages/Practice";
 import { Today } from "./pages/Today";
+
+// The reader pulls in epubjs, so it loads only when someone opens 阅读.
+const ReadBookPage = lazy(() => import("./features/readbook/ReadBookPage"));
 import { cue } from "./lib/sound";
 import { store, useStore } from "./store/store";
 import { EntryView } from "./ui/EntryView";
@@ -25,6 +28,7 @@ import { Toasts } from "./ui/Toast";
 const NAV: { page: Route["page"]; label: string; icon: typeof Compass }[] = [
   { page: "today", label: "今日", icon: Compass },
   { page: "atlas", label: "图鉴", icon: BookOpen },
+  { page: "readbook", label: "阅读", icon: Library },
   { page: "practice", label: "练习", icon: Keyboard },
   { page: "me", label: "我的", icon: User },
 ];
@@ -97,7 +101,7 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
   const theme = useStore((s) => s.settings.theme);
   const [palette, setPalette] = useState(false);
   const [splash, setSplash] = useState(shouldShowSplash);
-  const focus = route.page === "learn";
+  const focus = route.page === "learn" || (route.page === "readbook" && !!route.book);
 
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
@@ -125,7 +129,7 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
     <div className={`app ${focus ? "is-focus" : ""}`}>
       {!focus && (
         <header className="topbar">
-          <a className="topbar-logo" href="#/" aria-label="小左背单词 Word Atlas 首页">
+          <a className="topbar-logo" href="#/" aria-label="小佐背单词 Word Atlas 首页">
             <Logo />
           </a>
           <nav className="topnav" aria-label="主导航">
@@ -157,6 +161,17 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
         {route.page === "atlas" && <AtlasPage route={route} />}
         {route.page === "learn" && <Learn />}
         {route.page === "practice" && <Practice />}
+        {route.page === "readbook" && (
+          <Suspense
+            fallback={
+              <div className="boot" aria-busy="true">
+                <span className="spinner" />
+              </div>
+            }
+          >
+            <ReadBookPage book={route.book} />
+          </Suspense>
+        )}
         {route.page === "me" && <Me privateAvailable={privateAvailable} />}
         {route.page === "about" && <About />}
       </main>

@@ -6,6 +6,14 @@ const IRREGULAR = new Map(
     .map(([base, ...forms]) => [base, forms] as const),
 );
 
+/** Base forms an irregular word may come from ("taught" → ["teach"]). */
+export function irregularBases(form: string): string[] {
+  const f = form.toLowerCase();
+  const out: string[] = [];
+  for (const [base, forms] of IRREGULAR) if (forms.includes(f) && base !== f) out.push(base);
+  return out;
+}
+
 /** Find the headword (or an inflected form) inside an example sentence. */
 export function headwordPattern(word: string) {
   const w = word.trim().toLowerCase();

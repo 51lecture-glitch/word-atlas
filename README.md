@@ -2,9 +2,11 @@
 
 <a href="https://0xlei.tech/words/"><img src="docs/assets/cover-v2.jpg" alt="词光 Word Atlas — 一词一画，点亮雅思" width="100%"></a>
 
-# 小左背单词 · Word Atlas
+# 小佐背单词 · Word Atlas
 
-> **二次开发说明**：本项目基于开源项目 [Word Atlas（词光）](https://github.com/designfuchen/word-atlas) 二次开发，品牌名为「小左背单词」，并在原词库基础上新增 `YuYang` 难度的专属词库（`data/yuyang.json`，由 `scripts/add_yuyang.py` 合并进 `public/atlas/`）。下文保留上游项目的原始说明与署名。
+> **二次开发说明**：本项目基于开源项目 [Word Atlas（词光）](https://github.com/designfuchen/word-atlas) 二次开发，品牌名为「小佐背单词」，并在原词库基础上新增 `YuYang` 难度的专属词库（`data/yuyang.json`，由 `scripts/add_yuyang.py` 合并进 `public/atlas/`）。下文保留上游项目的原始说明与署名。
+>
+> **新增「阅读」**：导入 EPUB，按天解锁章节，点词查词并一键加入 FSRS 复习，见 [docs/readbook.md](docs/readbook.md)。阅读器部分改编自 [english-read](https://github.com/51lecture-glitch/english-read)（MIT）。
 
 **把单词变成画面，让复习有迹可循。**
 

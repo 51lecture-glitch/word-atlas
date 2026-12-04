@@ -682,7 +682,7 @@ code {
   right: 0;
   bottom: 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
   background: color-mix(in oklab, var(--paper) 86%, transparent);
   backdrop-filter: saturate(1.4) blur(18px);
@@ -4131,4 +4131,14 @@ a:hover .mark-needle,
 }
 .streak-panel .mini-stats div:first-child dd {
   color: var(--ochre);
+}
+
+/* The brand name is five characters long: keep it on one line and drop the English sub-line on phones. */
+.logo-text b {
+  white-space: nowrap;
+}
+@media (max-width: 560px) {
+  .topbar .logo-text small {
+    display: none;
+  }
 }
